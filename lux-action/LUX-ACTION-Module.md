@@ -1,5 +1,7 @@
 TODO
 
+![LUX-Buttons](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/lux-action/assets/lux-buttons.png)
+
 - [Overview / API](#adfs)
   * [Sub-heading](#Unterseiten)
     + [Sub-sub-heading](#sub-sub-heading)
