@@ -1,4 +1,4 @@
-![lux-button](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/lux-action/assets/lux-button.png)
+[[/lux-action/assets/lux-button.png]]
 
 - [Overview / API](#overview--api)
 - [Beispiele](#beispiele)
@@ -31,7 +31,7 @@
 
 ## Beispiele
 ### 1. Normale Buttons
-![LUX-Buttons](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/lux-action/assets/example1.png)
+[[/lux-action/assets/example1.png]]
 
 Ts
 ```
@@ -49,7 +49,7 @@ Html
 ```
 
 ### 2. Raised Buttons
-![LUX-Buttons](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/lux-action/assets/example2.png)
+[[/lux-action/assets/example2.png]]
 
 Ts
 ```
@@ -67,7 +67,7 @@ Html
 ```
 
 ### 3. Buttons mit Icons
-![LUX-Buttons](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/lux-action/assets/example3.png)
+[[/lux-action/assets/example3.png]]
 
 Ts
 ```
@@ -85,7 +85,7 @@ Html
 ```
 
 ### 4. Runde Buttons
-![LUX-Buttons](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/lux-action/assets/example4.png)
+[[/lux-action/assets/example4.png]]
 
 Ts
 ```
