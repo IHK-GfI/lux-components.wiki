@@ -1,33 +1,113 @@
-TODO
+![lux-button](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/lux-action/assets/lux-button.png)
 
-![LUX-Buttons](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/lux-action/assets/lux-buttons.png)
+- [Overview / API](#overview--api)
+- [Beispiele](#beispiele)
+- [Zusatzinformationen](#zusatzinformationen)
 
-- [Overview / API](#adfs)
-  * [Sub-heading](#Unterseiten)
-    + [Sub-sub-heading](#sub-sub-heading)
-- [Components](#heading-1)
-  * [Sub-heading](#sub-heading-1)
-    + [Sub-sub-heading](#sub-sub-heading-1)
-- [Beispiele](#heading-2)
-  * [Accordian](#sub-heading-2)
-  * [Panel](#sub-sub-heading-2)
-
-## Allgemein
+## Overview / API
+### Allgemein
 | Name          | Version | Beschreibung     |
 | ------------- | ------- | ---------------- |
 | import        |         | LuxActionModule  |
-| selector      | 1.4.19  | lux-accordion    |
+| selector      | 1.4.19  | lux-button       |
 
-[Test](https://github.com/IHK-GfI/lux-components/wiki/LUX-ACTION-Module#Unterseiten)
+### @Input
+| Name | Typ | Version | Beschreibung | Standard-Wert | 
+| ---- | --- | ------- | ------------ | ------------- |
+| luxType | string | 1.5.12 | Bestimmt den Typ des Buttons, das bestimmt ob in einem ReactiveForm der jeweilige "submit" oder "reset" bzw. kein Form-Event ausgestoßen wird ("button"). Mögliche Werte: "submit", "reset", "button" (Standard-Wert) | 'button' |
+| luxLabel | string | 1.7.11 | Bestimmt das Label, welches in dieser Component angezeigt werden soll. | undefined |
+| luxColor | 'primary'  | 'accent' | 'warn' | '' | 1.7.11 | Diese Property definiert die Farben der Component.  | '' |
+| luxRaised | boolean | 1.7.11 | Gibt an, ob der Button hervorgehoben wird. | undefined |
+| luxIconName | string | 1.7.11 | Name des Font-Awesome oder Material Icons. | undefined |
+| luxTagId | string | 1.7.11 | Id für die automatischen Tests. Die Id muss auf der gesamten Seite eindeutig sein. | undefined |
+| luxDisabled | boolean | 1.7.11 | Gibt an, ob das Element deaktiviert ist. | undefined |
+| luxRounded | boolean | 1.7.11 | Gibt an, ob ein runder Button verwendet werden soll. | undefined |
+| luxIconAlignWithLabel | boolean | 1.7.11 | Entfernt die vertikale Zentrierung des Icons, so dass es mit dem Label ausgerichtet ist. | undefined |
 
-## adfs
+### @Output
+| Name | Typ | Version | Beschreibung | Standard-Wert | 
+| ---- | --- | ------- | ------------ | ------------- |
+| luxClicked | EventEmitter <any> | 1.5.16 | Event welches beim Klick auf den Button ausgelöst wird und einen Clicked-Event als Parameter enthält. |  |
 
-## dsafasdf
+## Beispiele
+### 1. Normale Buttons
+![LUX-Buttons](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/lux-action/assets/example1.png)
 
-## af asdfas
+Ts
+```
+onClick($event) {
+    console.log($event);
+}
+```
 
-## Unterseiten
-* LUX-BUTTON
-* LUX-FILEUPLOAD
-* LUX-LINK
-* LUX-MENU
+Html
+```
+<lux-button [luxRaised]="false" luxLabel="Lorem ohne" (luxClicked)="onClick('Lorem ohne')"></lux-button>
+<lux-button [luxRaised]="false" luxLabel="Lorem primary" (luxClicked)="onClick('Lorem primary')" luxColor="primary"></lux-button>
+<lux-button [luxRaised]="false" luxLabel="Lorem accent" (luxClicked)="onClick('Lorem accent')" luxColor="accent"></lux-button>
+<lux-button [luxRaised]="false" luxLabel="Lorem warn" (luxClicked)="onClick('Lorem warn')" luxColor="warn"></lux-button>
+```
+
+### 2. Raised Buttons
+![LUX-Buttons](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/lux-action/assets/example2.png)
+
+Ts
+```
+onClick($event) {
+    console.log($event);
+}
+```
+
+Html
+```
+<lux-button [luxRaised]="true" luxLabel="Lorem ohne" (luxClicked)="onClick('Lorem ohne')"></lux-button>
+<lux-button [luxRaised]="true" luxLabel="Lorem primary" (luxClicked)="onClick('Lorem primary')" luxColor="primary"></lux-button>
+<lux-button [luxRaised]="true" luxLabel="Lorem accent" (luxClicked)="onClick('Lorem accent')" luxColor="accent"></lux-button>
+<lux-button [luxRaised]="true" luxLabel="Lorem warn" (luxClicked)="onClick('Lorem warn')" luxColor="warn"></lux-button>
+```
+
+### 3. Buttons mit Icons
+![LUX-Buttons](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/lux-action/assets/example3.png)
+
+Ts
+```
+onClick($event) {
+    console.log($event);
+}
+```
+
+Html
+```
+<lux-button luxIconName="fa-save" [luxRaised]="true" luxLabel="Lorem ohne" (luxClicked)="onClick('Lorem ohne')"></lux-button>
+<lux-button luxIconName="fa-save" [luxRaised]="true" luxLabel="Lorem primary" luxColor="primary" (luxClicked)="onClick('Lorem primary')"></lux-button>
+<lux-button luxIconName="fa-save" [luxRaised]="true" luxLabel="Lorem warn" luxColor="warn" (luxClicked)="onClick('Lorem warn')"></lux-button>
+<lux-button luxIconName="fa-save" [luxRaised]="true" luxLabel="Lorem accent" luxColor="accent"> (luxClicked)="onClick('Lorem accent')"</lux-button>
+```
+
+### 4. Runde Buttons
+![LUX-Buttons](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/lux-action/assets/example4.png)
+
+Ts
+```
+onClick($event) {
+    console.log($event);
+}
+```
+
+Html
+```
+<div fxLayout="row" fxLayoutGap="10px">
+  <!-- bei Versionen < 1.7.11 hieß die Property luxRoundButton -->
+  <lux-button luxIconName="fas fa-user" luxColor="default" [luxRounded]="true" (luxClicked)="onClick('1')></lux-button>
+  <lux-button luxIconName="fas fa-check" luxColor="primary" [luxRounded]="true" (luxClicked)="onClick('2')></lux-button>
+  <lux-button luxIconName="fas fa-trash" luxColor="warn" [luxRounded]="true" (luxClicked)="onClick('3')></lux-button>
+</div>
+```
+
+## Zusatzinformationen
+
+### Konfigurationsoptionen
+Durch Nutzung des LUX-Components-CONFIG-Module (@TODO - Link) kann für diese Component bestimmt werden, dass der Text immer in Großbuchstaben ausgegeben wird. 
+Will man die LuxButtons als Ausnahmen für die Ausgabe in Großbuchstaben hinzufügen, muss der Selektor "lux-button" dem Config-Module übergeben werden.
+
+Standardmäßig werden die Texte der Buttons immer in Großbuchstaben angezeigt.
