@@ -1,4 +1,4 @@
-[[/lux-action/assets/lux-button.png]]
+[[/lux-action/lux-button/assets/lux-button.png]]
 
 - [Overview / API](#overview--api)
 - [Beispiele](#beispiele)
@@ -31,7 +31,7 @@
 
 ## Beispiele
 ### 1. Normale Buttons
-[[/lux-action/assets/example1.png]]
+[[/lux-action/lux-button/assets/example1.png]]
 
 Ts
 ```
@@ -49,7 +49,7 @@ Html
 ```
 
 ### 2. Raised Buttons
-[[/lux-action/assets/example2.png]]
+[[/lux-action/lux-button/assets/example2.png]]
 
 Ts
 ```
@@ -67,7 +67,7 @@ Html
 ```
 
 ### 3. Buttons mit Icons
-[[/lux-action/assets/example3.png]]
+[[/lux-action/lux-button/assets/example3.png]]
 
 Ts
 ```
@@ -85,7 +85,7 @@ Html
 ```
 
 ### 4. Runde Buttons
-[[/lux-action/assets/example4.png]]
+[[/lux-action/lux-button/assets/example4.png]]
 
 Ts
 ```
