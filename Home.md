@@ -25,3 +25,7 @@
 - [lux-slider](wiki/lux‐slider)
 - [lux-textarea](wiki/lux‐textarea)
 - [lux-toggle](wiki/lux‐toggle)
+
+### Icon-Module
+- [lux-icon](wiki/lux‐icon)
+- [lux-image](wiki/lux‐image)
