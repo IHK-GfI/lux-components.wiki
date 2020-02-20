@@ -23,4 +23,5 @@
 - [lux-radio](wiki/lux-radio)
 - [lux-select](wiki/lux-select)
 - [lux-slider](wiki/lux-slider)
+- [lux-textarea](wiki/lux-textarea)
 - [lux-toggle](wiki/lux-toggle)
