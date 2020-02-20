@@ -19,4 +19,5 @@
 - [lux-datepicker](wiki/lux-datepicker)
 - [lux-file-input](wiki/lux-file-input)
 - [lux-file-list](wiki/lux-file-list)
+- [lux-input](wiki/lux-input)
 - [lux-toggle](wiki/lux-toggle)
