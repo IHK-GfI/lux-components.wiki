@@ -1,5 +1,3 @@
-## LUX-Components
-
 ### Action-Module
 - [lux-button](wiki/lux‐button)
 - [lux-link](wiki/lux‐link)
