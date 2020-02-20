@@ -10,5 +10,6 @@
 - [lux-label](wiki/lux-label)
 - [lux-message-box](wiki/lux-message-box)
 - [lux-progress](wiki/lux-progress)
+- [lux-table](wiki/lux-table)
 
 
