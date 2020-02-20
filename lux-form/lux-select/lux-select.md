@@ -114,7 +114,7 @@ Html
 ```
 
 ### 2. Mit Formular
-[[/lux-form/lux/assets/example2.png]]
+[[/lux-form/lux-select/assets/example2.png]]
 
 Ts
 ```
@@ -144,7 +144,7 @@ Html
 ```
 
 ### 3. Mit pickValue-Fn
-[[/lux-form/lux/assets/example3.png]]
+[[/lux-form/lux-select/assets/example3.png]]
 
 Ts
 ```
