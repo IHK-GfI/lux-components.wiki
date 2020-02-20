@@ -2,14 +2,15 @@
 
 - [Overview / API](#overview--api)
 - [Beispiele](#beispiele)
-- [Zusatzinformationen](#zusatzinformationen)
 
 ## Overview / API
+### Allgemein
 | Name          | Version | Beschreibung     |
 | ------------- | ------- | ---------------- |
 | import        |         | LuxCommonModule  |
 | selector      | 1.5.4   | lux-badge        |
 
+### @Input
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
 | luxUppercase | boolean | 1.5.4 | Bestimmt ob der Text innerhalb der Badge nur mit Großbuchstaben dargestellt wird | true |

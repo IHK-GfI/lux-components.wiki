@@ -6,11 +6,13 @@
 - [Zusatzinformationen](#zusatzinformationen)
 
 ## Overview / API
+### Allgemein
 | Name          | Version | Beschreibung     |
 | ------------- | ------- | ---------------- |
 | import        |         | LuxActionModule  |
 | lux-menu      |  1.3.2  | Selector         |
 
+### @Input
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
 | luxMenuIconName | string | string[] | 1.3.2 | Ein Iconname (z.B. "fa-user" - http://fontawesome.io/icons/ oder "android - https://material.io/icons/) | undefined |

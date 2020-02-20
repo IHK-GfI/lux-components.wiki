@@ -5,12 +5,13 @@
 - [Zusatzinformationen](#zusatzinformationen)
 
 ## Overview / API
+### Allgemein
 | Name          | Version | Beschreibung     |
 | ------------- | ------- | ---------------- |
 | import        |         | LuxActionModule  |
 | selector      | 1.1.15  | lux-link         |
 
-### @Input
+### Allgemein
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
 | luxHref | string | 1.1.5 | Der Href-Inhalt (z.B. http://www.ihk-gfi.de). Wenn der luxHref ohne http beginnt, routet der LuxLink innerhalb der Angular-Applikation (also auf andere Components). | undefined |

@@ -7,5 +7,6 @@
 
 ### Common-Module
 - [lux-badge](wiki/lux-badge)
+- [lux-label](wiki/lux-label)
 
 
