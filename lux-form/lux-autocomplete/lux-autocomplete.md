@@ -1,4 +1,4 @@
-[[/lux-common/lux-autocomplete/assets/lux-autocomplete.png]]
+[[/lux-form/lux-autocomplete/assets/lux-autocomplete.png]]
 
 - [Overview / API](#overview--api)
 - [Beispiele](#beispiele)
@@ -44,7 +44,7 @@
 ## Beispiele
 
 ### 1. Ohne Formular
-[[/lux-common/lux-autocomplete/assets/example1.png]]
+[[/lux-form/lux-autocomplete/assets/example1.png]]
 
 Ts
 ```
@@ -65,7 +65,7 @@ Html
 ```
 
 ### 2. Mit Formular
-[[/lux-common/lux-autocomplete/assets/example2.png]]
+[[/lux-form/lux-autocomplete/assets/example2.png]]
 
 Ts
 ```
