@@ -1,9 +1,9 @@
 ## LUX-Components
 
 ### Action-Module
-- [lux-button](wiki/lux-button)
-- [lux-link](wiki/lux-link)
-- [lux-menu](wiki/lux-menu)
+- [lux-button](wiki/lux‐button)
+- [lux-link](wiki/lux‐link)
+- [lux-menu](wiki/lux‐menu)
 
 ### Common-Module
 - [lux-badge](wiki/lux-badge)
