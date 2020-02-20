@@ -1,4 +1,4 @@
-[[/lux-form/lux-icon/assets/lux-icon.png]]
+[[/lux-icon/lux-icon/assets/lux-icon.png]]
 
 - [Overview / API](#overview--api)
 - [Beispiele](#beispiele)
@@ -24,7 +24,7 @@
 
 ### 1. Simple Icons
 #### Font-Awesome
-[[/lux-form/lux-icon/assets/example1_1.png]]
+[[/lux-icon/lux-icon/assets/example1_1.png]]
 
 Html
 ```
@@ -32,7 +32,7 @@ Html
 ```
 
 #### Material-Icon
-[[/lux-form/lux-icon/assets/example1_2.png]]
+[[/lux-icon/lux-icon/assets/example1_2.png]]
 
 Html
 ```
@@ -41,7 +41,7 @@ Html
 
 ### 2. Icons resized
 #### Font-Awesome
-[[/lux-form/lux-icon/assets/example2_1.png]]
+[[/lux-icon/lux-icon/assets/example2_1.png]]
 
 Html
 ```
@@ -53,7 +53,7 @@ Html
 ```
 
 #### Material-Icon
-[[/lux-form/lux-icon/assets/example2_2.png]]
+[[/lux-icon/lux-icon/assets/example2_2.png]]
 
 Html
 ```
@@ -66,7 +66,7 @@ Html
 
 ### 3. Icons colored
 #### Font-Awesome
-[[/lux-form/lux-icon/assets/example3_1.png]]
+[[/lux-icon/lux-icon/assets/example3_1.png]]
 
 Html
 ```
@@ -81,7 +81,7 @@ Html
 ```
 
 #### Material-Icon
-[[/lux-form/lux-icon/assets/example3_2.png]]
+[[/lux-icon/lux-icon/assets/example3_2.png]]
 
 Html
 ```
@@ -97,7 +97,7 @@ Html
 
 ### 4. Icons rounded
 #### Font-Awesome
-[[/lux-form/lux-icon/assets/example4_1.png]]
+[[/lux-icon/lux-icon/assets/example4_1.png]]
 
 Html
 ```
@@ -105,7 +105,7 @@ Html
 ```
 
 #### Material-Icon
-[[/lux-form/lux-icon/assets/example4_2.png]]
+[[/lux-icon/lux-icon/assets/example4_2.png]]
 
 Html
 ```
@@ -115,7 +115,7 @@ Html
 
 ### 5. Icon Padding
 #### Font-Awesome
-[[/lux-form/lux-icon/assets/example5_1.png]]
+[[/lux-icon/lux-icon/assets/example5_1.png]]
 
 Html
 ```
@@ -123,7 +123,7 @@ Html
 ```
 
 #### Material-Icon
-[[/lux-form/lux-icon/assets/example5_2.png]]
+[[/lux-icon/lux-icon/assets/example5_2.png]]
 
 Html
 ```
@@ -132,7 +132,7 @@ Html
 
 ### 6. Icon Margin
 #### Font-Awesome
-[[/lux-form/lux-icon/assets/example6_1.png]]
+[[/lux-icon/lux-icon/assets/example6_1.png]]
 
 Html
 ```
@@ -142,7 +142,7 @@ Html
 ```
 
 #### Material-Icon
-[[/lux-form/lux-icon/assets/example6_2.png]]
+[[/lux-icon/lux-icon/assets/example6_2.png]]
 
 Html
 ```
