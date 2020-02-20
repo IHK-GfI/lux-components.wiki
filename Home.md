@@ -18,4 +18,5 @@
 - [lux-chips](wiki/lux-chips)
 - [lux-datepicker](wiki/lux-datepicker)
 - [lux-file-input](wiki/lux-file-input)
+- [lux-file-list](wiki/lux-file-list)
 - [lux-toggle](wiki/lux-toggle)
