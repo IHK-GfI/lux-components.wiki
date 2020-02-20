@@ -2,7 +2,6 @@
 
 - [Overview / API](#overview--api)
 - [Beispiele](#beispiele)
-- [Zusatzinformationen](#zusatzinformationen)
 
 ## Overview / API
 ### Allgemein
