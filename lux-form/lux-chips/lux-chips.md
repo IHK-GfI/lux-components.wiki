@@ -1,0 +1,164 @@
+[[/lux-form/lux-chips/assets/lux-chips.png]]
+
+- [Overview / API](#overview--api)
+- [Components](#components)
+- [Beispiele](#beispiele)
+
+## Overview / API
+### Allgemein
+| Name          | Version | Beschreibung     |
+| ------------- | ------- | ---------------- |
+| import        |         | LuxFormModule    |
+| selector      | 1.4.16  | lux-chips        |
+
+Ober-Komponente der LuxChips. Kann einzelne LuxChip- oder auch die LuxChipGroup-Komponenten enthalten.
+
+### @Input
+| Name | Typ | Version | Beschreibung | Standard-Wert | 
+| ---- | --- | ------- | ------------ | ------------- |
+| luxOrientation | string | 1.4.16 | Definiert die Ausrichtung der Chips. Mögliche Werte: 'horizontal' | 'vertical' | 'horizontal' |
+| luxInputAllowed | boolean | 1.4.16 | Boolean-Flag der definiert ob das Input-Feld für das dynamische Hinzufügen von Chips verfügbar sein soll. | false |
+| luxInputLabel | string | 1.4.16 | Der Text der über dem Input-Feld angezeigt wird. | 'Neu' |
+| luxDisabled | boolean | 1.4.16 | Boolean-Flag der definiert ob diese LuxChips-Komponente und alle darunterliegenden LuxChipGroups und LuxChips deaktiviert sein sollen. Deaktiviert ebenfalls das Input-Feld, wenn auf true gesetzt. | false |
+| luxNewChipGroup | LuxChipGroupComponent | 1.4.16 | Die LuxChipGroup der dynamisch neue LuxChips hinzugefügt werden, wenn eine Eingabe in dem Input-Feld gemacht wird. Wenn nicht gesetzt wird stattdessen das @Output-Event luxChipAdded ausgelöst, damit der Aufrufer selbst reagieren kann. | undefined |
+| luxAutocompleteOptions | string[] | 1.7.10 | Optionales Array, welches dann - vorausgesetzt luxInputAllowed hat den Wert true - in einem Autocomplete-Feld unterhalb des Inputs dargestellt wird. | [] |
+| luxMultiple | boolean | 1.7.15 | Flag welches definiert, ob mehrere Chips als "selected" markiert werden können oder nur ein einzelnes. | true |
+
+### @Output
+| Name | Typ | Version | Beschreibung | Standard-Wert | 
+| ---- | --- | ------- | ------------ | ------------- |
+| luxChipAdded | EventEmitter<string> | 1.4.16 | Output-Event welches ausgelöst wird, wenn keine spezielle LuxChipGroup für neue Chip-Einträge festgelegt ist. |  |
+
+## Components
+### LuxChipGroupComponent
+Kapselt ein Array von Labels um eine Liste von Chips anzuzeigen. Für die Darstellung von mehreren Chips mit dem selben Aufbau.
+
+Um den Inhalt eines einzelnen Chips zu definieren, erwartet die LuxChipGroup ein ng-template, welches dann jeden gewünschten Content enthalten kann.
+
+Über let-chipItem am ng-template erhält man Zugriff auf das aktuelle Chip.
+#### Allgemein
+| Name          | Version | Beschreibung     |
+| ------------- | ------- | ---------------- |
+| selector      | 1.4.16  | lux-chip-group   |
+
+#### @Input
+| Name | Version | Beschreibung | Standard-Wert | 
+| ---- | ------- | ------------ | ------------- |
+| lux-chip-group | 1.4.16 | Selector |  |
+| luxLabels | 1.4.16 | Enthält das Array mit den Labels, die in den einzelnen LuxChips angezeigt werden. Erlaubt auch das Two-Way-Binding (praktisch für die Arbeit in Reactive-Forms). | [ ] |
+| luxColor | 1.4.16 | Definiert die Farbe der LuxChips innerhalb dieser LuxGroup. Mögliche Werte: 'primary' | 'accent' | 'warn' | 'primary' |
+| luxDisabled | 1.4.16 | Boolean-Flag der definiert ob die LuxChips in dieser LuxGroup deaktiviert sind oder nicht. | false |
+| luxRemovable | 1.4.16 | Boolean-Flag der definiert ob die LuxChips in dieser LuxGroup entfernt werden können oder nicht. | true |
+| luxSelected | 1.7.15 | Flag der bestimmt ob die Chips in dieser Group hervorgehoben dargestellt werden sollen. | true |
+
+#### @Output
+| Name | Version | Beschreibung | Standard-Wert | 
+| ---- | ------- | ------------ | ------------- |
+| luxChipClicked | 1.4.16 | Output-Event welches ausgelöst wird, wenn ein LuxChip angeklickt wird. Gibt das entsprechende Chip als Übergabeparameter mit. |  |
+| luxChipAdded | 1.5.0 | Output-Event welches ausgelöst wird, wenn ein LuxChip hinzugefügt wird. |  |
+| luxChipRemoved | 1.5.0 | Output-Event welches ausgelöst wird, wenn ein LuxChip entfernt wird. |  |
+
+### LuxChipComponent
+Stellt einen einzelnen Chip dar.
+#### Allgemein
+| Name          | Version | Beschreibung     |
+| ------------- | ------- | ---------------- |
+| selector      | 1.4.16  | lux-chip         |
+
+#### @Input
+| Name | Version | Beschreibung | Standard-Wert | 
+| ---- | ------- | ------------ | ------------- |
+| lux-chip | 1.4.16 | Selector |  |
+| luxColor | 1.4.16 | Definiert die Farbe dieses LuxChip. Mögliche Werte: 'primary' | 'accent' | 'warn' | 'primary' |
+| luxDisabled | 1.4.16 | Boolean-Flag der definiert ob dieser LuxChip deaktiviert ist oder nicht. Wenn auf true gesetzt, wird das Icon für das Entfernen dieses Chips versteckt. | false |
+| luxRemovable | 1.4.16 | Boolean-Flag der definiert ob dieser LuxChip entfernt werden kann oder nicht. Wenn auf true gesetzt, wird ein Icon mit einem "x"-Symbol dargestellt, welches beim Klick das Remove-Event anstößt. | true |
+| luxSelected | 1.7.15 | Flag, welches bestimmt ob der Chip hervorgehoben dargestellt werden soll. | true |
+
+#### @Output
+| Name | Version | Beschreibung | Standard-Wert | 
+| ---- | ------- | ------------ | ------------- |
+| luxChipRemoved | 1.4.16 | Output-Event welches ausgelöst wird, wenn auf das "x"-Symbol geklickt wird. Gibt das entsprechende Chip als Übergabeparameter mit. |  |
+| luxLablesClicked | 1.4.16 | Output-Event welches ausgelöst wird, wenn ein LuxChip angeklickt wird. Gibt das entsprechende Chip als Übergabeparameter mit. |  |
+
+## Beispiele
+
+### 1. Simple Chips
+[[/lux-form/lux-chips/assets/example1.png]]
+
+Ts
+```
+chipClicked($event) {
+    console.log($event);
+}
+ 
+chipRemoved($event) {
+    console.log($event);
+}
+```
+
+Html
+```
+<lux-chips>
+  <lux-chip luxColor="primary">Primary Farbe</lux-chip>
+  <lux-chip luxColor="warn">Warn Farbe</lux-chip>
+  <lux-chip luxColor="accent">Accent Farbe</lux-chip>
+  <lux-chip [luxDisabled]="true" (luxChipClicked)="chipClicked($event)">Deaktivierter Chip</lux-chip>
+  <lux-chip [luxRemovable]="true" (luxChipRemoved)="chipRemoved($event)">Entfernbarer Chip</lux-chip>
+</lux-chips>
+```
+
+### 2. Chipgroup mit Eingabefeld
+[[/lux-form/lux-chips/assets/example2.png]]
+
+Ts
+```
+chipItems: string[] = [ 'Chip 0', 'Chip 1', 'Chip 2', 'Chip 3'];
+ 
+ 
+chipRemoved($event: string) {
+    console.log($event);
+}
+ 
+ 
+chipAdded($event: string) {
+    console.log($event);
+}
+ 
+ 
+chipClicked($event: any) {
+    console.log($event);
+}
+```
+
+Html
+```
+<lux-chips [luxInputAllowed]="true" luxInputLabel="Chip-Text eingeben" [luxNewChipGroup]="group">
+  <lux-chip-group [luxLabels]="chipItems" luxColor="warn" [luxRemovable]="true"
+                  (luxChipAdded)="chipAdded($event)" (luxChipRemoved)="chipRemoved($event)"
+                  (luxChipClicked)="chipItemClicked($event)" #group>
+  </lux-chip-group>
+</lux-chips>
+```
+
+### 3. Chips mit Autocomplete
+[[/lux-form/lux-chips/assets/example3.png]]
+
+Ts
+```
+chips: string[] = [ 'Chip 0', 'Chip 1', 'Chip 2', 'Chip 3'];
+options: string[] = ['Hallo', 'Ciao', 'Privet'];
+ 
+ 
+chipAdded($event: string) {
+  this.chips.push($event);
+}
+```
+
+Html
+```
+<lux-chips [luxAutocompleteOptions]="options" [luxInputAllowed]="true" (luxChipAdded)="chipAdded($event)">
+    <lux-chip luxColor="primary" *ngFor="let chip of chips">
+        {{ chip }}
+    </lux-chip>
+</lux-chips>
+```
