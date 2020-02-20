@@ -24,7 +24,6 @@
 | luxPageSize | number | 1.5.6 | Bestimmt die Anzahl an Einträgen, die pro Pagination-Page für die Tabelle angezeigt werden. | 10 |
 | luxPageSizeOptions | number[] | 1.5.6 | Enthält das Array mit den vom Anwender auswählbaren Page-Sizes. | [5, 10, 25, 50] |
 | luxClasses | ICustomCSSConfig / ICustomCSSConfig[] | 1.5.11 | Enthält ein (optionales) Array mit Objekten vom Typ ICustomCSSConfig, welche eine CSS-Klasse als String sowie eine Funktion mit einer Bedingung beinhalten. (Siehe Beispiel 6) | [ ] |
-| luxCalculateProportions  deprecated ab 1.7.3 | boolean | 1.7.1 | Die Tabelle versucht, den vorhandenen Platz in dem Parent-Element auszufüllen und eine Minimalbreite für die Tabelle zu setzen (luxMinWidthPx). Das Parent-Element sollte eine Höhe gesetzt haben, damit die Tabelle den Platz korrekt ausfüllen kann. | true |
 | luxMinWidthPx | number | 1.7.1 | Bestimmt die Minimalbreite der Tabelle in PX, Voraussetzung dafür ist, das luxCalculateProportions den Wert "true" besitzt. | -1 |
 | luxAutoPaginate | boolean | 1.7.1 | Bestimmt ob die Tabelle automatisch nach 100 Elementen die clientseitige Pagination aktiviert, um so die Ladezeiten zu verbessern und die Belastung durch das Rendern vieler Elemente zu verringern. | true |
 | luxMultiSelect | boolean | 1.7.1 | Bestimmt ob es sich bei dieser Tabelle um eine Multiselect-Tabelle handelt. Wenn ja, erhält jede Zeile eine Checkbox zum Auswählen des jeweiligen Eintrags sowie eine Checkbox zur Auswahl aller Elemente. Die Filterung wird bei luxMultiSelect-Tabellen automatisch aktiviert. Neue Selektionen werden vom EventEmitter luxSelectedChange publik gemacht. | false |
@@ -89,6 +88,17 @@
 | ng-template |  |  | Template, welches für den Footer eingesetzt werden muss. Hier kann dann z.B. eine zusätzliche Beschreibung für die Spalte gesetzt werden. |  |
 
 ## Beispiele
+Alle Beispiele nutzen das folgende Array:
+Ts
+```
+dataSource: any[] = [
+  {position: 1, name: 'Hydrogen', weight: 1.0079, symbol: 'H'},
+  {position: 2, name: 'Helium', weight: 4.0026, symbol: 'He'},
+  {position: 3, name: 'Lithium', weight: 6.941, symbol: 'Li'},
+  {position: 4, name: 'Beryllium', weight: 9.0122, symbol: 'Be'},
+  {position: 5, name: 'Boron', weight: 10.811, symbol: 'B'}
+];
+```
 
 ### 1. Simple Table
 [[/lux-common/lux-table/assets/example1.png]]
@@ -387,7 +397,7 @@ Html
 </lux-table>
 ```
 
-### 9. 
+### 9. Responsive
 In der Media-Query "md":
 [[/lux-common/lux-table/assets/example9_1.png]]
 
