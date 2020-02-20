@@ -16,4 +16,5 @@
 - [lux-autocomplete](wiki/lux-autocomplete)
 - [lux-checkbox](wiki/lux-checkbox)
 - [lux-chips](wiki/lux-chips)
+- [lux-datepicker](wiki/lux-datepicker)
 - [lux-toggle](wiki/lux-toggle)
