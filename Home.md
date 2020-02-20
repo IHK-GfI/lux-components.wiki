@@ -15,3 +15,4 @@
 ### Form-Module
 - [lux-autocomplete](wiki/lux-autocomplete)
 - [lux-checkbox](wiki/lux-checkbox)
+- [lux-toggle](wiki/lux-toggle)
