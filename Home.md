@@ -21,4 +21,5 @@
 - [lux-file-list](wiki/lux-file-list)
 - [lux-input](wiki/lux-input)
 - [lux-radio](wiki/lux-radio)
+- [lux-select](wiki/lux-select)
 - [lux-toggle](wiki/lux-toggle)
