@@ -91,7 +91,7 @@
 ## Beispiele
 
 ### 1. Simple Table
-[[/lux-common/lux/assets/example1.png]]
+[[/lux-common/lux-table/assets/example1.png]]
 
 Html
 ```
@@ -116,7 +116,7 @@ Html
 ```
 
 ### 2. Filter
-[[/lux-common/lux/assets/example2.png]]
+[[/lux-common/lux-table/assets/example2.png]]
 
 Html
 ```
@@ -141,7 +141,7 @@ Html
 ```
 
 ### 3. Pagination
-[[/lux-common/lux/assets/example3.png]]
+[[/lux-common/lux-table/assets/example3.png]]
 
 Html
 ```
@@ -166,7 +166,7 @@ Html
 ```
 
 ### 4. Sortable
-[[/lux-common/lux/assets/example4.png]]
+[[/lux-common/lux-table/assets/example4.png]]
 
 Html
 ```
@@ -191,7 +191,7 @@ Html
 ```
 
 ### 5. Filter, Pagination, Sortierung und angepassten Spaltenbreiten 
-[[/lux-common/lux/assets/example5.png]]
+[[/lux-common/lux-table/assets/example5.png]]
 
 Html
 ```
@@ -216,7 +216,7 @@ Html
 ```
 
 ### 6. Custum CSS 
-[[/lux-common/lux/assets/example6.png]]
+[[/lux-common/lux-table/assets/example6.png]]
 
 Ts
 ```
@@ -267,7 +267,7 @@ Html
 ```
 
 ### 7. Async Data
-[[/lux-common/lux/assets/example7.png]]
+[[/lux-common/lux-table/assets/example7.png]]
 
 TestHTTPDAO.ts
 ```
@@ -354,7 +354,7 @@ Html
 ```
 
 ### 8. Multiselect
-[[/lux-common/lux/assets/example8.png]]
+[[/lux-common/lux-table/assets/example8.png]]
 
 Ts
 ```
@@ -389,10 +389,10 @@ Html
 
 ### 9. 
 In der Media-Query "md":
-[[/lux-common/lux/assets/example9_1.png]]
+[[/lux-common/lux-table/assets/example9_1.png]]
 
 In der Media-Query "sm":
-[[/lux-common/lux/assets/example9_2.png]]
+[[/lux-common/lux-table/assets/example9_2.png]]
 
 Html
 ```
