@@ -43,7 +43,7 @@
 ## Beispiele
 
 ### 1. Ohne Formular
-[[/lux-form/lux/assets/example1.png]]
+[[/lux-form/lux-input/assets/example1.png]]
 
 Ts
 ```
@@ -56,7 +56,7 @@ Html
 ```
 
 ### 2. Mit Suffix und Präfix
-[[/lux-form/lux/assets/example2.png]]
+[[/lux-form/lux-input/assets/example2.png]]
 
 Html
 ```
@@ -67,7 +67,7 @@ Html
 ```
 
 ### 3. Mit Formular
-[[/lux-form/lux/assets/example3.png]]
+[[/lux-form/lux-input/assets/example3.png]]
 
 Ts
 ```
