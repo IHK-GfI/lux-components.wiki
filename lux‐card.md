@@ -134,7 +134,8 @@ Html
 ```
 
 ### 4. Dynamische Actions
-[[/lux-layout/lux-card/assets/example4.png]]
+[[/lux-layout/lux-card/assets/example4_1.png]]
+[[/lux-layout/lux-card/assets/example4_2.png]]
 
 Die Aktions werden je nach Platz im Menü versteckt.
 
