@@ -48,7 +48,7 @@ Die LuxListItemComponent entspricht einem einzelnen Eintrag in der Liste.
 | luxClicked | EventEmitter <void> | 1.3.2 | Event, welches beim Klick auf das LuxListItem ausgegeben wird. |  |
 
 ### LuxListItemIconComponent
-Das LuxListItemIconComponent nimmt [lux-icon](wiki/lux‐icon) und [lux-image](wiki/lux‐image) entgegen und stellt diese rechts vom Titel dar.
+Das LuxListItemIconComponent nimmt [lux-icon](lux‐icon) und [lux-image](lux‐image) entgegen und stellt diese rechts vom Titel dar.
 #### Allgemein
 | Name          | Version | Beschreibung       |
 | ------------- | ------- | ------------------ |
