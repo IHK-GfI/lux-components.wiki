@@ -30,3 +30,4 @@
 
 ### Layout-Module
 - [lux-accordion](wiki/lux‐accordion)
+- [lux-app-content](wiki/lux‐app‐content)
