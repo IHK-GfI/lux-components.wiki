@@ -84,7 +84,7 @@ Die Klasse bietet über die statische Methode generateInfo(data: ILuxAppFooterLi
 
 ## Beispiele
 
-### 1. 
+### 1. App-Footer
 [[/lux-layout/lux-app-footer/assets/example1.png]]
 
 Ts

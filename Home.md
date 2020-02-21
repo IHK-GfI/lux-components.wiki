@@ -32,3 +32,4 @@
 - [lux-accordion](wiki/lux‐accordion)
 - [lux-app-content](wiki/lux‐app‐content)
 - [lux-app-footer](wiki/lux‐app‐footer)
+- [lux-app-header](wiki/lux‐app‐header)
