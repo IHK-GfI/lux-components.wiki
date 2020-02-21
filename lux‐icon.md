@@ -7,7 +7,7 @@
 ### Allgemein
 | Name          | Version | Beschreibung     |
 | ------------- | ------- | ---------------- |
-| import        |         | LuxFormModule    |
+| import        |         | LuxIconModule    |
 | selector      | 1.3.2   | lux-icon         |
 
 ### @Input

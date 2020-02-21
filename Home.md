@@ -27,3 +27,6 @@
 ### Icon-Module
 - [lux-icon](wiki/lux‐icon)
 - [lux-image](wiki/lux‐image)
+
+### Layout-Module
+- [lux-accordion](wiki/lux‐accordion)
