@@ -112,7 +112,7 @@ Eigene Dialog-Component müssen diese Klasse via Dependency-Injection besitzen, 
 ## Beispiele
 
 ### 1. Confirm Dialog
-[[/lux-popup/lux/assets/example1.png]]
+[[/lux-popup/lux-dialog/assets/example1.png]]
 
 Ts - Modulimport und EntryComponent setzen
 ```
@@ -176,7 +176,7 @@ Html
 ```
 
 ### 2. Dialog mit eigener Komponente
-[[/lux-popup/lux/assets/example2.png]]
+[[/lux-popup/lux-dialog/assets/example2.png]]
 
 Ts - Modulimport und EntryComponent setzen
 ```
