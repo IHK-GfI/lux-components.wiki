@@ -1,5 +1,5 @@
 ### Action-Module
-- [lux-button](wiki/lux‐button)
+- [lux-button](lux‐button)
 - [lux-link](wiki/lux‐link)
 - [lux-menu](wiki/lux‐menu)
 
