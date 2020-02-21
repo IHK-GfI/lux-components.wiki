@@ -83,7 +83,7 @@ Diese Component kann dazu genutzt werden, einen fixen Footer unterhalb der Menue
 
 ### LuxAppHeaderRightNavComponent
 Die LuxAppHeaderRightNavComponent ermöglicht es ein sogenanntes "Burger-Menu" auf der rechten Seite des Headers einzurichten.
-Dafür einfach die Component in den LuxAppHeaderComponent einbauen und die gewünschte Anzahl an Menueinträgen über LuxMenuItemComponents (siehe LUX-MENU (@TODO - Link)) einsetzen.
+Dafür einfach die Component in den LuxAppHeaderComponent einbauen und die gewünschte Anzahl an Menueinträgen über LuxMenuItemComponents (siehe [lux-menu](lux‐menu)) einsetzen.
 
 | Name          | Version | Beschreibung             |
 | ------------- | ------- | ------------------------ |
@@ -92,7 +92,7 @@ Dafür einfach die Component in den LuxAppHeaderComponent einbauen und die gewü
 ### LuxAppHeaderActionNavComponent
 DieLuxAppHeaderActionNavComponent ermöglicht es zusätzliche Menu-Einträge in dem App-Header einzutragen.
 
-Dafür einfach die Component in den LuxAppHeaderComponent einbauen und die gewünschte Anzahl an Menueinträgen über LuxMenuItemComponents (siehe LUX-MENU (@TODO - Link)) einsetzen.
+Dafür einfach die Component in den LuxAppHeaderComponent einbauen und die gewünschte Anzahl an Menueinträgen über LuxMenuItemComponents (siehe [lux-menu](lux‐menu)) einsetzen.
 
 | Name          | Version | Beschreibung              |
 | ------------- | ------- | ------------------------- |
