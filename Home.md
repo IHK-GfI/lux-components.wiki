@@ -35,3 +35,4 @@
 - [lux-app-header](wiki/lux‐app‐header)
 - [lux-card](wiki/lux‐card)
 - [lux-divider](wiki/lux‐divider)
+- [lux-list](wiki/lux‐list)
