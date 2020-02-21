@@ -1,0 +1,269 @@
+[[/lux-popup/lux-dialog/assets/lux-dialog.png]]
+
+- [Overview / API](#overview--api)
+- [Components](#components)
+- [Classes / Interfaces](#classes--interfaces)
+- [Beispiele](#beispiele)
+- [Zusatzinformationen](#zusatzinformationen)
+
+## Overview / API
+### Allgemein
+| Name          | Version | Beschreibung     |
+| ------------- | ------- | ---------------- |
+| import        |         | LuxPopupsModule  |
+| name          | 1.7.14  | LuxDialogService |
+
+| Funktion | Typ | Beschreibung | 
+| -------- | --- | ------------ |
+| open(config?: ILuxDialogPresetConfig) | LuxDialogRef | Diese Methode öffnet einen Dialog anhand der übergebenen Konfiguration. Titel, Aktionen sowie Inhalt sind über die Konfiguration einstellbar. |
+| openComponent(component: ComponentType<any>, config?: ILuxDialogConfig, data?: any) | LuxDialogRef | Diese Methode öffnet einen Dialog mit der übergebenen Component.  Zusätzlich zur Konfiguration lässt sich noch ein Daten-Objekt übergeben, welches dann von der Component genutzt werden kann.+ |
+
+## Components
+### LuxDialogPresetComponent
+Diese Component wird von dem LuxDialogService genutzt, um einen einfachen Dialog anzuzeigen, diese kann einen Titel, Text sowie bis zu zwei Aktions-Buttons besitzen.
+
+| Name          | Version | Beschreibung      |
+| ------------- | ------- | ----------------- |
+| selector      | 1.7.14  | lux-dialog-preset |
+
+### LuxDialogStructureComponent
+Diese Component dient der Strukturierung von eigenen Dialog-Components und kann LuxDialogTitle-, LuxDialogContent- und LuxDialogActionsComponent via Content-Projection entgegennehmen.
+
+| Name          | Version | Beschreibung         |
+| ------------- | ------- | -------------------- |
+| selector      | 1.7.14  | lux-dialog-structure |
+
+### LuxDialogTitleComponent
+Diese Component dient der Darstellung der Titel-Zeile des Dialogs.
+
+| Name          | Version | Beschreibung     |
+| ------------- | ------- | ---------------- |
+| selector      | 1.7.14  | lux-dialog-title |
+
+### LuxDialogContentComponent
+Diese Component stellt den Inhaltsbereich des Dialogs dar, beispielsweise lassen sich hier Texte, aber auch Formulare verwenden.
+
+| Name          | Version | Beschreibung       |
+| ------------- | ------- | ------------------ |
+| selector      | 1.7.14  | lux-dialog-content |
+
+### LuxDialogActionsComponent
+Diese Component soll die Aktionsschaltflächen des Dialogs darstellen.
+
+| Name          | Version | Beschreibung       |
+| ------------- | ------- | ------------------ |
+| selector      | 1.7.14  | lux-dialog-actions |
+
+## Classes / Interfaces
+### ILuxDialogAction
+Dieses Interface dient der Konfiguration der Aktionsschaltflächen für die LuxDialogPresetComponent.
+
+
+| Name | Typ | Version | Beschreibung | 
+| ---- | --- | ------- | ------------ |
+| label | string | 1.7.14 | Bestimmt das Label dieser Aktionsschaltfläche. |
+| color | 'primary', 'accent', 'warn', '' (alt. 'default') | 1.7.14 | Diese Property legt die Farbe fest ('primary', 'accent', 'warn', '') |
+| raised | boolean | 1.7.14 | Bestimmt ob der Button hervorgehoben dargestellt werden soll. |
+| iconName | string | 1.7.14 | Legt das Icon der Schaltfläche fest. |
+| tagId | string | 1.7.14 | Einzigartige ID für die Erstellung von e2e Tests. |
+| disabled | boolean | 1.7.14 | Bestimmt ob der Button deaktiviert ist. |
+| rounded | boolean | 1.7.14 | Legt den Button als abgerundet fest (er sollte dann kein Label besitzen). |
+
+### ILuxDialogConfig
+Dieses Interface legt die einstellbaren Optionen für die Dialoge fest (LuxDialogPresetComponents und eigen erstellte).
+
+Es existiert ein zusätzliches Objekt DEFAULT_DIALOG_CONF mit zuvor festgelegten Standardwerten die hier ebenfalls angegeben sind.
+
+| Name | Typ | Version | Beschreibung | Standard-Wert | 
+| ---- | --- | ------- | ------------ | ------------- |
+| width | string | 1.7.14  | Bestimmt die Breite des Dialogs. Hier können px-Werte, aber auch %-Werte gesetzt werden. | 'auto' |
+| height | string | 1.7.14 | Bestimmt die Höhe des Dialogs. Hier können px-Werte, aber auch %-Werte gesetzt werden. | 'auto' |
+| panelClass | string, string[] | 1.7.14 | Über diese Property ist es möglich eine einzelne bzw. mehrere CSS-Klassen an den geöffneten Dialog zu setzen. | [] |
+| disableClose | boolean | 1.7.14 | Diese Property bestimmt ob der Dialog nur über die Schaltflächen schließbar ist oder nicht. | true |
+
+### ILuxDialogPresetConfig
+Dieses Interface legt die Optionen für die LuxDialogPresetComponents fest und stellt die entsprechenden Texte, etc. ein.
+ILuxDialogPresetConfig erbt von ILuxDialogConfig.
+
+Es existiert ein zusätzliches Objekt DEFAULT_DIALOG_PRESET_CONF mit zuvor festgelegten Standardwerten die hier ebenfalls angegeben sind.
+
+| Name | Typ | Version | Beschreibung | Standard-Wert | 
+| ---- | --- | ------- | ------------ | ------------- |
+| confirmAction | 1.7.14 | ILuxDialogAction | Über diese Property lässt sich der "Bestätigen"-Button konfigurieren. | { label: 'Bestätigen', raised: true } |
+| declineAction | 1.7.14 | ILuxDialogAction | Über diese Property lässt sich der "Ablehnen"-Button konfigurieren. | { label: 'Ablehnen', raised: true } |
+| title | 1.7.14 | string | Diese Eigenschaft bestimmt den Titel des Dialogs. | '' |
+| content | 1.7.14 | string | Diese Eigenschaft legt den Inhalt des Dialogs fest. | '' |
+| contentTemplate | 1.7.14 | TemplateRef<any> | Alternativ lässt sich zum content auch ein TemplateRef übergeben, welches kompliziertere HTML-Strukturen als einen Text enthalten kann. | undefined |
+
+### LuxDialogRef
+Diese Klasse wird von den open- und openComponent-Funktionen des LuxDialogServices zurückgegeben und ermöglichen über Observable-Properties auf das Schließen des Dialogs zu reagieren.
+Eigene Dialog-Component müssen diese Klasse via Dependency-Injection besitzen, um den Dialog schließen zu können und um das übergebene data-Objekt wieder abzufragen.
+
+| Name | Typ | Version | Beschreibung |
+| ---- | --- | ------- | ------------ |
+| componentInstance | 1.7.14 | ComponentInstance | Diese Property enthält die aktuelle Component des Dialogs. |
+| dialogConfirmed | 1.7.14 | Observable<void> | Über diese Property kann auf einen "positiven" Abschluss des Dialogs reagiert werden. Einschränkung:  Dieses Observable erhält von LuxDialogPresetComponents beim Klick auf den "Bestätigen"-Button, eigene Dialog-Components müssen dafür die closeDialog-Funktion mit dem Parameter-Wert "true" aufrufen. |
+| dialogDeclined | 1.7.14 | Observable<void> | Über diese Property kann auf einen "negativen" Abschluss des Dialogs reagiert werden. Einschränkung:  Dieses Observable erhält von LuxDialogPresetComponents beim Klick auf den "Ablehnen"-Button, eigene Dialog-Components müssen dafür die closeDialog-Funktion mit dem Parameter-Wert "false" aufrufen. |
+| dialogClosed | 1.7.14 | Observable<any> | Über diese Property kann auf einen Abschluss des Dialogs reagiert werden. Dieses Observable erhält immer einen Wert, wenn der Dialog geschlossen wird (unabhängig ob abgelehnt oder bestätigt). |
+| data | 1.7.14 | any | Erhält optional Informationen für die Dialog-Component, die diese für die Darstellung/Bearbeitung benötigt. Für LuxDialogPresetComponents entspricht dieser Wert der Konfigurations-Wert aus der open-Funktion. |
+| init() | 1.7.14 | Methode | Initialisiert diese Component neu und resettet dabei alle Properties. |
+| closeDialog(result?: any) | 1.7.14 | Methode | Schließt den aktuellen Dialog und löst anschließend je nach Bedingungen dialogDeclined oder dialogConfirmed, aber immer dialogClosed aus. DialogClosed kann optional noch ein result-Objekt beinhalten. |
+
+## Beispiele
+
+### 1. Confirm Dialog
+[[/lux-popup/lux/assets/example1.png]]
+
+Ts - Modulimport und EntryComponent setzen
+```
+@NgModule({
+  imports: [
+    LuxPopupsModule,
+  ],
+  providers: [
+    LuxDialogService,
+  ]
+})
+export class BeispielModule {
+}
+```
+
+Ts
+```
+dialogConfig: ILuxDialogPresetConfig = {
+    title: 'Daten löschen?',
+    content: 'Ihre Date werden endgültig gelöscht. Das Löschen kann nicht rückgängig gemacht werden.',
+    disableClose: true,
+    width: 'auto',
+    height: 'auto',
+    panelClass: [],
+    confirmAction: {
+      label: 'Löschen',
+      raised: true,
+      color: 'warn'
+    },
+    declineAction: {
+      label: 'Abbrechen',
+      raised: true,
+      color: ''
+    }
+};
+ 
+constructor(private dialogService: LuxDialogService) {
+}
+ 
+openDialog() {
+    const dialogRef = this.dialogService.open(this.dialogConfig);
+ 
+    dialogRef.dialogClosed.subscribe((result: any) => {
+        console.log('dialogClosed', result);
+    });
+ 
+    dialogRef.dialogDeclined.subscribe((result: any) => {
+        console.log('dialogDeclined');
+    });
+ 
+    dialogRef.dialogConfirmed.subscribe((result: any) => {
+        console.log('dialogConfirmed');
+    });
+}
+```
+
+Html
+```
+<lux-button luxLabel="Öffnen" (luxClicked)="openDialog()">
+</lux-button>
+```
+
+### 2. Dialog mit eigener Komponente
+[[/lux-popup/lux/assets/example2.png]]
+
+Ts - Modulimport und EntryComponent setzen
+```
+@NgModule({
+  imports: [
+    LuxPopupsModule,
+  ],
+  providers: [
+    LuxDialogService,
+  ],
+  entryComponents: [
+    ExampleDialogComponent
+  ]
+})
+export class BeispielModule {
+}
+```
+
+Ts - Aufrufer
+```
+dialogConfig: ILuxDialogConfig = {
+    disableClose: true,
+    width: 'auto',
+    height: 'auto',
+    panelClass: [],
+};
+ 
+// Das hier könnte auch jedes andere Objekt sein, Hauptsache ExampleDialogComponent kann dieses Objekt interpretieren
+data: string = 'Im nächsten Fenster können Sie den Vorgang widerrufen.';
+ 
+constructor(private dialogService: LuxDialogService) {
+}
+ 
+openDialog() {
+    const dialogRef = this.dialogService.openComponent(ExampleDialogComponent, this.dialogConfig, this.data);
+ 
+    dialogRef.dialogClosed.subscribe((result: any) => {
+        console.log(dialogClosed', result);
+    });
+}
+```
+
+Html - Aufrufer
+```
+<lux-button luxLabel="Öffnen" (luxClicked)="openDialog()">
+</lux-button>
+```
+
+Html - Dialog
+```
+<lux-dialog-structure>
+  <lux-dialog-title>
+    <div fxLayout="row" fxLayoutAlign="space-between center">
+      <span fxFlex="0 0 auto">Speichern</span>
+      <span fxFlex="0 0 auto"><i>Sichern Sie Ihre Daten</i></span>
+    </div>
+  </lux-dialog-title>
+  <lux-dialog-content>
+    <div fxLayout="column" fxLayoutGap="8px">
+      <span>Ihre Daten werden im Anschluss an diesen Dialog gespeichert.</span>
+      <span>{{ luxDialogRef.data }}</span>
+      <b>Zusatzinformationen</b>
+      <lux-textarea luxLabel="Anmerkung" luxPlaceholder="Tragen Sie hier Ihre Anmerkungen ein">
+      </lux-textarea>
+      <lux-toggle luxLabel="AGB gelesen"
+                  luxHint="Ich habe die AGB und Datenschutzvereinbarungen gelesen und akzeptiere diese."
+                  [luxRequired]="true" #agbAcceptedToggle>
+      </lux-toggle>
+    </div>
+  </lux-dialog-content>
+  <lux-dialog-actions>
+    <lux-button luxLabel="OK" luxColor="primary" [luxDisabled]="!agbAcceptedToggle.luxChecked" [luxRaised]="true"
+                (luxClicked)="luxDialogRef.closeDialog(true)"></lux-button>
+  </lux-dialog-actions>
+</lux-dialog-structure>
+```
+
+Ts - Dialog
+```
+constructor(public luxDialogRef: LuxDialogRef) {
+}
+ 
+ngOnInit() {
+}
+```
+
+## Zusatzinformationen
+Über den LuxDialogService lassen sich modale Dialoge öffnen, welche entweder einfache Abfragen ("Möchten Sie wirklich löschen?" "Ja", "Nein") anbieten können, aber auch kompliziertere Abfragen mit Formular-Elementen, etc.
+
+Mithilfe der "open"-Funktion lassen sich schnell leicht konfigurierbare Dialoge öffnen, mit "openComponent" können eigen erstellte Dialoge angezeigt werden.
