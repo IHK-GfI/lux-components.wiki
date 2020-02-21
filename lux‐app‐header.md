@@ -33,7 +33,7 @@ Komponente zur Darstellung des Applikations-Headers. Hier können ein seitliches
 #### @Input
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
-| luxDashboardLink | string | 1.7.3 | Link zum Dashboard (z.B. http://dashboardrt.cloudapps.gfi.ihk.de/DashboardRT/dashboard) Kann auf externe Seiten, aber auch auf andere Routen innerhalb der Applikation verweisen. Für Routen in der Applikation den Link mit einem Slash ( / ) beginnen. | undefined |
+| luxDashboardLink | string | 1.7.3 | Link zum Dashboard. Kann auf externe Seiten, aber auch auf andere Routen innerhalb der Applikation verweisen. Für Routen in der Applikation den Link mit einem Slash ( / ) beginnen. | undefined |
 | luxDashboardLinkTitle | string | 1.7.3 | Titel für den Menüeintrag des Dashboardlinks. | LUX Dashboard |
 | luxOpenLinkBlank | boolean | 1.7.3 | Öffnet den Link (vorausgesetzt es handelt sich um einen Link der nicht innerhalb der Applikation navigiert) in einem neuen Browser-Tab. | true |
 
