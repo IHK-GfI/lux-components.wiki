@@ -57,8 +57,8 @@ Das LuxListItemIconComponent nimmt [lux-icon](lux‐icon) und [lux-image](lux‐
 #### ng-content
 | Name | Typ | Version | Beschreibung | Standard-Wert |
 | ---- | --- | ------- | ------------ | ------------- |
-| [lux-icon](wiki/lux‐icon) | 1.3.2 | Selector des . |  Siehe [lux-icon](wiki/lux‐icon). |  |
-| [lux-image](wiki/lux‐image) | 1.3.2 | Selector des . | Siehe [lux-image](wiki/lux‐image). |   |
+| [lux-icon](lux‐icon) | 1.3.2 | Selector des . |  Siehe [lux-icon](lux‐icon). |  |
+| [lux-image](lux‐image) | 1.3.2 | Selector des . | Siehe [lux-image](lux‐image). |   |
 
 ### LuxListItemContentComponent
 Diese Component umfasst den eigentlichen Inhalt des Listeneintrags.
