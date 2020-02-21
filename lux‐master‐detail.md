@@ -2,7 +2,6 @@
 
 - [Overview / API](#overview--api)
 - [Components](#components)
-- [Classes / Interfaces](#classes--interfaces)
 - [Beispiele](#beispiele)
 - [Zusatzinformationen](#zusatzinformationen)
 
