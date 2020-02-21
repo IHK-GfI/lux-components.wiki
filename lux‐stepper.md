@@ -29,14 +29,12 @@
 | luxFinishButtonConfig | ILuxStepperButtonConfig | 1.5.4 | Konfigurations-Objekt, welches die Anpassung des Abschließen-Buttons regelt. Mögliche Optionen sind im Interface ILuxStepperButtonConfig eingetragen. | { label: 'Abschließen', color: 'primary', iconName: undefined, alignIconWithLabel: undefined} |
 | luxNumberAlignLeft | boolean | 1.5.4 | Bestimmt ob der Inhalt in einem number-Input-Feld links- oder rechtsbündig dargestellt wird. | false |
 
+### @Output
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
 | luxFinishButtonClicked | EventEmitter<void> | 1.5.3 | Gibt das ein Event aus, sobald der Abschließen-Button angeklickt wurde. Der Button ist nur im letzten Step verfügbar. |  |
 | luxStepChanged | EventEmitter< StepperSelectionEvent> | 1.5.10 | Das Event wird immer gefeuert, wenn ein neuer Schritt ausgewählt wird. Die Event-Payload ist vom Typ StepperSelectionEvent. |  |
 | luxCurrentStepNumberChange | EventEmitter<number> | 1.5.11 | Gibt ein Event mit der aktuellen Step-Nummer aus, ermöglicht das Two-Way-Binding an luxCurrentStepNumber. |  |
-
-### @Output
-
 
 ## Components
 ### LuxStepComponent
