@@ -38,3 +38,4 @@
 - [lux-list](lux‐list)
 - [lux-master-detail](lux‐master‐detail)
 - [lux-panel](lux‐panel)
+- [lux-stepper](lux‐stepper)
