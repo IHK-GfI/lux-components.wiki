@@ -171,7 +171,7 @@ Html
 ```
 
 ### 3. Erweiterbares Menü
-[[/lux-layout/lux-app-header/assets/example3.png]]
+[[/lux-layout/lux-app-header/assets/example3.gif]]
 
 Html
 ```
