@@ -36,3 +36,4 @@
 - [lux-card](lux‐card)
 - [lux-divider](lux‐divider)
 - [lux-list](lux‐list)
+- [lux-master-detail](lux‐master‐detail)
