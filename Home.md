@@ -43,4 +43,5 @@
 - [lux-tile](lux‐tile)
 
 ## Popup-Module
-- [lux-Dialog](lux‐dialog)
+- [lux-dialog](lux‐dialog)
+- [lux-snackbar](lux‐snackbar)
