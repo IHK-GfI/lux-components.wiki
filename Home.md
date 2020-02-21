@@ -40,3 +40,4 @@
 - [lux-panel](lux‐panel)
 - [lux-stepper](lux‐stepper)
 - [lux-tabs](lux‐tabs)
+- [lux-tile](lux‐tile)
