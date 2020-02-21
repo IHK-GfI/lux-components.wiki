@@ -49,6 +49,21 @@ Diese Klasse ermöglicht die Konfiguration der anzuzeigenden Snackbar.
 ### 1. Snackbar mit Text
 [[/lux-popup/lux-snackbar/assets/example1.png]]
 
+Ts - Modulimport und EntryComponent setzen
+```
+@NgModule({
+  imports: [
+    LuxPopupsModule,
+  ],
+  providers: [
+    LuxSnackbarService,
+  ], 
+  entryComponents: [LuxSnackbarComponent]
+})
+export class BeispielModule {
+}
+```
+
 Ts
 ```
 import {LuxSnackbarService} from "lux-components";
@@ -61,6 +76,21 @@ constructor(private snackbar: LuxSnackbarService) {
 
 ### 2. Snackbar mit Icon und Action
 [[/lux-popup/lux-snackbar/assets/example2.png]]
+
+Ts - Modulimport und EntryComponent setzen
+```
+@NgModule({
+  imports: [
+    LuxPopupsModule,
+  ],
+  providers: [
+    LuxSnackbarService,
+  ], 
+  entryComponents: [LuxSnackbarComponent]
+})
+export class BeispielModule {
+}
+```
 
 Ts
 ```
