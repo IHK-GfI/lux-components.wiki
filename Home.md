@@ -11,6 +11,7 @@
   - [Icon-Module](#icon-module)
   - [Layout-Module](#layout-module)
   - [Lookup-Module](#lookup-module)
+  - [Pipes-Module](#pipes-module)
   - [Popup-Module](#popup-module)
 - [Directives](#directives)
 - [Pipes](#pipes)
