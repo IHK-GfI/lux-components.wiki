@@ -115,4 +115,4 @@ Allgemein
 Diese Komponente zeigt eine navigierbare Reihe von Nachrichten an. Jede einzelne Nachricht besitzt einen Text und wahlweise ein Icon sowie eine Farbe (siehe LuxBackgroundColorsEnum).
 Es ist außerdem möglich mehrere Reihen von Nachrichten untereinander anzuzeigen.
 
-LUX-HTTP-ERROR (@TODO - Link) nutzt diese Komponente zur Darstellung von Fehlermeldungen.
+[lux-http-error](lux‐http‐error) nutzt diese Komponente zur Darstellung von Fehlermeldungen.
