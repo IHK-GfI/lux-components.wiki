@@ -1,4 +1,4 @@
-[[/lux-file-preview/lux/assets/lux-file-preview.png]]
+[[/lux-file-preview/lux-file-preview/assets/lux-file-preview.png]]
 
 - [Overview / API](#overview--api)
 - [Classes / Services](#classes--services)
@@ -45,8 +45,8 @@ Wichtig! Bevor die LuxFilePreview verwendet werden kann, muss das JAST-Projekt e
 ## Beispiele
 Wichtig! Bitte alle Hinweise auf dem Tab "Overview / API" beachten!!!
 ### 1. Mit Formular
-[[/lux-file-preview/lux/assets/example1_1.png]]
-[[/lux-file-preview/lux/assets/example1_2.png]]
+[[/lux-file-preview/lux-file-preview/assets/example1_1.png]]
+[[/lux-file-preview/lux-file-preview/assets/example1_2.png]]
 
 Ts
 ```
