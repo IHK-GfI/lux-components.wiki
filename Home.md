@@ -101,7 +101,7 @@ Details befinden sich auf der [Config](config)-Seite.
 - [lux-lookup-label](lux‐lookup‐label)
 
 ## Pipes-Module
-- [luxPropertyFromObject](luxpropertypromobject)
+- [luxPropertyFromObject](luxpropertyfromobject)
 
 ### Popup-Module
 - [lux-dialog](lux‐dialog)
