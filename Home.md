@@ -53,6 +53,7 @@ Details befinden sich auf der [Config](config)-Seite.
 - [luxInfiniteScroll](luxinfinitescroll)
 - [luxRipple](luxripple)
 - [luxTabIndex](luxtabindex)
+- [luxTooltip](luxtooltip)
 
 ### Error-Module
 - [lux-error-page](lux‐error‐page)

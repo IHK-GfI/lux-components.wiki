@@ -1,4 +1,4 @@
-[[/lux-directives/luxBadgeNotification/assets/example1.png]]
+[[/lux-directives/luxBadgeNotification/assets/luxBadgeNotification.png]]
 
 - [Overview / API](#overview--api)
 - [Beispiele](#beispiele)
