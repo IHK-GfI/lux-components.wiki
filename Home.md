@@ -32,6 +32,7 @@ Details befinden sich auf der [Config](config)-Seite.
 
 ### Error-Module
 - [lux-error-page](lux‐error‐page)
+- [lux-http-error](lux‐http‐error)
 
 ### File-Preview-Module
 - [lux-file-preview](lux‐file‐preview)
