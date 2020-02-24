@@ -52,6 +52,7 @@ Details befinden sich auf der [Config](config)-Seite.
 - [luxBadgeNotification](luxbadgenotification)
 - [luxInfiniteScroll](luxinfinitescroll)
 - [luxRipple](luxripple)
+- [luxTabIndex](luxtabindex)
 
 ### Error-Module
 - [lux-error-page](lux‐error‐page)
