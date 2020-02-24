@@ -103,6 +103,7 @@ Details befinden sich auf der [Config](config)-Seite.
 ## Pipes-Module
 - [luxPropertyFromObject](luxpropertyfromobject)
 - [luxRelativeTimestamp](luxrelativetimestamp)
+- [luxRenderProperty](luxrenderproperty)
 
 ### Popup-Module
 - [lux-dialog](lux‐dialog)
