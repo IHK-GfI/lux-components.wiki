@@ -45,6 +45,7 @@ Details befinden sich auf der [Config](config)-Seite.
 ### Directives-Module
 - [luxAriaDescribedby](luxariadescribedby)
 - [luxAriaExpanded](luxariaexpanded)
+- [luxAriaHasPopup](luxariahaspopup)
 
 ### Error-Module
 - [lux-error-page](lux‐error‐page)
