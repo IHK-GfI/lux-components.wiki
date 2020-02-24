@@ -50,6 +50,7 @@ Details befinden sich auf der [Config](config)-Seite.
 - [luxAriaLabel](luxarialabel)
 - [luxAriaRole](luxariarole)
 - [luxBadgeNotification](luxbadgenotification)
+- [luxInfiniteScroll](luxinfinitescroll)
 
 ### Error-Module
 - [lux-error-page](lux‐error‐page)
