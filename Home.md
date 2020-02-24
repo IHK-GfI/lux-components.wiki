@@ -83,6 +83,7 @@ Details befinden sich auf der [Config](config)-Seite.
 ### Lookup-Module
 - [lux-lookup-autocomplete](lux‐lookup‐autocomplete)
 - [lux-lookup-combobox](lux‐lookup‐combobox)
+- [lux-lookup-label](lux‐lookup‐label)
 
 ### Popup-Module
 - [lux-dialog](lux‐dialog)

@@ -15,8 +15,8 @@
 ### @Input
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
-| luxMultiple | boolean | 1.5.14 | ErmÃ¶glicht die Mehrfachauswahl in der Combobox. | 250 |
-| luxEntryBlockSize | number | 1.5.14 | Bestimmt wie viele Elemente in der Selection-Box auf einmal angezeigt werden, fÃ¼r weitere Elemente kann der Anwender in dem Fenster herunterscrollen. | 50 |
+| luxMultiple | boolean | 1.5.14 | Ermöglicht die Mehrfachauswahl in der Combobox. | 250 |
+| luxEntryBlockSize | number | 1.5.14 | Bestimmt wie viele Elemente in der Selection-Box auf einmal angezeigt werden, für weitere Elemente kann der Anwender in dem Fenster herunterscrollen. | 50 |
 | luxLookupId | string | 1.5.14 | Enthält die ID, die diese Lookup-Komponente kennzeichnet. Wichtig: Muss definiert sein, da der LuxLookupHandler das Laden der Daten hierüber anstößt. | undefined |
 | luxTableNo | number | 1.5.14 | Bestimmt die Schlüsseltabelle, aus welcher die Daten geladen werden sollen. Kann einfach als Number-Wert übergeben werden (z.B: 1032) | undefined |
 | luxRenderProp | string | Function | 1.5.14 | Enthält die Property, welche für die Darstellung einzelnen Schlüsseltabelleneinträge genutzt wird. Wahlweise kann hier auch eine Funktion mitgegeben werden, welche als Parameter ein Objekt vom Typ LuxLookupTableEntry enthält und einen String als Rückgabewert besitzt. |
