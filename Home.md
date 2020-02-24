@@ -1,4 +1,5 @@
 ## LUX-Components
+- [Demo](#demo)
 - [Config](#config)
 - [Modules](#modules)
   - [Action-Module](#action-module)
@@ -12,6 +13,15 @@
 - [Directives](#directives)
 - [Pipes](#pipes)
 - [Util](#util)
+
+## Demo
+Die LUX-Components enthalten auch eine Demo.
+- LUX-Components via Git runterladen. 
+- In das entsprechende Verzeichnis wechseln.
+- npm install ausführen.
+- ng serve ausführen.
+- http://localhost:4200/ öffnen.
+- Ausprobieren!
 
 ## Config
 Die LUX-Components können über die globale Konfiguration angepasst werden. 
