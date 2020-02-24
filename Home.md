@@ -1,16 +1,33 @@
-## Action-Module
+## LUX-Components
+- [Config](#config)
+- [Modules](#modules)
+  - [Action-Module](#action-module)
+  - [Common-Module](#common-Module)
+  - [Form-Module](#form-module)
+  - [Icon-Module](#icon-module)
+  - [Layout-Module](#layout-module)
+  - [Popup-Module](#popup-module)
+- [Directives](#directives)
+- [Pipes](#pipes)
+
+## Config
+Die LUX-Components können über die globale Konfiguration angepasst werden. 
+Details befinden sich auf der [Config](config)-Seite. 
+
+## Modules
+### Action-Module
 - [lux-button](lux‐button)
 - [lux-link](lux‐link)
 - [lux-menu](lux‐menu)
 
-## Common-Module
+### Common-Module
 - [lux-badge](lux‐badge)
 - [lux-label](lux‐label)
 - [lux-message-box](lux‐message‐box)
 - [lux-progress](lux‐progress)
 - [lux-table](lux‐table)
 
-## Form-Module
+### Form-Module
 - [lux-autocomplete](lux‐autocomplete)
 - [lux-checkbox](lux‐checkbox)
 - [lux-chips](lux‐chips)
@@ -24,11 +41,11 @@
 - [lux-textarea](lux‐textarea)
 - [lux-toggle](lux‐toggle)
 
-## Icon-Module
+### Icon-Module
 - [lux-icon](lux‐icon)
 - [lux-image](lux‐image)
 
-## Layout-Module
+### Layout-Module
 - [lux-accordion](lux‐accordion)
 - [lux-app-content](lux‐app‐content)
 - [lux-app-footer](lux‐app‐footer)
@@ -42,6 +59,11 @@
 - [lux-tabs](lux‐tabs)
 - [lux-tile](lux‐tile)
 
-## Popup-Module
+### Popup-Module
 - [lux-dialog](lux‐dialog)
 - [lux-snackbar](lux‐snackbar)
+
+## Directives
+
+## Pipes
+

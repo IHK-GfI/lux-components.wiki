@@ -391,7 +391,7 @@ Beispiel:
 ```
 
 ### Konfigurations-Optionen
-Durch Nutzung des LUX-COMPONENTS-CONFIG-Module (@TODO - Link) kann für die LuxStepComponent bestimmt werden, dass der Text in den LuxStepComponents immer in Großbuchstaben ausgegeben wird. 
+Durch Nutzung der [LUX-Components-Config](config) kann für die LuxStepComponent bestimmt werden, dass der Text in den LuxStepComponents immer in Großbuchstaben ausgegeben wird. 
 Will man die LuxSteps als Ausnahmen für die Ausgabe in Großbuchstaben hinzufügen, muss der Selektor "lux-step" dem Config-Module übergeben werden.
 
 Standardmäßig werden die Texte der Steps immer in Großbuchstaben angezeigt.

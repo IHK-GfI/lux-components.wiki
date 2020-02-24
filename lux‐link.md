@@ -68,7 +68,7 @@ Html
 ## Zusatzinformationen
 
 ### Konfigurationsoptionen
-Durch Nutzung des LUX-Components-CONFIG-Module (@TODO - Link) kann für diese Component bestimmt werden, dass der Text immer in Großbuchstaben ausgegeben wird. 
+Durch Nutzung der [LUX-Components-Config](config) kann für diese Component bestimmt werden, dass der Text immer in Großbuchstaben ausgegeben wird. 
 Will man die LuxButtons als Ausnahmen für die Ausgabe in Großbuchstaben hinzufügen, muss der Selektor "lux-button" dem Config-Module übergeben werden.
 
 Standardmäßig werden die Texte der Buttons immer in Großbuchstaben angezeigt.
