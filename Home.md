@@ -3,8 +3,8 @@
 - [Config](#config)
 - [Modules](#modules)
   - [Action-Module](#action-module)
-  - [Common-Module](#common-Module)
-  - [Directive-Module](#directive-Module)
+  - [Common-Module](#common-module)
+  - [Directives-Module](#directives-module)
   - [Error-Module](#error-module)
   - [Form-Module](#form-module)
   - [File-Preview-Module](#file-preview-module)
@@ -42,8 +42,9 @@ Details befinden sich auf der [Config](config)-Seite.
 - [lux-progress](lux‐progress)
 - [lux-table](lux‐table)
 
-### Directive-Module
-- [lux-aria-describedby](lux‐aria‐describedby)
+### Directives-Module
+- [luxAriaDescribedby](luxariadescribedby)
+- [luxAriaExpanded](luxariaexpanded)
 
 ### Error-Module
 - [lux-error-page](lux‐error‐page)

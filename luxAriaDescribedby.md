@@ -11,7 +11,7 @@ um möglichst barrierefreie Anwendungen zu erstellen.
 | Name          | Version | Beschreibung         |
 | ------------- | ------- | -------------------- |
 | import        |         | LuxDirectivesModule  |
-| selector      | 1.7.15  | lux-aria-describedby |
+| selector      | 1.7.15  | luxAriaDescribedby   |
 
 ### @Input
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
