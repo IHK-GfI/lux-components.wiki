@@ -9,6 +9,7 @@
   - [Popup-Module](#popup-module)
 - [Directives](#directives)
 - [Pipes](#pipes)
+- [Util](#util)
 
 ## Config
 Die LUX-Components können über die globale Konfiguration angepasst werden. 
@@ -67,3 +68,5 @@ Details befinden sich auf der [Config](config)-Seite.
 
 ## Pipes
 
+## Util
+Details sind auf der [Util](#util)-Seite beschrieben. 
