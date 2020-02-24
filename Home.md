@@ -9,6 +9,7 @@
   - [File-Preview-Module](#file-preview-module)
   - [Icon-Module](#icon-module)
   - [Layout-Module](#layout-module)
+  - [Lookup-Module](#lookup-module)
   - [Popup-Module](#popup-module)
 - [Directives](#directives)
 - [Pipes](#pipes)
@@ -78,6 +79,9 @@ Details befinden sich auf der [Config](config)-Seite.
 - [lux-stepper](lux‐stepper)
 - [lux-tabs](lux‐tabs)
 - [lux-tile](lux‐tile)
+
+### Lookup-Module
+- [lux-lookup-autocomplete](lux‐lookup‐autocomplete)
 
 ### Popup-Module
 - [lux-dialog](lux‐dialog)
