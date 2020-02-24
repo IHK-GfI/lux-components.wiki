@@ -99,6 +99,9 @@ Details befinden sich auf der [Config](config)-Seite.
 - [lux-lookup-combobox](lux‐lookup‐combobox)
 - [lux-lookup-label](lux‐lookup‐label)
 
+## Pipes-Module
+- [luxPropertyFromObject](luxpropertypromobject)
+
 ### Popup-Module
 - [lux-dialog](lux‐dialog)
 - [lux-snackbar](lux‐snackbar)
