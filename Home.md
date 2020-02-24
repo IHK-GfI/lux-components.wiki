@@ -51,6 +51,7 @@ Details befinden sich auf der [Config](config)-Seite.
 - [luxAriaRole](luxariarole)
 - [luxBadgeNotification](luxbadgenotification)
 - [luxInfiniteScroll](luxinfinitescroll)
+- [luxRipple](luxripple)
 
 ### Error-Module
 - [lux-error-page](lux‐error‐page)
