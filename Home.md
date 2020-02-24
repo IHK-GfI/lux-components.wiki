@@ -28,6 +28,9 @@ Details befinden sich auf der [Config](config)-Seite.
 - [lux-progress](lux‐progress)
 - [lux-table](lux‐table)
 
+### File-Preview-Module
+- [lux-file-preview](lux‐file‐preview)
+
 ### Form-Module
 - [lux-autocomplete](lux‐autocomplete)
 - [lux-checkbox](lux‐checkbox)
