@@ -48,6 +48,7 @@ Details befinden sich auf der [Config](config)-Seite.
 - [luxAriaHasPopup](luxariahaspopup)
 - [luxAriaHidden](luxariahidden)
 - [luxAriaLabel](luxarialabel)
+- [luxAriaRole](luxariarole)
 
 ### Error-Module
 - [lux-error-page](lux‐error‐page)
