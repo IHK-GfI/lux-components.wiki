@@ -3,6 +3,7 @@
 - [Modules](#modules)
   - [Action-Module](#action-module)
   - [Common-Module](#common-Module)
+  - [Error-Module](#error-module)
   - [Form-Module](#form-module)
   - [File-Preview-Module](#file-preview-module)
   - [Icon-Module](#icon-module)
@@ -28,6 +29,9 @@ Details befinden sich auf der [Config](config)-Seite.
 - [lux-message-box](lux‐message‐box)
 - [lux-progress](lux‐progress)
 - [lux-table](lux‐table)
+
+### Error-Module
+- [lux-error-page](lux‐error‐page)
 
 ### File-Preview-Module
 - [lux-file-preview](lux‐file‐preview)
