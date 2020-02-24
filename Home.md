@@ -69,4 +69,4 @@ Details befinden sich auf der [Config](config)-Seite.
 ## Pipes
 
 ## Util
-Details sind auf der [Util](#util)-Seite beschrieben. 
+Details sind auf der [Util](util)-Seite beschrieben. 
