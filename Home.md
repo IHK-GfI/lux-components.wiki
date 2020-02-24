@@ -49,6 +49,7 @@ Details befinden sich auf der [Config](config)-Seite.
 - [luxAriaHidden](luxariahidden)
 - [luxAriaLabel](luxarialabel)
 - [luxAriaRole](luxariarole)
+- [luxBadgeNotification](luxbadgenotification)
 
 ### Error-Module
 - [lux-error-page](lux‐error‐page)
