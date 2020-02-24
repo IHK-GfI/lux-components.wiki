@@ -49,6 +49,6 @@ const myConfiguration: LuxComponentsConfigParameters = {
 
 Html
 ```
-<lux-lookup-label luxLookupId="beispiel" luxTableNo="500211" luxTableKey="23" luxBezeichnung="lang">
+<lux-lookup-label luxLookupId="beispiel" luxTableNo="1002" luxTableKey="4" luxBezeichnung="lang">
 </lux-lookup-label>
 ```
