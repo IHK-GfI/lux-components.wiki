@@ -1,11 +1,9 @@
 [[/lux-error/lux-error-page/assets/lux-error-page.png]]
 
 - [Overview / API](#overview--api)
-- [Components](#components)
 - [Services](#services)
 - [Classes / Interfaces](#classes--interfaces)
 - [Beispiele](#beispiele)
-- [Zusatzinformationen](#zusatzinformationen)
 
 ## Overview / API
 ### Allgemein
