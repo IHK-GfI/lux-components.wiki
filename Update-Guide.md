@@ -9,7 +9,7 @@ ausgeführt werden.
    ```
 1. Update auf die nächste Version durchführen.
    ```bash
-   npx @angular/cli@8 generate @ihk-gfi/lux-components-update:lux-version-x.y.z
+   ng generate @ihk-gfi/lux-components-update:lux-version-x.y.z
    ```
 1. Manuelle Schritte aus dem Update Guide ausführen!!!
 
