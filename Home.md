@@ -1,5 +1,6 @@
 ## LUX-Components
 - [Demo](#demo)
+- [Update Guide](#update-guide)
 - [Config](#config)
 - [Modules](#modules)
   - [Action-Module](#action-module)
@@ -13,8 +14,6 @@
   - [Lookup-Module](#lookup-module)
   - [Pipes-Module](#pipes-module)
   - [Popup-Module](#popup-module)
-- [Directives](#directives)
-- [Pipes](#pipes)
 - [Util](#util)
 
 ## Demo
@@ -25,6 +24,9 @@ Die LUX-Components enthalten auch eine Demo.
 - ng serve ausführen.
 - http://localhost:4200/ öffnen.
 - Ausprobieren!
+
+## Update Guide
+Details sind auf der [Update Guide](update-guide)-Seite beschrieben. 
 
 ## Config
 Die LUX-Components können über die globale Konfiguration angepasst werden. 
@@ -108,10 +110,6 @@ Details befinden sich auf der [Config](config)-Seite.
 ### Popup-Module
 - [lux-dialog](lux‐dialog)
 - [lux-snackbar](lux‐snackbar)
-
-## Directives
-
-## Pipes
 
 ## Util
 Details sind auf der [Util](util)-Seite beschrieben. 
