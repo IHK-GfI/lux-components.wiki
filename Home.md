@@ -1,6 +1,6 @@
 ## LUX-Components
 - [Demo](#demo)
-- [Update Guide](#update-guide)
+- [Update Guide](update-guide)
 - [Config](#config)
 - [Modules](#modules)
   - [Action-Module](#action-module)
@@ -14,7 +14,7 @@
   - [Lookup-Module](#lookup-module)
   - [Pipes-Module](#pipes-module)
   - [Popup-Module](#popup-module)
-- [Util](#util)
+- [Util](util)
 
 ## Demo
 Die LUX-Components enthalten auch eine Demo.
