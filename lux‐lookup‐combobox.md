@@ -34,6 +34,7 @@
 | luxControlValidators | ValidatorFn, ValidatorFn[] | 1.7.1 | Validator-Funktion oder ein Array von Validator-Funktionen, die für diese Component hereingereicht werden können. Diese werden nur für nicht-ReactiveForms-Components angewendet und sollen so eine Validierung für "normale" Komponenten ermöglichen. | undefined |
 | luxLabel | string | 1.7.11 | Property welche ein Label oberhalb der FormComponent (Ausnahme: LuxToggle und LuxCheckbox, diese stellen das Label rechts von der Schaltfläche dar) darstellt. | undefined |
 | luxHint | string | 1.7.11 | Property, welche einen Tipp/Text unterhalb der FormComponent darstellt. | undefined |
+| luxWithEmptyEntry | boolean | 1.8.7 | Bestimmt ob ein zusätzlicher leerer Eintrag in der Auswahl angezeigt wird | true |
 
 ### @Output
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
