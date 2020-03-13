@@ -18,6 +18,11 @@
 | ---- | --- | ------- | ------------ | ------------- |
 | luxVersion | string | 1.4.7 | Ein App-Version (z.B. 1.0.0). Die Version wird allerdings nur in Bildschirmbreiten >= 1920px dargestellt. | undefined |
 
+### @ViewChild
+| Name | Typ | Version | Beschreibung | Standard-Wert | 
+| ---- | --- | ------- | ------------ | ------------- |
+| buttonMenu | LuxMenuComponent | 1.8.7 | Das Buttonmenü im Footer. | LuxMenuComponent |
+
 ## Services
 
 ### LuxAppFooterButtonService
