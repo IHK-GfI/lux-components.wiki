@@ -14,9 +14,18 @@ ausgeführt werden.
 1. Manuelle Schritte aus dem Update Guide ausführen!!!
 
 # Versionen
+- [Version 1.8.7](#version-187)
 - [Version 1.8.6](#version-186)
 - [Version 1.8.5](#version-185)
 - [Version 1.8.4](#version-184)
+
+## Version 1.8.7
+#### Allgemein
+- [Changelog 1.8.7](https://github.com/IHK-GfI/lux-components/releases/tag/1.8.7)
+#### Automatische Schritte
+- Aktualisierung der package.json.
+#### Manuelle Schritte
+- Keine
 
 ## Version 1.8.6
 #### Allgemein
