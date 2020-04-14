@@ -14,10 +14,59 @@ ausgeführt werden.
 1. Manuelle Schritte aus dem Update Guide ausführen!!!
 
 # Versionen
+- [Version 1.9.0](#version-190)
 - [Version 1.8.7](#version-187)
 - [Version 1.8.6](#version-186)
 - [Version 1.8.5](#version-185)
 - [Version 1.8.4](#version-184)
+
+## Version 1.9.0
+#### Allgemein
+- [Changelog 1.9.0](https://github.com/IHK-GfI/lux-components/releases/tag/1.9.0)
+- Es empfiehlt sich einmal den vollständigen Abschnitt "Version 1.9.0" zu lesen, bevor man mit dem Update beginnt.
+- @Input(), @Output etc innerhalb von Basisklassen werden nur noch erkannt, wenn die Basisklasse mit @Directive() 
+  oder @Component() annotiert ist. 
+- Die Hintergrundfarbe des Themes wurde angepasst. 
+
+#### Manuelle Schritte vor dem LUX-Components-Update
+- Node.js auf 10.16.3 oder höher aktualisieren. Bitte eine LTS-Version verwenden.
+- LUX-Components auf die letzte Version 1.8.x aktualisieren. 
+- Prüfen, ob die korrekte Abhängigkeit zone.js (0.9.1) in der package.json eingetragen ist.
+  - Wenn nicht, bitte eintragen, `npm install` ausführen und die Änderungen commiten.   
+- Prüfen, ob die korrekte Abhängigkeit tslib "1.10.0" in der package.json eingetragen ist. 
+  - Wenn nicht, bitte eintragen, `npm install` ausführen und die Änderungen commiten.
+- Prüfen, ob die Abhänfigkeit @angular/common/http vorhanden ist.
+  - Wenn ja muss diese ersatzlos gelöscht werden. Die Importe werden automatisch durch die folgenden Update-Befehle 
+    auf @angular/common/http geändert.
+- Angular auf die letzte Version 8.x.x aktualisieren.
+  - `ng update @angular/core@8 @angular/cli@8`
+- Angular auf die Version 9.x.x aktualisieren.
+  - `ng update @angular/core@9 @angular/cli@9`
+- LUX-Components auf die Version 1.9.0 aktualisieren.
+  - `npm install @ihk-gfi/lux-components-update --save-dev`
+  - `ng generate @ihk-gfi/lux-components-update:lux-version-1.9.0`
+- Jetzt manuell die Schritte aus dem Abschnitt "Manuelle Schritte nach dem LUX-Components-Update" ausführen.
+- Einen Smoketest (build-aot, lint und test) ausführen.
+  - `npm run smoketest`
+- Fertig!
+
+#### Automatische Schritte
+- Aktualisierung der package.json.
+- Anpassung der Imports von "@angular/http" nach "@angular/common/http".
+- Aktivierung von Ivy.
+- Deaktivierung der Lint-Regel "directive-class-suffix" (siehe Abschnitt Allgemein).
+
+#### Manuelle Schritte nach dem LUX-Components-Update
+- Die individuellen Dependencies sollten ebenfalls aktualisiert werden.
+
+#### Ergänzung nur für JAST-Projekte
+- In den Jenkins-Dateien die neue Node.js-Version eintragen. 
+
+#### Weiterführende Verweise bei Interesse oder Problemen
+- [Angular Update Guide](https://update.angular.io/#8.0:9.0l3)
+- [Updating to Angular version 9](https://angular.io/guide/updating-to-version-9)
+- [New Breaking Changes](https://angular.io/guide/updating-to-version-9#new-breaking-changes)
+- [Ivy compatibility guide](https://angular.io/guide/ivy-compatibility) 
 
 ## Version 1.8.7
 #### Allgemein
