@@ -13,6 +13,7 @@
 ### @Input
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
+| luxName | string | 1.9.1 | Der Name des Elements | undefined |
 | luxType | string | 1.3.9 | Gibt den Typ (z.B. text, number, password, email,...) an. | 'text' |
 | luxMaxLength | number | 1.8.2 | Gibt an, wie viele Zeichen erlaubt sind.  Vorsicht! Das funktioniert nicht für den Type "number". | undefined |
 | luxNumberAlignLeft | boolean | 1.5.11 | Gibt an, ob Zahlen linksbündig dargestellt werden. | false |

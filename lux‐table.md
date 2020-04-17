@@ -37,6 +37,10 @@
 | ---- | --- | ------- | ------------ | ------------- |
 | luxSelectedChange | EventEmitter <any[]> | 1.7.1 | Wird von Multiselect-Tabellen emittet und enthält ein Array mit allen selektierten Einträgen, die diese Tabelle aktuell besitzt. |  |
 
+### @ViewChild
+| Name | Typ | Version | Beschreibung | 
+| ---- | --- | ------- | ------------ | 
+| filterComponent | LuxInputComponent | 1.9.1 | Die Component des Tabellenfilters. |
 
 ## Components
 ### LuxTableColumnComponent
