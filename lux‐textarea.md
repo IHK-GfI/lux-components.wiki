@@ -13,6 +13,7 @@
 ### @Input
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
+| luxName | string | 1.9.1 | Der Name des Elements | undefined |
 | luxMaxRows | number | 1.5.11 | Bestimmt die maximale Anzahl an Zeilen, die dieses Textarea-Feld haben kann. -1 bedeutet, das kein Wert festgelegt ist. | -1 |
 | luxMinRows | number | 1.5.11 | Bestimmt die minimale Anzahl an Zeilen, welche von dieser Textarea angezeigt werden. | 0 |
 | luxMaxLength | number | 1.8.2 | Gibt an, wie viele Zeichen erlaubt sind.  Vorsicht! Das funktioniert nicht für den Type "number". | undefined |

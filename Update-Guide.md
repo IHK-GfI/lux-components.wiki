@@ -5,7 +5,7 @@ ausgeführt werden.
 # Update durchführen
 1. Updater aktualisieren
    ```bash
-   npm install @ihk-gfi/lux-components-update --save-dev
+   npm install @ihk-gfi/lux-components-update@latest --save-dev
    ```
 1. Update auf die nächste Version durchführen.
    ```bash
