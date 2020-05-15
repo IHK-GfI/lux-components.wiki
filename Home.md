@@ -9,9 +9,11 @@
   - [Error-Module](#error-module)
   - [Form-Module](#form-module)
   - [File-Preview-Module](#file-preview-module)
+  - [Html-Module](#html-module)
   - [Icon-Module](#icon-module)
   - [Layout-Module](#layout-module)
   - [Lookup-Module](#lookup-module)
+  - [Markdown-Module](#markdown-module)
   - [Pipes-Module](#pipes-module)
   - [Popup-Module](#popup-module)
 - [Util](util)
@@ -79,6 +81,9 @@ Details befinden sich auf der [Config](config)-Seite.
 - [lux-textarea](lux‐textarea)
 - [lux-toggle](lux‐toggle)
 
+### Html-Module
+- [lux-html](lux‐html)
+
 ### Icon-Module
 - [lux-icon](lux‐icon)
 - [lux-image](lux‐image)
@@ -101,6 +106,9 @@ Details befinden sich auf der [Config](config)-Seite.
 - [lux-lookup-autocomplete](lux‐lookup‐autocomplete)
 - [lux-lookup-combobox](lux‐lookup‐combobox)
 - [lux-lookup-label](lux‐lookup‐label)
+
+### Markdown-Module
+- [lux-markdown](lux‐markdown)
 
 ## Pipes-Module
 - [luxPropertyFromObject](luxpropertyfromobject)
