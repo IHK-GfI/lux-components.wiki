@@ -17,7 +17,7 @@ werden.
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
 | luxData | string | 1.9.1 | Daten im Markdown-Format | '' |
-| luxSanitizeConfig | LuxSanitizeConfig | 1.9.1 | Über dieses Property kann das Sanitizing beeinflusst werden. | undefined |
+| luxSanitizeConfig | [LuxSanitizeConfig](lux‐html#LuxSanitizeConfig) | 1.9.1 | Über dieses Property kann das Sanitizing beeinflusst werden. | undefined |
 | luxFlex | string | 1.9.1 | Über dieses Property kann das FlexLayout-Verhalten beeinflusst werden.  | 'flex' |
 | luxStyle | string | 1.9.1 | Über dieses Property können CSS-Styles gesetzt werden. | '' |
 | luxClass | string | 1.9.1 | Über dieses Property können CSS-Klassen gesetzt werden. | '' |
@@ -25,7 +25,7 @@ werden.
 ### @ViewChild
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
-| contentComponent | LuxHtmlComponent | 1.9.1 | Die Markdown-Daten werden in HTML transformiert und über die LuxHtmlComponent dargestellt. | LuxHtmlComponent |
+| contentComponent | [LuxHtmlComponent](lux‐html) | 1.9.1 | Die Markdown-Daten werden in HTML transformiert und über die LuxHtmlComponent dargestellt. | LuxHtmlComponent |
 | contentRef | ElementRef | 1.9.1 | Die Markdown-Daten werden in HTML transformiert und über die LuxHtmlComponent dargestellt. | ElementRef |
 
 ## Beispiele

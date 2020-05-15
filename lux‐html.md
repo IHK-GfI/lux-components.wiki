@@ -27,6 +27,19 @@ werden.
 | ---- | --- | ------- | ------------ | ------------- |
 | contentRef | ElementRef | 1.9.1 | Referenz auf das Div mit dem Html-Inhalt. | ElementRef |
 
+## Classes / Interfaces
+### LuxSanitizeConfig
+Diese Klasse ermöglicht die Konfiguration beim Sanitizing.
+
+| Name | Typ | Version | Beschreibung | Standard-Wert | Optional | 
+| ---- | --- | ------- | ------------ | ------------- | -------- |
+| allowedTags | string[] | 1.9.1 |  | undefined | ja |
+| allowedAttrs | string[] | 1.9.1 |  | undefined | ja |
+| addAllowedTags | string[] | 1.9.1 |  | undefined | ja |
+| addAllowedAttrs | string[] | 1.9.1 |  | undefined | ja |
+| forbiddenTags | string[] | 1.9.1 |  | undefined | ja |
+| forbiddenAttrs | string[] | 1.9.1 |  | undefined | ja |
+
 ## Beispiele
 ### 1. Html
 [[/lux-html/lux-html/assets//example1.png]]
