@@ -42,7 +42,7 @@ Diese Klasse ermöglicht die Konfiguration beim Sanitizing.
 
 ## Beispiele
 ### 1. Html
-[[/lux-html/lux-html/assets//example1.png]]
+[[/lux-html/lux-html/assets/example1.png]]
 
 Ts
 ```
