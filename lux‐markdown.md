@@ -30,7 +30,7 @@ werden.
 
 ## Beispiele
 ### 1. Markdown
-[[/lux-markdown/lux-markdown/assets//example1.png]]
+[[/lux-markdown/lux-markdown/assets/example1.png]]
 
 Ts
 ```
