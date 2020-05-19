@@ -52,7 +52,7 @@ ausgeführt werden.
 - Angular auf die Version 9.x.x aktualisieren.
   - `ng update @angular/core@9 @angular/cli@9`
 - LUX-Components auf die Version 1.9.0 aktualisieren.
-  - `npm install @ihk-gfi/lux-components-update --save-dev`
+  - `npm install @ihk-gfi/lux-components-update@latest --save-dev`
   - `ng generate @ihk-gfi/lux-components-update:lux-version-1.9.0`
 - Jetzt manuell die Schritte aus dem Abschnitt "Manuelle Schritte nach dem LUX-Components-Update" ausführen.
 - Einen Smoketest (build-aot, lint und test) ausführen.
