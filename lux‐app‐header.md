@@ -21,7 +21,9 @@ Komponente zur Darstellung des Applikations-Headers. Hier können ein seitliches
 | luxAppTitle | string | 1.1.1 | Applikationstitel (z.B. LUX Components) | undefined | 
 | luxAppTitleShort | string | 1.5.6 | Applikationstitel in kurz (wird für Mobilansichten verwendet) | undefined | 
 | luxUserName | string | 1.1.1 | Benutzername (z.B. Max Mustermann) | undefined | 
-| luxIconName | string | 1.7.17 | Name des Font-Awesome oder Material Icons.   Das Icon wird ausschließlich angezeigt, wenn keine LUX-SIDE-NAV (das Appmenü) verwendet wird.  | undefined | 
+| luxIconName | string | 1.7.17 | Name des Font-Awesome oder Material Icons.   Das Icon wird ausschließlich angezeigt, wenn keine LUX-SIDE-NAV (das Appmenü) verwendet wird.  | undefined |
+| luxImageSrc | string | 1.9.2 | Quelle des Bildes (z.B. assets/images/example.svg). Das Icon wird ausschließlich angezeigt, wenn keine LUX-SIDE-NAV (das Appmenü) verwendet wird.  | undefined | 
+| luxImageHeight | string | 1.9.2 | Über diese Property kann die Höhe des Bildes (siehe luxImageSrc) beeinflusst werden.  | '55px' |
 
 ## Components
 ### LuxSideNavComponent
