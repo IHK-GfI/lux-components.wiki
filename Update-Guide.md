@@ -14,12 +14,21 @@ ausgeführt werden.
 1. Manuelle Schritte aus dem Update Guide ausführen!!!
 
 # Versionen
+- [Version 1.9.2](#version-192)
 - [Version 1.9.1](#version-191)
 - [Version 1.9.0](#version-190)
 - [Version 1.8.7](#version-187)
 - [Version 1.8.6](#version-186)
 - [Version 1.8.5](#version-185)
 - [Version 1.8.4](#version-184)
+
+## Version 1.9.2
+#### Allgemein
+- [Changelog 1.9.2](https://github.com/IHK-GfI/lux-components/releases/tag/1.9.2)
+#### Automatische Schritte
+- Aktualisierung der package.json.
+#### Manuelle Schritte
+- Keine
 
 ## Version 1.9.1
 #### Allgemein
