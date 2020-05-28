@@ -53,9 +53,9 @@ ausgeführt werden.
   - Wenn nicht, bitte eintragen, `npm install` ausführen und die Änderungen commiten.   
 - Prüfen, ob die korrekte Abhängigkeit tslib "1.10.0" in der package.json eingetragen ist. 
   - Wenn nicht, bitte eintragen, `npm install` ausführen und die Änderungen commiten.
-- Prüfen, ob die Abhänfigkeit @angular/common/http vorhanden ist.
-  - Wenn ja muss diese ersatzlos gelöscht werden. Die Importe werden automatisch durch die folgenden Update-Befehle 
-    auf @angular/common/http geändert.
+- Prüfen, ob die Abhängigkeit @angular/http vorhanden ist.
+  - Wenn ja muss die Abhängigkeit ersatzlos gelöscht werden. Sie ist jetzt ein Teil des @angular/common-Pakets. 
+    Die Importe werden automatisch durch die folgenden Update-Befehle auf @angular/common/http geändert.
 - Angular auf die letzte Version 8.x.x aktualisieren.
   - `ng update @angular/core@8 @angular/cli@8`
 - Angular auf die Version 9.x.x aktualisieren.
