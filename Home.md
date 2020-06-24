@@ -94,7 +94,7 @@ Details befinden sich auf der [Config](config)-Seite.
 - [lux-app-footer](lux‐app‐footer)
 - [lux-app-header](lux‐app‐header)
 - [lux-card](lux‐card)
-- [lux-layout-card-row](lux-layout-card-row)
+- [lux-layout-card-row](lux‐layout‐card‐row)
 - [lux-divider](lux‐divider)
 - [lux-list](lux‐list)
 - [lux-master-detail](lux‐master‐detail)
