@@ -2,6 +2,7 @@
 
 - [Overview / API](#overview--api)
   - [Grundgerüst](#grundgerüst)
+  - [Überschrift](#überschrift)
   - [Größere Karten (colSpan: x)](#größere-karten-colspan-x)
   - [Leerraum (empty: true)](#leerraum-empty-true)
   - [Gap](#gap)
@@ -45,10 +46,23 @@ Dabei ist es sehr wichtig, seine Karten mit der Directive *luxLayoutRowItem zu v
 da sie ansonsten nicht von dem umliegenden Layout gefunden werden können. Zusätzlich werden die Karten über die Directive konfiguriert. 
 Beispiele folgen in den nächsten Abschnitten.  
 
+### Überschrift
+Jede Zeile kann eine Überschrift haben. 
+
+HTML
+```
+<lux-layout>
+  <lux-layout-card-row luxTitle="Überschrift">
+    <lux-card ... *luxLayoutRowItem></lux-card>   
+    ...
+  </lux-layout-card-row>
+</lux-layout>
+```
+
 ### Größere Karten (colSpan: x)
 Über das Property 'colSpan' kann die Größe eines Elements festgelegt werden. 
 Im folgenden Beipiel sieht man ein 3-spaltiges Layout, bei dem das erste Element über zwei Spalten geht.
-Bei der zweiten Karte ist keine Konfiguration angegeben und deshalt greift hier der Default. D.h. 
+Bei der zweiten Karte ist keine Konfiguration angegeben und deshalb greift hier der Default. D.h. 
  *luxLayoutRowItem ist eine verkürzte Schreibweise für  *luxLayoutRowItem="{ colSpan: 1, empty: false}".
  
 HTML
