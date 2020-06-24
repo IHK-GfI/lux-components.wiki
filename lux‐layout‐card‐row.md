@@ -1,7 +1,12 @@
 [[/lux-layout/lux-layout/assets/lux-layout-card-row-3-spaltig-desktop.png]]
-[[/lux-layout/lux-layout/assets/lux-layout-card-row-3-spaltig-mobile.png]]
 
 - [Overview / API](#overview--api)
+  - [Grundgerüst](#grundgerüst)
+  - [Größere Karten (colSpan: x)](#größere-karten-colspan-x)
+  - [Leerraum (empty: true)](#leerraum-empty-true)
+  - [Gap](#gap)
+  - [Margin](#margin)
+  - [Umbrechen](#umbrechen)
 - [Directiven](#Directiven)
 - [Classes / Interfaces](#classes--interfaces)
 - [Beispiele](#beispiele)
@@ -184,8 +189,13 @@ HTML
 
 ## Beispiele
 
-### 3-Spaltenlayout
+### 2-Spaltenlayout
+Desktop
+
 [[/lux-layout/lux-layout/assets/lux-layout-card-row-2-spaltig-desktop.png]]
+
+Mobile
+
 [[/lux-layout/lux-layout/assets/lux-layout-card-row-2-spaltig-mobile.png]]
 
 HTML
@@ -206,7 +216,12 @@ HTML
 ```
 
 ### 3-Spaltenlayout
+Desktop
+
 [[/lux-layout/lux-layout/assets/lux-layout-card-row-3-spaltig-desktop.png]]
+
+Mobile
+
 [[/lux-layout/lux-layout/assets/lux-layout-card-row-3-spaltig-mobile.png]]
 
 HTML
