@@ -2,6 +2,7 @@
 - [Demo](#demo)
 - [Update Guide](update-guide)
 - [Config](#config)
+- [Layout](#Layout)
 - [Modules](#modules)
   - [Action-Module](#action-module)
   - [Common-Module](#common-module)
@@ -33,6 +34,11 @@ Details sind auf der [Update Guide](update-guide)-Seite beschrieben.
 ## Config
 Die LUX-Components können über die globale Konfiguration angepasst werden. 
 Details befinden sich auf der [Config](config)-Seite. 
+
+## Layout
+Es wird empfohlen, das Layout mit den Components aus dem [Layout-Module](#layout-module) zu erstellen. 
+Die Anwendung sollte mit [lux-card](lux‐card)s und [lux-layout-card-row](lux‐layout‐card‐row)s strukturiert werden.
+Für Formulareelemente (z.B. [lux-input](lux‐input)) gibt es die [lux-layout-form-row](lux‐layout‐form‐row).
 
 ## Modules
 ### Action-Module
