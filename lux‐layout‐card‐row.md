@@ -22,7 +22,7 @@
 ### @Input
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
-| luxTitle | string | 1.9.3 | Jede Zeile kann einen Titel habe. | '' |
+| luxTitle | string | 1.9.3 | Jede Zeile kann einen Titel haben. | '' |
 | luxGap | string, LuxLayoutRowConfig | 1.9.3 | Abstand zwischen den Elementen. Setzt man den Gap als string-Objekt gilt dieser für alle Auflösungen. | { xs: '2px', sm: '6px', md: '8px', lg: '10px', xl: '12px' } |
 | luxMargin | string, LuxLayoutRowConfig | 1.9.3 | Abstand der Zeile nach links und rechts. Setzt man den Abstand als string-Objekt gilt dieser für alle Auflösungen. | { xs: '0%', sm: '2.5%', md: '5%', lg: '10%', xl: '15%' } |
 | luxMarginLeft | boolean | 1.9.3 | Gibt an, ob es links einen Abstand gibt. | true |
@@ -47,7 +47,7 @@ da sie ansonsten nicht von dem umliegenden Layout gefunden werden können. Zusä
 Beispiele folgen in den nächsten Abschnitten.  
 
 ### Überschrift
-Jede Zeile kann eine Überschrift haben. 
+Jede Zeile kann eine Überschrift (siehe luxTitle) haben. 
 
 HTML
 ```
@@ -60,8 +60,8 @@ HTML
 ```
 
 ### Größere Karten (colSpan: x)
-Über das Property 'colSpan' kann die Größe eines Elements festgelegt werden. 
-Im folgenden Beipiel sieht man ein 3-spaltiges Layout, bei dem das erste Element über zwei Spalten geht.
+Über das Property "colSpan" kann die Größe eines Elements festgelegt werden. 
+Im folgenden Beispiel sieht man ein 3-spaltiges Layout, bei dem das erste Element über zwei Spalten geht.
 Bei der zweiten Karte ist keine Konfiguration angegeben und deshalb greift hier der Default. D.h. 
  *luxLayoutRowItem ist eine verkürzte Schreibweise für  *luxLayoutRowItem="{ colSpan: 1, empty: false}".
  
@@ -77,7 +77,7 @@ HTML
 
 
 ### Leerraum (empty: true)
-Ein Leeraum kann über ein entsprechendes Div realisiert werden. Im folgenden Beispiel sieht man 
+Ein Leerraum kann über ein entsprechendes Div-Element realisiert werden. Im folgenden Beispiel sieht man 
 ein 4-spaltiges Layout, bei dem die erste Karte den halben Platz einnimmt und der Rest leer bleibt.
 
 HTML
@@ -176,18 +176,18 @@ HTML
 ### LuxLayoutRowConfig
 | Name | Typ | Version | Beschreibung | Optional | 
 | ---- | --- | ------- |------------ | -------- |
-| xs | string | 1.9.3 | Ein String (z.B. '5%' oder '2px' | ja |
-| sm | string | 1.9.3 | Ein String (z.B. '5%' oder '2px' | ja |
-| md | string | 1.9.3 | Ein String (z.B. '5%' oder '2px' | ja |
-| lg | string | 1.9.3 | Ein String (z.B. '5%' oder '2px' | ja |
-| xl | string | 1.9.3 | Ein String (z.B. '5%' oder '2px' | ja |
+| xs | string | 1.9.3 | Ein String (z.B. '5%' oder '2px') | ja |
+| sm | string | 1.9.3 | Ein String (z.B. '5%' oder '2px') | ja |
+| md | string | 1.9.3 | Ein String (z.B. '5%' oder '2px') | ja |
+| lg | string | 1.9.3 | Ein String (z.B. '5%' oder '2px') | ja |
+| xl | string | 1.9.3 | Ein String (z.B. '5%' oder '2px') | ja |
 
 ### LuxLayoutRowItemConfig
 | Name | Typ | Version | Beschreibung | Optional | 
 | ---- | --- | ------- |------------ | -------- |
-| colSpan | number | 1.9.3 | Gibt an, wie viel Platz ein Element einnimmt. | 1 |
-| empty | boolean | 1.9.3 | Gibt an, ob es sich um ein leeres Element handelt. | false |
-| flex | string | 1.9.3 | Inhalt des fxFlex-Attributes (z.B. 'none'). | undefined |
+| colSpan | number | 1.9.3 | Gibt an, wie viel Platz ein Element einnimmt. | ja |
+| empty | boolean | 1.9.3 | Gibt an, ob es sich um ein leeres Element handelt. | ja |
+| flex | string | 1.9.3 | Inhalt des fxFlex-Attributes (z.B. 'none'). | ja |
 
 ## Directiven
 ### LuxLayoutRowItemDirective
