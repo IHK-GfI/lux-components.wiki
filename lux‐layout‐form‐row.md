@@ -148,7 +148,7 @@ HTML
 ```
 
 ### Umbrechen
-Über das Property "luxWrapAt" kann beeinflusst werden, wann aus der Zeile ein Spalte wird und 
+Über das Property "luxWrapAt" kann beeinflusst werden, wann aus der Zeile eine Spalte wird und 
 die Formularelemente anstatt nebeneinander untereinander angezeigt werden.
 
 HTML
