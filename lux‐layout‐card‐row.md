@@ -8,6 +8,7 @@
   - [Gap](#gap)
   - [Margin](#margin)
   - [Umbrechen](#umbrechen)
+  - [Layout über die zentrale Konfiguration global anpassen](#layout-über-die-zentrale-konfiguration-global-anpassen)
 - [Directiven](#Directiven)
 - [Classes / Interfaces](#classes--interfaces)
 - [Beispiele](#beispiele)
@@ -22,12 +23,12 @@
 ### @Input
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
+| Name | Typ | Version | Beschreibung | Standard-Wert | 
+| ---- | --- | ------- | ------------ | ------------- |
 | luxTitle | string | 1.9.3 | Jede Zeile kann einen Titel haben. | '' |
-| luxGap | string, LuxLayoutRowConfig | 1.9.3 | Abstand zwischen den Elementen. Setzt man den Gap als string-Objekt gilt dieser für alle Auflösungen. | { xs: '2px', sm: '6px', md: '8px', lg: '10px', xl: '12px' } |
-| luxMargin | string, LuxLayoutRowConfig | 1.9.3 | Abstand der Zeile nach links und rechts. Setzt man den Abstand als string-Objekt gilt dieser für alle Auflösungen. | { xs: '0%', sm: '2.5%', md: '5%', lg: '10%', xl: '15%' } |
-| luxMarginLeft | boolean | 1.9.3 | Gibt an, ob es links einen Abstand gibt. | true |
-| luxMarginRight | boolean | 1.9.3 | Gibt an, ob es rechts einen Abstand gibt. | true |
-| luxWarpAt | 'none', 'xs', 'sm', 'md', 'lg', 'xl' | 1.9.3 | Gibt an, ab welcher Auflösung umgebrochen wird. | Hängt von der Anzahl der Elemente ab. |
+| luxGap | LuxLayoutRowGapConfig | 1.9.3 | Abstand zwischen den Elementen.  | { row: '10px', rowItem: '10px', column: '10px' } |
+| luxMargin | LuxLayoutRowMarginConfig | 1.9.3 | Abstand der Zeile nach links und rechts. | { xs: '0%', sm: '2.5%', md: '5%', lg: '10%', xl: '15%', marginLeft: true, marginRight: true } |
+| luxWrapAt | 'none', 'xs', 'sm', 'md', 'lg', 'xl' | 1.9.3 | Gibt an, ab welcher Auflösung umgebrochen wird. | 'md' |
 
 ### Grundgerüst
 Ein Layout wird immer wie folgt aufgebaut: 
@@ -36,8 +37,8 @@ HTML
 ```
 <lux-layout>
   <lux-layout-card-row>
-    <lux-card ... *luxLayoutRowItem></lux-card>
-    <lux-card ... *luxLayoutRowItem></lux-card>
+    <lux-card luxTitle="Karte A" *luxLayoutRowItem></lux-card>
+    <lux-card luxTitle="Karte B" *luxLayoutRowItem></lux-card>
   </lux-layout-card-row>
 </lux-layout>
 ```
@@ -53,8 +54,8 @@ HTML
 ```
 <lux-layout>
   <lux-layout-card-row luxTitle="Überschrift">
-    <lux-card ... *luxLayoutRowItem></lux-card>   
-    ...
+    <lux-card luxTitle="Karte A" *luxLayoutRowItem></lux-card>   
+    <lux-card luxTitle="Karte B" *luxLayoutRowItem></lux-card>
   </lux-layout-card-row>
 </lux-layout>
 ```
@@ -69,8 +70,8 @@ HTML
 ```
 <lux-layout>
   <lux-layout-card-row>
-    <lux-card ... *luxLayoutRowItem="{ colSpan: 2 }"></lux-card>
-    <lux-card ... *luxLayoutRowItem></lux-card>
+    <lux-card luxTitle="Karte A" *luxLayoutRowItem="{ colSpan: 2 }"></lux-card>
+    <lux-card luxTitle="Karte B" *luxLayoutRowItem></lux-card>
   </lux-layout-card-row>
 </lux-layout>
 ```
@@ -91,25 +92,12 @@ HTML
 ```
 
 ### Gap
-Man kann den Gap als string-Objekt angeben. Dieser Wert gilt dann für alle Auflösungen.
+Der Gap kann über das Property "luxGap" angepasst werden. 
 
 HTML
 ```
 <lux-layout>
-  <lux-layout-card-row luxGap="50px">
-    <lux-card luxTitle="Karte A" *luxLayoutRowItem></lux-card>
-    <lux-card luxTitle="Karte B" *luxLayoutRowItem></lux-card>
-    <lux-card luxTitle="Karte C" *luxLayoutRowItem></lux-card>
-  </lux-layout-card-row>
-</lux-layout>
-```
-
-Man kann den Gap auch als LuxLayoutRowConfig-Objekt angeben.   
-
-HTML
-```
-<lux-layout>
-  <lux-layout-card-row [luxGap]="{ xs: '50px', lg: '150px'}">
+  <lux-layout-card-row [luxGap]="{ row: '50px', rowItem: '25px', column: '10px'}">
     <lux-card luxTitle="Karte A" *luxLayoutRowItem></lux-card>
     <lux-card luxTitle="Karte B" *luxLayoutRowItem></lux-card>
     <lux-card luxTitle="Karte C" *luxLayoutRowItem></lux-card>
@@ -118,38 +106,12 @@ HTML
 ```
 
 ### Margin
-Man kann den Margin als string-Objekt angeben. Dieser Wert gilt dann für alle Auflösungen.
+Der Margin kann über das Property "luxMargin" angepasst werden. 
 
 HTML
 ```
 <lux-layout>
-  <lux-layout-card-row luxMargin="10%">
-    <lux-card luxTitle="Karte A" *luxLayoutRowItem></lux-card>
-    <lux-card luxTitle="Karte B" *luxLayoutRowItem></lux-card>
-    <lux-card luxTitle="Karte C" *luxLayoutRowItem></lux-card>
-  </lux-layout-card-row>
-</lux-layout>
-```
-
-Man kann den Margin auch als LuxLayoutRowConfig-Objekt angeben.   
-
-HTML
-```
-<lux-layout>
-  <lux-layout-card-row [luxMargin]="{ xs: '10%', lg: '20%'}">
-    <lux-card luxTitle="Karte A" *luxLayoutRowItem></lux-card>
-    <lux-card luxTitle="Karte B" *luxLayoutRowItem></lux-card>
-    <lux-card luxTitle="Karte C" *luxLayoutRowItem></lux-card>
-  </lux-layout-card-row>
-</lux-layout>
-```
-
-Zusätzlich kann die Sichtbarkeit der Margins über die Properties "luxMarginLeft" und "luxMarginRight" gesteuert werden. 
-
-HTML
-```
-<lux-layout>
-  <lux-layout-card-row [luxMarginLeft]="false" [luxMarginRight]="false">
+  <lux-layout-card-row [luxMargin]="{ xs: '10%', lg: '20%', marginLeft: true, marginRight: true}">
     <lux-card luxTitle="Karte A" *luxLayoutRowItem></lux-card>
     <lux-card luxTitle="Karte B" *luxLayoutRowItem></lux-card>
     <lux-card luxTitle="Karte C" *luxLayoutRowItem></lux-card>
@@ -172,15 +134,54 @@ HTML
 </lux-layout>
 ```
 
+### Layout über die zentrale Konfiguration global anpassen
+Siehe [Config - Layout](config#layout).
+
+TS
+```
+const myConfiguration: LuxComponentsConfigParameters = {
+  [...]
+  layout: {
+    cardRow: {
+      wrapAt: 'sm',
+      gapConfig: {
+        row: '8px',
+        rowItem: '8px',
+        column: '4px'
+      },
+      marginConfig: {
+        marginLeft: true,
+        marginRight: true,
+        xs: '0%',
+        sm: '5%',
+        md: '10%',
+        lg: '15%',
+        xl: '20%'
+      }
+    }
+  }
+};
+```
+
+
 ## Classes / Interfaces
-### LuxLayoutRowConfig
+### LuxLayoutRowGapConfig
 | Name | Typ | Version | Beschreibung | Optional | 
 | ---- | --- | ------- |------------ | -------- |
-| xs | string | 1.9.3 | Ein String (z.B. '5%' oder '2px') | ja |
-| sm | string | 1.9.3 | Ein String (z.B. '5%' oder '2px') | ja |
-| md | string | 1.9.3 | Ein String (z.B. '5%' oder '2px') | ja |
-| lg | string | 1.9.3 | Ein String (z.B. '5%' oder '2px') | ja |
-| xl | string | 1.9.3 | Ein String (z.B. '5%' oder '2px') | ja |
+| row | string | 1.9.3 | Der Abstand zur nächsten Zeile (z.B. '4px'), wenn die Auflösung größer als [luxWrapAt](#umbrechen) ist. Darstellung der Elemente nebeneinander in einer Zeile.  | ja |
+| rowitem | string | 1.9.3 | Der Abstand zum nächsten Element (z.B. '4px'), wenn die Auflösung größer als [luxWrapAt](#umbrechen) ist. Darstellung der Elemente nebeneinander in einer Zeile.   | ja |
+| column | string | 1.9.3 | Der Abstand zur nächsten Zeile und zum nächsten Element (z.B. '4px'), wenn die Auflösung kleiner gleich [luxWrapAt](#umbrechen) ist. Darstellung der Elemente untereinander in einer Spalte. | ja |
+
+### LuxLayoutRowMarginConfig
+| Name | Typ | Version | Beschreibung | Optional | 
+| ---- | --- | ------- |------------ | -------- |
+| xs | string | 1.9.3 | Ein String (z.B. '5%') | ja |
+| sm | string | 1.9.3 | Ein String (z.B. '5%') | ja |
+| md | string | 1.9.3 | Ein String (z.B. '5%') | ja |
+| lg | string | 1.9.3 | Ein String (z.B. '5%') | ja |
+| xl | string | 1.9.3 | Ein String (z.B. '5%') | ja |
+| marginLeft | boolean | 1.9.3 | Gibt an, ob der Margin (links) angezeigt wird. | ja |
+| marginRight | boolean | 1.9.3 | Gibt an, ob der Margin (rechts) angezeigt wird. | ja |
 
 ### LuxLayoutRowItemConfig
 | Name | Typ | Version | Beschreibung | Optional | 
