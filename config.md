@@ -56,6 +56,21 @@ Dieser Service sollte dann vom Fachentwickler genutzt werden, wenn die Konfigura
 | allUppercase | boolean | Bestimmt, ob die Labels für LuxButtons, LuxLinks, LuxMenuItems, LuxStepper, LuxSideNavItem und LuxTabs immer Uppercase dargestellt werden. |
 | notAppliedTo | string[ ] | Definiert ob alle o.g. Komponenten ihre Labels uppercase darstellen. Hier können Ausnahmen eingetragen werden. Dazu einfach den Selektor der Komponente hier eintragen. (z.B. 'lux-link') |
 
+#### Layout
+##### cardRow
+| Property | Typ | Beschreibung | 
+| -------- | --- | ------------ |
+| wrapAt | 'none', 'xs', 'sm', 'md', 'lg', 'xl' | Gibt an, ab welcher Auflösung umgebrochen wird. |
+| luxGap | LuxLayoutRowGapConfig | 1.9.3 | Abstand zwischen den Elementen.  | { row: '0px', rowItem: '24px', column: '0px' } |
+| luxMargin | LuxLayoutRowMarginConfig | 1.9.3 | Abstand der Zeile nach links und rechts. | { xs: '0%', sm: '0%', md: '0%', lg: '0%', xl: '0%', marginLeft: false, marginRight: false } |
+
+##### formRow
+| Property | Typ | Beschreibung | 
+| -------- | --- | ------------ |
+| wrapAt | 'none', 'xs', 'sm', 'md', 'lg', 'xl' | Gibt an, ab welcher Auflösung umgebrochen wird. |
+| luxGap | LuxLayoutRowGapConfig | 1.9.3 | Abstand zwischen den Elementen.  | { row: '0px', rowItem: '24px', column: '0px' } |
+| luxMargin | LuxLayoutRowMarginConfig | 1.9.3 | Abstand der Zeile nach links und rechts. | { xs: '0%', sm: '0%', md: '0%', lg: '0%', xl: '0%', marginLeft: false, marginRight: false } |
+
 ## Beispiele
 
 ### 1. Config
