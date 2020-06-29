@@ -25,6 +25,11 @@ Komponente zur Darstellung des Applikations-Headers. Hier können ein seitliches
 | luxImageSrc | string | 1.9.2 | Quelle des Bildes (z.B. assets/images/example.svg). Das Icon wird ausschließlich angezeigt, wenn keine LUX-SIDE-NAV (das Appmenü) verwendet wird.  | undefined | 
 | luxImageHeight | string | 1.9.2 | Über diese Property kann die Höhe des Bildes (siehe luxImageSrc) beeinflusst werden.  | '55px' |
 
+### @Output
+| Name | Typ | Version | Beschreibung | Standard-Wert | 
+| ---- | --- | ------- | ------------ | ------------- |
+| luxClicked | EventEmitter<any> | 1.9.3 | Event, welches beim Klick auf den App-Titel, das App-Icon (falls vorhanden) oder das App-Image (falls vorhanden) ausgelöst wird.  |  |
+
 ## Components
 ### LuxSideNavComponent
 #### Allgemein
