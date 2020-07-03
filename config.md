@@ -61,15 +61,15 @@ Dieser Service sollte dann vom Fachentwickler genutzt werden, wenn die Konfigura
 | Property | Typ | Beschreibung | 
 | -------- | --- | ------------ |
 | wrapAt | 'none', 'xs', 'sm', 'md', 'lg', 'xl' | Gibt an, ab welcher Auflösung umgebrochen wird. |
-| luxGap | LuxLayoutRowGapConfig | 1.9.3 | Abstand zwischen den Elementen.  | { row: '0px', rowItem: '24px', column: '0px' } |
-| luxMargin | LuxLayoutRowMarginConfig | 1.9.3 | Abstand der Zeile nach links und rechts. | { xs: '0%', sm: '0%', md: '0%', lg: '0%', xl: '0%', marginLeft: false, marginRight: false } |
+| luxGap | [LuxLayoutRowGapConfig](lux‐layout‐card‐row#classes--interfaces) | Abstand zwischen den Elementen.  |
+| luxMargin | [LuxLayoutRowMarginConfig](lux‐layout‐card‐row#classes--interfaces) | Abstand der Zeile nach links und rechts. |
 
 ##### formRow
 | Property | Typ | Beschreibung | 
 | -------- | --- | ------------ |
 | wrapAt | 'none', 'xs', 'sm', 'md', 'lg', 'xl' | Gibt an, ab welcher Auflösung umgebrochen wird. |
-| luxGap | LuxLayoutRowGapConfig | 1.9.3 | Abstand zwischen den Elementen.  | { row: '0px', rowItem: '24px', column: '0px' } |
-| luxMargin | LuxLayoutRowMarginConfig | 1.9.3 | Abstand der Zeile nach links und rechts. | { xs: '0%', sm: '0%', md: '0%', lg: '0%', xl: '0%', marginLeft: false, marginRight: false } |
+| luxGap | [LuxLayoutRowGapConfig](lux‐layout‐form‐row#classes--interfaces) | Abstand zwischen den Elementen.  | 
+| luxMargin | [LuxLayoutRowMarginConfig](lux‐layout‐form‐row#classes--interfaces) | Abstand der Zeile nach links und rechts. | 
 
 ## Beispiele
 
