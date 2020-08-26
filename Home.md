@@ -20,7 +20,13 @@
 - [Util](util)
 
 ## Demo
-Die LUX-Components enthalten auch eine Demo.
+Live-Demo vom Zweig (develop): 
+- https://lux-components-develop.gfi.ihk.de
+
+Live-Demo vom Zweig (master): 
+- https://lux-components-master.gfi.ihk.de
+
+Die Demo kann auch lokal ausgeführt werden: 
 - LUX-Components via Git runterladen. 
 - In das entsprechende Verzeichnis wechseln.
 - npm install ausführen.
