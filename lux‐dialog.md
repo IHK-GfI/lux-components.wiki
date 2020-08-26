@@ -214,7 +214,7 @@ openDialog() {
     const dialogRef = this.dialogService.openComponent(ExampleDialogComponent, this.dialogConfig, this.data);
  
     dialogRef.dialogClosed.subscribe((result: any) => {
-        console.log(dialogClosed', result);
+        console.log('dialogClosed', result);
     });
 }
 ```
