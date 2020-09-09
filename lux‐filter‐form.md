@@ -1,8 +1,11 @@
+Filter (aufgeklappt):
+
 [[/lux-filter-form/lux-filter-form/assets/lux-filter-form1.png]]
+
+Filter (zugeklappt):
 
 [[/lux-filter-form/lux-filter-form/assets/lux-filter-form2.png]]
 
-[[/lux-filter-form/lux-filter-form/assets/lux-filter-form3.png]]
 
 - [Overview / API](#overview--api)
 - [Components](#components)
