@@ -8,8 +8,9 @@
   - [Common-Module](#common-module)
   - [Directives-Module](#directives-module)
   - [Error-Module](#error-module)
-  - [Form-Module](#form-module)
   - [File-Preview-Module](#file-preview-module)
+  - [Filter-Module](#filter-module)
+  - [Form-Module](#form-module)
   - [Html-Module](#html-module)
   - [Icon-Module](#icon-module)
   - [Layout-Module](#layout-module)
@@ -78,6 +79,9 @@ Für Formulareelemente (z.B. [lux-input](lux‐input)) gibt es die [lux-layout-f
 
 ### File-Preview-Module
 - [lux-file-preview](lux‐file‐preview)
+
+### Filter-Module
+- [lux-filter-form](lux‐filter‐form)
 
 ### Form-Module
 - [lux-autocomplete](lux‐autocomplete)
