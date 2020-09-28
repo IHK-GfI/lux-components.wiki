@@ -16,7 +16,7 @@
 | ---- | --- | ------- | ------------ | ------------- |
 | luxShowPreview | boolean | 1.7.14 | Dieses Flag steuert, ob für Image-Dateien ein kleines Preview-Bild anstelle eines normalen Icons angezeigt werden soll (Voraussetzung: base64-Inhalt der Datei ist geladen). | true |
 | luxMultiple | boolean | 1.7.14 | Bestimmt, ob mehrere Dateien für diese Component geladen werden können. | true |
-| luxBackgroundIconName | string | 1.7.14 | Definiert das Icon in der Mitte der Component. Es wird nur angezeigt, wenn keine Dateien geladen wurden. | 'fas fa-cloud-upload-alt' |
+| ~~luxBackgroundIconName~~ | ~~string~~ | ~~1.7.14~~ | ~~Definiert das Icon in der Mitte der Component. Es wird nur angezeigt, wenn keine Dateien geladen wurden.~~ <br/><br/>Es wird das Icon aus der Uploadkonfiguration (siehe luxUploadActionConfig) verwendet. | ~~'fas fa-cloud-upload-alt'~~ |
 | luxTagId | string | 1.7.14 | Id für die automatischen Tests. Die Id muss auf der gesamten Seite eindeutig sein. | undefined |
 | luxMaxSizeMB | number | 1.7.14 | Definiert die maximale Dateigröße, die jede Datei haben darf. | 10 (MB) |
 | luxCapture | string | 1.7.14 | Bestimmt für Mobilgeräte, ob die Front bzw. Rückkamera verwendet werden. Mögliche Werte: ''/undefined; user (Frontkamera), environment (Rückkamera) | '' |

@@ -23,8 +23,6 @@
 ### @Input
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
-| Name | Typ | Version | Beschreibung | Standard-Wert | 
-| ---- | --- | ------- | ------------ | ------------- |
 | luxTitle | string | 1.9.3 | Jede Zeile kann einen Titel haben. | '' |
 | luxGap | LuxLayoutRowGapConfig | 1.9.3 | Abstand zwischen den Elementen.  | { row: '10px', rowItem: '10px', column: '10px' } |
 | luxMargin | LuxLayoutRowMarginConfig | 1.9.3 | Abstand der Zeile nach links und rechts. | { xs: '0%', sm: '2.5%', md: '5%', lg: '10%', xl: '15%', marginLeft: true, marginRight: true } |
