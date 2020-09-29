@@ -24,7 +24,7 @@ Für jede Farbe gibt es ebenfalls eine entsprechende CSS-Klasse:
 - lux-bg-color-{bgColorName}
 - lux-font-color-{fontColorName}
 
-| Farbe  | Hex-Wert (aus luxstyles.scss) | 
+| Farbe  | Hex-Wert (aus _luxstyles.scss) | 
 | ------ | ----------------------------- |
 | red    | #b01211                       |
 | green  | #95bc4c                       |
@@ -37,7 +37,7 @@ Für jede Farbe gibt es ebenfalls eine entsprechende CSS-Klasse:
 ### LuxFontColorsEnum
 Siehe [LuxColorsEnum](#luxcolorsenum).
 
-| Farbe | Hex-Wert (aus luxstyles.scss) | 
+| Farbe | Hex-Wert (aus _luxstyles.scss) | 
 | ----- | ----------------------------- |
 | black | #000000                       |
 | white | #ffffff                       |
@@ -104,7 +104,7 @@ Ts
 })
 export class BeispielComponent implements OnInit, OnDestroy {
          
-    let mediaSubscription: Subscription;
+    subscription: Subscription;
  
     constructor(private mediaObserver: LuxMediaQueryObserverService) {
         this.mediaSubscription = this.mediaObserver.getMediaQueryChangedAsObservable().subscribe(() => {
@@ -163,8 +163,7 @@ Im Chrome-Browser kann der Storage wie folgt angezeigt und geändert werden:
 
 Ts
 ```
-...
-value : string = service.getItem('mustermann4711.filter.datum');
+value : string = this.luxStorageService.getItem('mustermann4711.filter.datum');
  
  
 constructor(private luxStorageService: LuxStorageService) {
@@ -174,7 +173,6 @@ constructor(private luxStorageService: LuxStorageService) {
 methode() {
     this.luxStorageService.setItem('FilterDatum', '01.01.2018', false);
 }
-...
 ```
 
 #### 2. Beispiel: Mit Observer
@@ -184,6 +182,9 @@ Ts
 ...
 value$: Observable<string>;
  
+constructor(private luxStorageService: LuxStorageService) {
+}
+
 ngOnInit() {
   this.value$ = this.luxStorageService.getItemAsObservable('FilterDatum');
 }
@@ -206,9 +207,9 @@ Das liegt daran, dass die Templates in Angular immer nur auf Methoden und Attrib
 | isIE() | 1.4.22 | Prüft ob die Applikation von einem Internet Explorer bis Version 11 aufgerufen worden ist. | boolean | 
 | isEdge() | 1.5.14 | Prüft, ob die Applikation von einem Edge-Browser aufgerufen worden ist. | boolean | isIEorEdge() | 1.5.14 | Oderverknüpfung von isIE() und isEdge() | boolean |
 | showValidationErrors(formGroup: FormGroup) | 1.5.4 | Iteriert durch alle Controls der FormGroup und markiert diese als "touched", so dass evtl. aufgetretene Validierungsfehler direkt ersichtlich sind. Nützlich um schnell alle Fehler in einem Formular anzuzeigen. | void | 
-| goTo(id: string) | 1.5.7 | Diese Methode scollt zu dem HTML-Elemement mit der übergebenen Id. | void | 
+| goTo(id: string) | 1.5.7 | Diese Methode scollt zu dem HTML-Element mit der übergebenen Id. | void | 
 | stopEventPropagation(event: any) | 1.5.15 | Diese Methode nimmt ein Event entgegen und verhindert, dass das Event weiter verarbeitet wird. Z.B. ein Klick auf einen Button im Accordionheader sollte nicht zusätzlich das Accordion auf-/zuklappen. | void |
-| getColorsByBgColorsEnum(color: LuxBackgroundColorsEnum) | 1.7.4 | Gibt anhand der übergebenen BackgroundColor ein Objekt mit einem CSS-String für die Font- und Background-Color wieder. Der String enthält den Namen der passenden CSS-Klasse, der Farb-Wert kommt dann aus der luxstyles.scss. | {backgroundCSSClass: string, fontCSSClass: string} |
+| getColorsByBgColorsEnum(color: LuxBackgroundColorsEnum) | 1.7.4 | Gibt anhand der übergebenen BackgroundColor ein Objekt mit einem CSS-String für die Font- und Background-Color wieder. Der String enthält den Namen der passenden CSS-Klasse, der Farbwert kommt dann aus der _luxstyles.scss. | {backgroundCSSClass: string, fontCSSClass: string} |
 
 #### Fehlertexte
 | Fehler | Fehlertext | 

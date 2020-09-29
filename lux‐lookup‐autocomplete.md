@@ -23,7 +23,7 @@
 | luxBehandlungUngueltige | LuxBehandlungsOptionenUngueltige | 1.5.14 | Bestimmt wie mit ungültigen Einträgen umgegangen wird. Kann dabei folgende Werte beinhalten: LuxBehandlungsOptionenUngueltige.ausgrauen = Deaktiviert die ungültigen Einträge LuxBehandlungsOptionenUngueltige.ausblenden = Blendet die ungültigen Einträge aus LuxBehandlungsOptionenUngueltige.anzeigen = Zeigt die ungültigen Einträge an | ausgrauen |
 | luxParameters | LuxLookupParameters | 1.5.14 | Beinhaltet die Parameter, welche für den Request Richtung Lookup-Service verwendet werden. Hier können die anzuzeigenden Felder, zu filternde Keys sowie die Option ob Schlüsselwerte mit führenden Nullen (raw) geholt werden, eingestellt werden.  | undefined |
 | luxCustomStyles | Object | 1.5.14 | Enthält optional ein Objekt, welches Styles für die Darstellung der einzelnen Schlüsseltabelleneinträgen enthält. 
-| luxCustomInvalidStyles | Object | 1.5.14 | Enthält optional ein Objekt, welches Styles für die Darstellung von invaliden Schlüsseltabelleneinträgen enthält. Voraussetzung dafür ist allerdings, das die Behandlung der ungütigen Einträge auf "anzeigen" gesetzt ist.  |
+| luxCustomInvalidStyles | Object | 1.5.14 | Enthält optional ein Objekt, welches Styles für die Darstellung von invaliden Schlüsseltabelleneinträgen enthält. Voraussetzung dafür ist allerdings, das die Behandlung der ungültigen Einträge auf "anzeigen" gesetzt ist.  |
 | luxValue | LuxLookupTableEntry, LuxLookupTableEntry[] | 1.5.14 | Beinhaltet den aktuellen Wert der Komponente, es ist ein Two-Way-Binding möglich. | undefined |
 | luxRequired | boolean | 1.5.0 | Bestimmt ob die Component ein Pflichtfeld ist oder nicht. | false |
 | luxControlBinding | string | 1.5.0 | Das Controlbinding (z.B. firstname) verbindet das Formularelement mit einem Wert aus dem Modell. (!) Diese Eigenschaft kann nur verwendet werden, wenn das Element innerhalb eines Formulars verwendet wird. | undefined |
@@ -125,7 +125,11 @@ const myConfiguration: LuxComponentsConfigParameters = {
   imports: [
     ...
     LuxComponentsConfigModule.forRoot(myConfiguration)
-  ]
+  ],
+  providers: [
+    LuxLookupService,
+    LuxLookupHandlerService
+  ],
   bootstrap:
     [AppComponent]
 })
@@ -141,6 +145,7 @@ selected: LuxLookupTableEntry = undefined;
 behandlungUngueltige: LuxBehandlungsOptionenUngueltige = LuxBehandlungsOptionenUngueltige.anzeigen;
 // Die zu übergebenden http-Parameter konfigurieren
 parameters: LuxLookupParameters = new LuxLookupParameters({
+    knr: 101,
     raw: false,
     fields: [ LuxFieldValues.kurz, LuxFieldValues.lang1, LuxFieldValues.lang2 ],
     keys: []
@@ -181,7 +186,11 @@ const myConfiguration: LuxComponentsConfigParameters = {
   imports: [
     ...
     LuxComponentsConfigModule.forRoot(myConfiguration)
-  ]
+  ],
+  providers: [
+   LuxLookupService,
+   LuxLookupHandlerService
+  ],
   bootstrap:
     [AppComponent]
 })
@@ -196,6 +205,7 @@ selected: LuxLookupTableEntry = undefined;
 behandlungUngueltige: LuxBehandlungsOptionenUngueltige = LuxBehandlungsOptionenUngueltige.anzeigen;
 // Die zu übergebenden http-Parameter konfigurieren
 parameters: LuxLookupParameters = new LuxLookupParameters({
+    knr: 101,
     raw: false,
     fields: [ LuxFieldValues.kurz, LuxFieldValues.lang1, LuxFieldValues.lang2 ],
     keys: []

@@ -6,7 +6,7 @@
 
 ## Overview / API
 ### Allgemein
-Komponente zur Darstellung des Applikations-Headers. Hier können ein seitliches Menü sowie ein aufklappbares Menü auf der rechten Seite definiert werden.
+Komponente zur Darstellung des Applikationsheaders. Hier können ein seitliches Menü sowie ein aufklappbares Menü auf der rechten Seite definiert werden.
 
 !!! Bitte darauf achten, dass kein Parent-Element des Headers einen niedrigen z-index-Wert setzt, da ansonsten das seitliche Menü nicht mehr korrekt über den anderen Elementen liegt und der Overlay ebenfalls fehlerhaft ist.
 
@@ -75,14 +75,14 @@ Komponente, welche einen einzelnen Eintrag in der seitlichen Navigation darstell
 | lux-divider |  | 1.7.3 | Ermöglicht das Einbinden eines Lux-Dividers für einen Eintrag, um so eine Trennung zum Element darunter herzustellen. |  |
 
 ### LuxSideNavHeaderComponent
-Diese Component kann dazu genutzt werden, einen fixen Header oberhalb der Menueinträge darzustellen.
+Diese Component kann dazu genutzt werden, einen fixen Header oberhalb der Menüeinträge darzustellen.
 
 | Name          | Version | Beschreibung        |
 | ------------- | ------- | ------------------- |
 | selector      | 1.7.3   | lux-side-nav-header |
 
 ### LuxSideNavFooterComponent
-Diese Component kann dazu genutzt werden, einen fixen Footer unterhalb der Menueinträge darzustellen.
+Diese Component kann dazu genutzt werden, einen fixen Footer unterhalb der Menüeinträge darzustellen.
 
 | Name          | Version | Beschreibung        |
 | ------------- | ------- | ------------------- |
@@ -90,7 +90,7 @@ Diese Component kann dazu genutzt werden, einen fixen Footer unterhalb der Menue
 
 ### LuxAppHeaderRightNavComponent
 Die LuxAppHeaderRightNavComponent ermöglicht es ein sogenanntes "Burger-Menu" auf der rechten Seite des Headers einzurichten.
-Dafür einfach die Component in den LuxAppHeaderComponent einbauen und die gewünschte Anzahl an Menueinträgen über LuxMenuItemComponents (siehe [lux-menu](lux‐menu)) einsetzen.
+Dafür einfach die Component in den LuxAppHeaderComponent einbauen und die gewünschte Anzahl an Menüeinträgen über LuxMenuItemComponents (siehe [lux-menu](lux‐menu)) einsetzen.
 
 | Name          | Version | Beschreibung             |
 | ------------- | ------- | ------------------------ |
@@ -99,7 +99,7 @@ Dafür einfach die Component in den LuxAppHeaderComponent einbauen und die gewü
 ### LuxAppHeaderActionNavComponent
 DieLuxAppHeaderActionNavComponent ermöglicht es zusätzliche Menu-Einträge in dem App-Header einzutragen.
 
-Dafür einfach die Component in den LuxAppHeaderComponent einbauen und die gewünschte Anzahl an Menueinträgen über LuxMenuItemComponents (siehe [lux-menu](lux‐menu)) einsetzen.
+Dafür einfach die Component in den LuxAppHeaderComponent einbauen und die gewünschte Anzahl an Menüeinträgen über LuxMenuItemComponents (siehe [lux-menu](lux‐menu)) einsetzen.
 
 | Name          | Version | Beschreibung              |
 | ------------- | ------- | ------------------------- |
@@ -167,8 +167,7 @@ Html
     </lux-side-nav-item>
   </lux-side-nav>
   <lux-app-header-action-nav>
-     <lux-app-header-action-nav-item luxIconName="fas fa-bell" luxColor="accent" luxTagId="action0"
-                                      (luxClicked)="actionClicked('#0 Action clicked!')">
+     <lux-app-header-action-nav-item luxIconName="fas fa-bell" luxColor="accent" luxTagId="action0">
      </lux-app-header-action-nav-item>
   </lux-app-header-action-nav>
   <lux-app-header-right-nav>

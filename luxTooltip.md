@@ -1,7 +1,7 @@
 [[/lux-directives/luxTooltip/assets/luxTooltip.png]]
 
 - [Overview / API](#overview--api)
-- [Beispiele](#beispiele)
+- [Beispiel](#beispiel)
 
 ## Overview / API
 ### Allgemein
@@ -20,24 +20,21 @@
 | luxTooltipPosition | TooltipPosition | 1.5.10 | Bestimmt die Position des Tooltips im Verhältnis zum Host-Element. Mögliche Werte: 'below', 'after', 'left', 'right', 'before', 'after' | 'above' |
 | luxTooltipDisabled | boolean | 1.5.10 | Bestimmt ob der Tooltip deaktiviert ist, oder nicht. | false |
 
-## Beispiele
+## Beispiel
 
-### 1. Simple
 [[/lux-directives/luxTooltip/assets/example1.png]]
 
 Html
 ```
-<div luxTooltip="Tooltip" luxTooltipPosition="above">Tooltip oben</div>
-<div luxTooltip="Tooltip" luxTooltipPosition="after">Tooltip after</div>
-<div luxTooltip="Tooltip" luxTooltipPosition="below">Tooltip unten</div>
-<div luxTooltip="Tooltip" luxTooltipPosition="before">Tooltip before</div>
-<div luxTooltip="Tooltip" luxTooltipPosition="above" [luxTooltipHideDelay]="2000">
-    Tooltip oben,  Hide-Delay = 2s
+<div fxLayout="column" fxLayoutAlign="center center" fxLayoutGap="50px" style="margin: 50px">
+  <div luxTooltip="Tooltip" luxTooltipPosition="before">Tooltip before</div>
+  <div luxTooltip="Tooltip" luxTooltipPosition="after">Tooltip after</div>
+  <div luxTooltip="Tooltip" luxTooltipPosition="above">Tooltip oben</div>
+  <div luxTooltip="Tooltip" luxTooltipPosition="below">Tooltip unten</div>
+  <div luxTooltip="Tooltip" luxTooltipPosition="above" [luxTooltipHideDelay]="2000">Tooltip oben, Hide-Delay = 2s</div>
+  <div luxTooltip="Tooltip" luxTooltipPosition="left" [luxTooltipShowDelay]="2000">Tooltip links, Show-Delay = 2s</div>
+  <div luxTooltip="Tooltip" [luxTooltipDisabled]="true">Tooltip disabled</div>
 </div>
-<div luxTooltip="Tooltip" luxTooltipPosition="left" [luxTooltipShowDelay]="2000" >
-    Tooltip links, Show-Delay = 2s
-</div>
-<div luxTooltip="Tooltip" [luxTooltipDisabled]="true">Tooltip disabled</div>
 ```
 
 

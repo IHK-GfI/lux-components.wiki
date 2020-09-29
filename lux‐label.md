@@ -1,5 +1,5 @@
 - [Overview / API](#overview--api)
-- [Beispiele](#beispiele)
+- [Beispiel](#beispiel)
 
 ## Overview / API
 ### Allgemein
@@ -13,9 +13,8 @@
 | ---- | --- | ------- | ------------ | ------------- |
 | luxId | string | 1.4.15 | Setzt die (HTML-)ID des spans, welches den Inhalt anzeigt. | undefined |
 
-## Beispiele
+## Beispiel
 
-### 1. Einfaches Label
 [[/lux-common/lux-label/assets/example1.png]]
 
 Html

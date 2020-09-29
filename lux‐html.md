@@ -1,7 +1,7 @@
 [[/lux-html/lux-html/assets/lux-html.png]]
 
 - [Overview / API](#overview--api)
-- [Beispiele](#beispiele)
+- [Beispiel](#beispiel)
 
 ## Overview / API
 ### Allgemein
@@ -40,8 +40,8 @@ Diese Klasse ermöglicht die Konfiguration beim Sanitizing.
 | forbiddenTags | string[] | 1.9.1 |  | undefined | ja |
 | forbiddenAttrs | string[] | 1.9.1 |  | undefined | ja |
 
-## Beispiele
-### 1. Html
+## Beispiel
+
 [[/lux-html/lux-html/assets/example1.png]]
 
 Ts

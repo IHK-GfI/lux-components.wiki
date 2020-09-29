@@ -1,5 +1,5 @@
 - [Overview / API](#overview--api)
-- [Beispiele](#beispiele)
+- [Beispiel](#beispiel)
 
 ## Overview / API
 ### Allgemein
@@ -14,15 +14,13 @@
 | luxPropertyFromObject | any | 1.5.16 | Input-Wert der Pipe (muss nicht explizit ausgefüllt werden) | undefined |
 | propertyNamePath | string | 1.5.16 | Enthält den "Pfad" zur gesuchten Property. Das kann direkt der Name der Property, aber auch über mehrere Unterobjekte verzweigt sein (siehe Beispiel). | undefined |
 
-## Beispiele
-
-### 1. Simple
+## Beispiel
 
 Ts
 ```
 exampleObject = {
     subObject: {
-        propertyXY: 'Property Content-String'
+        propertyXY: 'Maxi Musterline'
     }
 }
 ```

@@ -16,7 +16,7 @@
 | ---- | --- | ------- | ------------ | ------------- |
 | luxType | string | 1.5.12 | Bestimmt den Typ des Buttons, das bestimmt ob in einem ReactiveForm der jeweilige "submit" oder "reset" bzw. kein Form-Event ausgestoßen wird ("button"). Mögliche Werte: "submit", "reset", "button" (Standard-Wert) | 'button' |
 | luxLabel | string | 1.7.11 | Bestimmt das Label, welches in dieser Component angezeigt werden soll. | undefined |
-| luxColor | 'primary'  | 'accent' | 'warn' | '' | 1.7.11 | Diese Property definiert die Farben der Component.  | '' |
+| luxColor | 'primary', 'accent', 'warn', '' | 1.7.11 | Diese Property definiert die Farben der Component.  | '' |
 | luxRaised | boolean | 1.7.11 | Gibt an, ob der Button hervorgehoben wird. | undefined |
 | luxIconName | string | 1.7.11 | Name des Font-Awesome oder Material Icons. | undefined |
 | luxTagId | string | 1.7.11 | Id für die automatischen Tests. Die Id muss auf der gesamten Seite eindeutig sein. | undefined |
@@ -44,8 +44,8 @@ Html
 ```
 <lux-button [luxRaised]="false" luxLabel="Lorem ohne" (luxClicked)="onClick('Lorem ohne')"></lux-button>
 <lux-button [luxRaised]="false" luxLabel="Lorem primary" (luxClicked)="onClick('Lorem primary')" luxColor="primary"></lux-button>
-<lux-button [luxRaised]="false" luxLabel="Lorem accent" (luxClicked)="onClick('Lorem accent')" luxColor="accent"></lux-button>
 <lux-button [luxRaised]="false" luxLabel="Lorem warn" (luxClicked)="onClick('Lorem warn')" luxColor="warn"></lux-button>
+<lux-button [luxRaised]="false" luxLabel="Lorem accent" (luxClicked)="onClick('Lorem accent')" luxColor="accent"></lux-button>
 ```
 
 ### 2. Raised Buttons
@@ -62,8 +62,8 @@ Html
 ```
 <lux-button [luxRaised]="true" luxLabel="Lorem ohne" (luxClicked)="onClick('Lorem ohne')"></lux-button>
 <lux-button [luxRaised]="true" luxLabel="Lorem primary" (luxClicked)="onClick('Lorem primary')" luxColor="primary"></lux-button>
-<lux-button [luxRaised]="true" luxLabel="Lorem accent" (luxClicked)="onClick('Lorem accent')" luxColor="accent"></lux-button>
 <lux-button [luxRaised]="true" luxLabel="Lorem warn" (luxClicked)="onClick('Lorem warn')" luxColor="warn"></lux-button>
+<lux-button [luxRaised]="true" luxLabel="Lorem accent" (luxClicked)="onClick('Lorem accent')" luxColor="accent"></lux-button>
 ```
 
 ### 3. Buttons mit Icons
@@ -78,10 +78,10 @@ onClick($event) {
 
 Html
 ```
-<lux-button luxIconName="fa-save" [luxRaised]="true" luxLabel="Lorem ohne" (luxClicked)="onClick('Lorem ohne')"></lux-button>
-<lux-button luxIconName="fa-save" [luxRaised]="true" luxLabel="Lorem primary" luxColor="primary" (luxClicked)="onClick('Lorem primary')"></lux-button>
-<lux-button luxIconName="fa-save" [luxRaised]="true" luxLabel="Lorem warn" luxColor="warn" (luxClicked)="onClick('Lorem warn')"></lux-button>
-<lux-button luxIconName="fa-save" [luxRaised]="true" luxLabel="Lorem accent" luxColor="accent"> (luxClicked)="onClick('Lorem accent')"</lux-button>
+<lux-button luxIconName="fas fa-save" [luxRaised]="true" luxLabel="Lorem ohne" (luxClicked)="onClick('Lorem ohne')"></lux-button>
+<lux-button luxIconName="fas fa-save" [luxRaised]="true" luxLabel="Lorem primary" luxColor="primary" (luxClicked)="onClick('Lorem primary')"></lux-button>
+<lux-button luxIconName="fas fa-save" [luxRaised]="true" luxLabel="Lorem warn" luxColor="warn" (luxClicked)="onClick('Lorem warn')"></lux-button>
+<lux-button luxIconName="fas fa-save" [luxRaised]="true" luxLabel="Lorem accent" luxColor="accent"> (luxClicked)="onClick('Lorem accent')"</lux-button>
 ```
 
 ### 4. Runde Buttons
@@ -97,10 +97,10 @@ onClick($event) {
 Html
 ```
 <div fxLayout="row" fxLayoutGap="10px">
-  <!-- bei Versionen < 1.7.11 hieß die Property luxRoundButton -->
-  <lux-button luxIconName="fas fa-user" luxColor="default" [luxRounded]="true" (luxClicked)="onClick('1')></lux-button>
-  <lux-button luxIconName="fas fa-check" luxColor="primary" [luxRounded]="true" (luxClicked)="onClick('2')></lux-button>
-  <lux-button luxIconName="fas fa-trash" luxColor="warn" [luxRounded]="true" (luxClicked)="onClick('3')></lux-button>
+  <lux-button luxIconName="fas fa-user" [luxRounded]="true" (luxClicked)="onClick('1')"></lux-button>
+  <lux-button luxIconName="fas fa-user" luxColor="primary" [luxRounded]="true" (luxClicked)="onClick('2')"></lux-button>
+  <lux-button luxIconName="fas fa-user" luxColor="warn" [luxRounded]="true" (luxClicked)="onClick('3')"></lux-button>
+  <lux-button luxIconName="fas fa-user" luxColor="accent" [luxRounded]="true" (luxClicked)="onClick('3')"></lux-button>
 </div>
 ```
 

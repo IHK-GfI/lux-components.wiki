@@ -20,7 +20,7 @@
 
 ## Components
 ### LuxDialogPresetComponent
-Diese Component wird von dem LuxDialogService genutzt, um einen einfachen Dialog anzuzeigen, diese kann einen Titel, Text sowie bis zu zwei Aktions-Buttons besitzen.
+Diese Component wird von dem LuxDialogService genutzt, um einen einfachen Dialog anzuzeigen, diese kann einen Titel, Text sowie bis zu zwei Aktionsschaltflächen besitzen.
 
 | Name          | Version | Beschreibung      |
 | ------------- | ------- | ----------------- |
@@ -105,8 +105,8 @@ Eigene Dialog-Component müssen diese Klasse via Dependency-Injection besitzen, 
 | dialogConfirmed | 1.7.14 | Observable<void> | Über diese Property kann auf einen "positiven" Abschluss des Dialogs reagiert werden. Einschränkung:  Dieses Observable erhält von LuxDialogPresetComponents beim Klick auf den "Bestätigen"-Button, eigene Dialog-Components müssen dafür die closeDialog-Funktion mit dem Parameter-Wert "true" aufrufen. |
 | dialogDeclined | 1.7.14 | Observable<void> | Über diese Property kann auf einen "negativen" Abschluss des Dialogs reagiert werden. Einschränkung:  Dieses Observable erhält von LuxDialogPresetComponents beim Klick auf den "Ablehnen"-Button, eigene Dialog-Components müssen dafür die closeDialog-Funktion mit dem Parameter-Wert "false" aufrufen. |
 | dialogClosed | 1.7.14 | Observable<any> | Über diese Property kann auf einen Abschluss des Dialogs reagiert werden. Dieses Observable erhält immer einen Wert, wenn der Dialog geschlossen wird (unabhängig ob abgelehnt oder bestätigt). |
-| data | 1.7.14 | any | Erhält optional Informationen für die Dialog-Component, die diese für die Darstellung/Bearbeitung benötigt. Für LuxDialogPresetComponents entspricht dieser Wert der Konfigurations-Wert aus der open-Funktion. |
-| init() | 1.7.14 | Methode | Initialisiert diese Component neu und resettet dabei alle Properties. |
+| data | 1.7.14 | any | Erhält optional Informationen für die Dialog-Component, die diese für die Darstellung/Bearbeitung benötigt. Für LuxDialogPresetComponents entspricht dieser Wert der Konfigurationswert aus der open-Funktion. |
+| init() | 1.7.14 | Methode | Initialisiert diese Component neu und setzt dabei alle Properties zurück. |
 | closeDialog(result?: any) | 1.7.14 | Methode | Schließt den aktuellen Dialog und löst anschließend je nach Bedingungen dialogDeclined oder dialogConfirmed, aber immer dialogClosed aus. DialogClosed kann optional noch ein result-Objekt beinhalten. |
 
 ## Beispiele
@@ -171,8 +171,7 @@ openDialog() {
 
 Html
 ```
-<lux-button luxLabel="Öffnen" (luxClicked)="openDialog()">
-</lux-button>
+<lux-button luxLabel="Öffnen" (luxClicked)="openDialog()"></lux-button>
 ```
 
 ### 2. Dialog mit eigener Komponente
@@ -221,8 +220,7 @@ openDialog() {
 
 Html - Aufrufer
 ```
-<lux-button luxLabel="Öffnen" (luxClicked)="openDialog()">
-</lux-button>
+<lux-button luxLabel="Öffnen" (luxClicked)="openDialog()"></lux-button>
 ```
 
 Html - Dialog

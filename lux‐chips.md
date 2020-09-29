@@ -57,6 +57,7 @@ Um den Inhalt eines einzelnen Chips zu definieren, erwartet die LuxChipGroup ein
 | luxChipClicked | 1.4.16 | Output-Event welches ausgelöst wird, wenn ein LuxChip angeklickt wird. Gibt das entsprechende Chip als Übergabeparameter mit. |  |
 | luxChipAdded | 1.5.0 | Output-Event welches ausgelöst wird, wenn ein LuxChip hinzugefügt wird. |  |
 | luxChipRemoved | 1.5.0 | Output-Event welches ausgelöst wird, wenn ein LuxChip entfernt wird. |  |
+| luxChipSelected | 1.4.16 | Output-Event welches ausgelöst wird, wenn ein LuxChip ausgewählt wird. Gibt das entsprechende Chip als Übergabeparameter mit. |  |
 
 ### LuxChipComponent
 Stellt einen einzelnen Chip dar.
@@ -77,8 +78,9 @@ Stellt einen einzelnen Chip dar.
 #### @Output
 | Name | Version | Beschreibung | Standard-Wert | 
 | ---- | ------- | ------------ | ------------- |
-| luxChipRemoved | 1.4.16 | Output-Event welches ausgelöst wird, wenn auf das "x"-Symbol geklickt wird. Gibt das entsprechende Chip als Übergabeparameter mit. |  |
-| luxLablesClicked | 1.4.16 | Output-Event welches ausgelöst wird, wenn ein LuxChip angeklickt wird. Gibt das entsprechende Chip als Übergabeparameter mit. |  |
+| luxChipRemoved | 1.4.16 | Output-Event welches ausgelöst wird, wenn auf das "x"-Symbol geklickt wird. Gibt den entsprechenden Index als Übergabeparameter mit. |  |
+| luxChipClicked | 1.4.16 | Output-Event welches ausgelöst wird, wenn ein LuxChip angeklickt wird. Gibt den entsprechenden Index als Übergabeparameter mit. |  |
+| luxChipSelected | 1.4.16 | Output-Event welches ausgelöst wird, wenn ein LuxChip ausgewählt wird. Gibt das entsprechende Chip als Übergabeparameter mit. |  |
 
 ## Beispiele
 
@@ -125,7 +127,7 @@ chipAdded($event: string) {
 }
  
  
-chipClicked($event: any) {
+chipItemClicked($event: any) {
     console.log($event);
 }
 ```

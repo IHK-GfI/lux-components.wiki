@@ -75,14 +75,14 @@ Diese werden unterhalb der LuxCardContentComponent dargestellt.
 
 Ts
 ```
-click($event) {
-    console.log('card clicked', $event);
-}
+  onClick() {
+    console.log('card clicked');
+  }
 ```
 
 Html
 ```
-<lux-card luxTitle="Title" luxSubTitle="Subtitle" (luxClicked)="click()">
+<lux-card luxTitle="Title" luxSubTitle="Subtitle" (luxClicked)="onClick()">
   <lux-icon luxIconName="fa-id-card"></lux-icon>
   <lux-card-info>
     <lux-icon luxIconName="fa-cogs"></lux-icon>
@@ -137,7 +137,7 @@ Html
 [[/lux-layout/lux-card/assets/example4_1.png]]
 [[/lux-layout/lux-card/assets/example4_2.png]]
 
-Die Aktions werden je nach Platz im Menü versteckt.
+Die Actions werden je nach Platz im Menü versteckt.
 
 Html
 ```
@@ -159,75 +159,64 @@ Html
 </lux-card>
 ```
 
-### 5. Gleichhohe Cards
-[[/lux-layout/lux-card/assets/example5_1.png]]
-[[/lux-layout/lux-card/assets/example5_2.png]]
+### 5. Layout mit Cards
+[[/lux-layout/lux-card/assets/example5.png]]
 
-Scss
-```
-.lux-min-height {
-  min-height: 300px;
-}
-```
+Details stehen auf der Seite [lux‐layout‐card‐row](lux‐layout‐card‐row).
 
 Html
 ```
-<div fxLayout="row wrap">
-  <!-- Card #0 -->
-  <lux-card luxTitle="Lorem ipsum"
-            luxSubTitle="Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy"
-            class="lux-card-grow" ngClass.gt-sm="lux-min-height">
-    <lux-icon fxHide.lt-md="true" luxIconName="fa-house"></lux-icon>
-    <lux-card-content>
- 
-    </lux-card-content>
-    <lux-card-actions>
-      <lux-button luxLabel="ut labore" [luxRaised]="true"></lux-button>
-      <lux-button luxLabel="et dolore" [luxRaised]="true"></lux-button>
-    </lux-card-actions>
-  </lux-card>
-  <!-- Card #1 -->
-  <lux-card luxTitle="Stet clita"
-            luxSubTitle="Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet."
-            class="lux-card-grow" ngClass.gt-sm="lux-min-height">
-    <lux-icon fxHide.lt-md="true" luxIconName="fa-user"></lux-icon>
-    <lux-card-content>
-      <lux-toggle luxLabel="Lorem ipsum dolor sit"></lux-toggle>
-      <lux-toggle luxLabel="Sed diam nonumy"></lux-toggle>
- 
-    </lux-card-content>
-    <lux-card-actions>
-      <lux-button luxLabel="eirmod tempor"></lux-button>
-    </lux-card-actions>
-  </lux-card>
-  <!-- Card #2 -->
-  <lux-card luxTitle="At vero"
-            luxSubTitle="At vero eos et accusam et justo duo dolores et ea rebum"
-            class="lux-card-grow" ngClass.gt-sm="lux-min-height">
-    <lux-icon fxHide.lt-md="true" luxIconName="fa-car"></lux-icon>
-    <lux-card-content>
-      <lux-toggle luxLabel="Stet clita kasd gubergren"></lux-toggle>
-    </lux-card-content>
-  </lux-card>
-  <!-- Card #3 -->
-  <lux-card luxTitle="No sea"
-            luxSubTitle="Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet"
-            class="lux-card-grow" ngClass.gt-sm="lux-min-height">
-    <lux-icon fxHide.lt-md="true" luxIconName="fa-cogs"></lux-icon>
-    <lux-card-content>
-      <lux-toggle luxLabel="Stet clita kasd gubergren"></lux-toggle>
-      <lux-toggle luxLabel="No sea"></lux-toggle>
-      <lux-toggle luxLabel="Takimata sanctus"></lux-toggle>
-      <lux-toggle luxLabel="Est Lorem ipsum"></lux-toggle>
-      <div fxLayout="row wrap" class="lux-flex-layout-gap-10">
-        <lux-input luxLabel="Dolor sit amet" class="title-input"></lux-input>
-        <lux-input luxLabel="Lorem ipsum dolor"
-                   class="title-input"></lux-input>
-      </div>
-    </lux-card-content>
-    <lux-card-actions>
-      <lux-button luxLabel="dolor sit amet" [luxRaised]="true" luxColor="primary"></lux-button>
-    </lux-card-actions>
-  </lux-card>
-</div>
+ <lux-layout-card-row>
+    <!-- Card #0 -->
+    <lux-card luxTitle="Lorem ipsum" *luxLayoutRowItem
+              luxSubTitle="Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy">
+      <lux-icon fxHide.lt-md="true" luxIconName="fa-house"></lux-icon>
+      <lux-card-content></lux-card-content>
+      <lux-card-actions>
+        <lux-button luxLabel="ut labore" [luxRaised]="true"></lux-button>
+        <lux-button luxLabel="et dolore" [luxRaised]="true"></lux-button>
+      </lux-card-actions>
+    </lux-card>
+    <!-- Card #1 -->
+    <lux-card luxTitle="Stet clita" *luxLayoutRowItem
+              luxSubTitle="Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.">
+      <lux-icon fxHide.lt-md="true" luxIconName="fa-user"></lux-icon>
+      <lux-card-content>
+        <lux-toggle luxLabel="Lorem ipsum dolor sit"></lux-toggle>
+        <lux-toggle luxLabel="Sed diam nonumy"></lux-toggle>
+      </lux-card-content>
+      <lux-card-actions>
+        <lux-button luxLabel="eirmod tempor"></lux-button>
+      </lux-card-actions>
+    </lux-card>
+ </lux-layout-card-row>
+
+ <lux-layout-card-row>
+    <!-- Card #2 -->
+    <lux-card luxTitle="At vero" *luxLayoutRowItem
+              luxSubTitle="At vero eos et accusam et justo duo dolores et ea rebum">
+      <lux-icon fxHide.lt-md="true" luxIconName="fa-car"></lux-icon>
+      <lux-card-content>
+        <lux-toggle luxLabel="Stet clita kasd gubergren"></lux-toggle>
+      </lux-card-content>
+    </lux-card>
+    <!-- Card #3 -->
+    <lux-card luxTitle="No sea" *luxLayoutRowItem
+              luxSubTitle="Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet">
+      <lux-icon fxHide.lt-md="true" luxIconName="fa-cogs"></lux-icon>
+      <lux-card-content>
+        <lux-toggle luxLabel="Stet clita kasd gubergren"></lux-toggle>
+        <lux-toggle luxLabel="No sea"></lux-toggle>
+        <lux-toggle luxLabel="Takimata sanctus"></lux-toggle>
+        <lux-toggle luxLabel="Est Lorem ipsum"></lux-toggle>
+        <div fxLayout="row wrap" class="lux-flex-layout-gap-10">
+          <lux-input luxLabel="Dolor sit amet" class="title-input"></lux-input>
+          <lux-input luxLabel="Lorem ipsum dolor" class="title-input"></lux-input>
+        </div>
+      </lux-card-content>
+      <lux-card-actions>
+        <lux-button luxLabel="dolor sit amet" [luxRaised]="true" luxColor="primary"></lux-button>
+      </lux-card-actions>
+    </lux-card>
+ </lux-layout-card-row>
 ```

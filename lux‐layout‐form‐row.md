@@ -169,7 +169,7 @@ const myConfiguration: LuxComponentsConfigParameters = {
 | Name | Typ | Version | Beschreibung | Optional | 
 | ---- | --- | ------- |------------ | -------- |
 | row | string | 1.9.3 | Der Abstand zur nächsten Zeile (z.B. '4px'), wenn die Auflösung größer als [luxWrapAt](#umbrechen) ist. Darstellung der Elemente nebeneinander in einer Zeile.  | ja |
-| rowitem | string | 1.9.3 | Der Abstand zum nächsten Element (z.B. '4px'), wenn die Auflösung größer als [luxWrapAt](#umbrechen) ist. Darstellung der Elemente nebeneinander in einer Zeile.   | ja |
+| rowItem | string | 1.9.3 | Der Abstand zum nächsten Element (z.B. '4px'), wenn die Auflösung größer als [luxWrapAt](#umbrechen) ist. Darstellung der Elemente nebeneinander in einer Zeile.   | ja |
 | column | string | 1.9.3 | Der Abstand zur nächsten Zeile und zum nächsten Element (z.B. '4px'), wenn die Auflösung kleiner gleich [luxWrapAt](#umbrechen) ist. Darstellung der Elemente untereinander in einer Spalte. | ja |
 
 ### LuxLayoutRowMarginConfig

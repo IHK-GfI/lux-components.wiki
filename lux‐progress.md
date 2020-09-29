@@ -17,7 +17,7 @@
 | luxType | 'Progressbar', 'Spinner' | 1.5.6 | Bestimmt den Typ dieser Komponente. Mögliche Werte: 'Progressbar' 'Spinner' | 'Progressbar' | 
 | luxValue | number | 1.5.6 | Bestimmt den aktuellen Wert und somit den Fortschritt der Progress-Komponente (nur bei Mode = 'determinate' oder 'buffer'). | 0 |  
 | luxSize | 'small', 'medium', 'large' | 1.7.4 | Bestimmt die Größe des ProgressBars/-Spinners (siehe Werte - luxSize). | 
-| luxColor | [LuxBackgroundColorsEnum](util#luxcolorsenum) | 1.7.4 | Bestimmt die Farbe des ProgressBars/-Spinners. Die möglichen Farbwerte stehen in der luxstyles.scss; eine Auflistung ist ebenfalls in LuxBackgroundColorsEnum und LuxFontColorsEnum zu finden. | blue | 
+| luxColor | [LuxBackgroundColorsEnum](util#luxcolorsenum) | 1.7.4 | Bestimmt die Farbe des ProgressBars/-Spinners. Die möglichen Farbwerte stehen in der _luxstyles.scss; eine Auflistung ist ebenfalls in LuxBackgroundColorsEnum und LuxFontColorsEnum zu finden. | blue | 
 | luxTagId | string | 1.5.6 | Id für die automatischen Tests. Die Id muss auf der gesamten Seite eindeutig sein. | undefined |
 
 ### Werte - luxSize
@@ -67,13 +67,18 @@ Html
 Html
 ```
 <lux-progress luxType="Progressbar" luxColor="red"></lux-progress>
+<p></p>
 <lux-progress luxType="Progressbar" luxColor="green"></lux-progress>
+<p></p>
 <lux-progress luxType="Progressbar" luxColor="yellow"></lux-progress>
+<p></p>
 <lux-progress luxType="Progressbar" luxColor="blue"></lux-progress>
+<p></p>
 <lux-progress luxType="Progressbar" luxColor="gray"></lux-progress>
+<p></p>
 <lux-progress luxType="Progressbar" luxColor="orange"></lux-progress>
+<p></p>
 <lux-progress luxType="Progressbar" luxColor="brown"></lux-progress>
-
 ```
 
 [[/lux-common/lux-progress/assets/example2_2.png]]
@@ -81,7 +86,9 @@ Html
 Html
 ```
 <lux-progress luxType="Progressbar" luxSize="small"></lux-progress>
+<p></p>
 <lux-progress luxType="Progressbar" luxSize="medium"></lux-progress>
+<p></p>
 <lux-progress luxType="Progressbar" luxSize="large"></lux-progress>
 ```
 
@@ -123,11 +130,17 @@ Html
 Html
 ```
 <lux-progress luxType="Spinner" luxColor="red"></lux-progress>
+<p></p>
 <lux-progress luxType="Spinner" luxColor="green"></lux-progress>
+<p></p>
 <lux-progress luxType="Spinner" luxColor="yellow"></lux-progress>
+<p></p>
 <lux-progress luxType="Spinner" luxColor="blue"></lux-progress>
+<p></p>
 <lux-progress luxType="Spinner" luxColor="gray"></lux-progress>
+<p></p>
 <lux-progress luxType="Spinner" luxColor="orange"></lux-progress>
+<p></p>
 <lux-progress luxType="Spinner" luxColor="brown"></lux-progress>
 ```
 
@@ -136,6 +149,8 @@ Html
 Html
 ```
 <lux-progress luxType="Spinner" luxSize="small"></lux-progress>
+<p></p>
 <lux-progress luxType="Spinner" luxSize="medium"></lux-progress>
+<p></p>
 <lux-progress luxType="Spinner" luxSize="large"></lux-progress>
 ```

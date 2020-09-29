@@ -2,7 +2,7 @@
 
 - [Overview / API](#overview--api)
 - [Components](#components)
-- [Beispiele](#beispiele)
+- [Beispiel](#beispiel)
 - [Zusatzinformationen](#zusatzinformationen)
 
 ## Overview / API
@@ -91,15 +91,14 @@ Komponente die zur Generierung der jeweiligen Detail-Ansicht genutzt wird. Erwar
 | ------------- | ------- | -------------------------- |
 | selector      | 1.2.9   | lux-detail-view            |
 
-## Beispiele
+## Beispiel
 
-### 1. Master-Detial
 [[/lux-layout/lux-master-detail/assets/example1.gif]]
 
 Ts
 ```
 masterItems: any[] = [];
-masterIsLoading: boolean = false;
+masterIsLoading = true;
 masterSelected: any;
  
 constructor() {
@@ -145,7 +144,7 @@ Html
   <lux-master-detail fxFill [luxMasterSpinnerDelay]="500" luxEmptyIconDetail="fas fa-pen" luxEmptyIconMaster="fas fa-pen"
                      luxEmptyLabelDetail="Kein Detail selektiert!" [luxMasterIsLoading]="masterIsLoading"
                      luxEmptyLabelMaster="Keine Masterelemente gefunden!" [luxSelectedDetail]="masterSelected"
-                     [(luxMasterList)]="masterItems" (luxSelectedDetailChange)="loadData($event)"
+                     [luxMasterList]="masterItems" (luxSelectedDetailChange)="loadData($event)"
                      (luxScrolled)="loadFurtherEntries()">
     <lux-master-header-content>
       <h2>Master Header</h2>
@@ -185,7 +184,7 @@ Html
 Die Master-Detail Komponente erlaubt das Erstellen einer kombinierten Ansicht, die aus einer Auflistung von Elementen auf der einen und einer frei definierbaren Detail-Ansicht auf anderen Seite besteht.
 
 Es wird davon ausgegangen, dass die Master-Liste die vollständigen Elemente enthält, welche dann ausführlich in der Detail-Ansicht dargestellt werden. Für das evtl. anfallende nachträgliche "Befüllen" eines Listen-
-eintrags wird ein Output-Event bei der Selektierung angeboten, dort kann das mitgegebene Element dann überschrieben werden.
+eintrags wird ein Output-Event bei der Auswahl angeboten, dort kann das mitgegebene Element dann überschrieben werden.
 
 Die Master-Detail Komponente ist Teil des LuxLayout-Moduls und wird über dieses exportiert, außerdem bietet sie optional das Infinite-Scrolling für die Masterliste an.
 

@@ -14,14 +14,14 @@ festzulegen. Diese gelten dann für die gesamte Applikation.
 
 ## Services
 ### LuxComponentsConfigService
-Dieser Service wird von den Components benutzt, um die Standard-Konfiguration zu nutzen, sollte es keine vom Fachentwickler übergebene Konfiguration geben.
-Des Weiteren bietet er die Möglichkeit, sich zu abonnieren, und so aktualisierte Konfigurations-Objekte zu erhalten.
+Dieser Service wird von den Components benutzt, um die Standardkonfiguration zu nutzen, sollte es keine vom Entwickler übergebene Konfiguration geben.
+Des Weiteren bietet er die Möglichkeit, sich zu abonnieren, und so aktualisierte Konfigurationsobjekte zu erhalten.
 
-Dieser Service sollte dann vom Fachentwickler genutzt werden, wenn die Konfiguration zur Laufzeit der Applikation angepasst werden soll.
+Dieser Service sollte dann vom Entwickler genutzt werden, wenn die Konfiguration zur Laufzeit der Applikation angepasst werden soll.
 
 | Name der Property/Funktion | Typ/Rückgabewert | Beschreibung | 
 | -------------------------- | ---------------- | ------------ |
-| DEFAULT_CONFIG (Property) | LuxComponentsConfigParameters | statisches Readonly-Objekt, welches die Standard-Konfigurations-Informationen beinhaltet. Wenn keine Konfiguration übergeben wird, wird diese benutzt. Wenn die übergebene Konfiguration bestimmte Werte nicht setzt, werden diese aus der DEFAULT_CONFIG geladen. |
+| DEFAULT_CONFIG (Property) | LuxComponentsConfigParameters | Statisches Readonly-Objekt, welches die Standardkonfiguration beinhaltet. Wenn keine Konfiguration übergeben wird, wird diese benutzt. Wenn die übergebene Konfiguration bestimmte Werte nicht setzt, werden diese aus der DEFAULT_CONFIG geladen. |
 | config (Property) | Observable <LuxComponentsConfigParameters> | Gibt ein Observable zurück, welches das aktuelle/neueste Konfigurationsobjekt beinhaltet. |
 | currentConfig | LuxComponentsConfigParameters | Gibt direkt das aktuelle Konfigurationsobjekt zurück. |
 | isLabelUppercaseForSelector(selector: string) | boolean | Gibt wieder, ob die Labels für bestimmte Komponenten uppercase dargestellt werden sollen und ob das auch auf die Komponente mit dem übergebenen Selektor zutrifft. |
@@ -103,7 +103,7 @@ const myConfiguration: LuxComponentsConfigParameters = {
   ],
   imports: [
     // ...
-    // Wenn keine Konfiguration mitgegeben wird, wird eine Default-Konfiguration genommen (siehe LUX-COMPONENTS-CONFIG-Service)
+    // Wenn keine Konfiguration mitgegeben wird, wird eine Standardkonfiguration verwendet (siehe LuxComponentsConfigService).
     LuxComponentsConfigModule.forRoot(myConfiguration),
     // ...
   ],

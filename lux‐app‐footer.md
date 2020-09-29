@@ -3,7 +3,7 @@
 - [Overview / API](#overview--api)
 - [Services](#services)
 - [Classes / Interfaces](#classes--interfaces)
-- [Beispiele](#beispiele)
+- [Beispiel](#beispiel)
 - [Zusatzinformationen](#zusatzinformationen)
 
 ## Overview / API
@@ -87,64 +87,77 @@ Die Klasse bietet über die statische Methode generateInfo(data: ILuxAppFooterLi
 | alwaysVisible | boolean | Unabhängig von allen Faktoren diesen Eintrag anzeigen. | undefined | Ja |
 | blank | boolean | Ermöglicht es, einen externen Link in einem neuen Tab zu öffnen | undefined | Ja |
 
-## Beispiele
+## Beispiel
 
-### 1. App-Footer
 [[/lux-layout/lux-app-footer/assets/example1.png]]
 
 Ts
 ```
-private subscription: Subscription;
- 
-constructor(private buttonService: LuxAppFooterButtonService, private linkService: LuxAppFooterLinkService) {
-}
- 
-ngOnInit(): void {
+delegateTaskBtn = LuxAppFooterButtonInfo.generateInfo({
+    label: 'Delegieren',
+    cmd: 'delegateTask',
+    alwaysVisible: false,
+    onClick: this.onDelegateTask.bind(this)
+  });
+
+  finishTaskBtn = LuxAppFooterButtonInfo.generateInfo({
+    label: 'Abschließen',
+    cmd: 'finishTask',
+    color: 'primary',
+    disabled: false,
+    alwaysVisible: true,
+    onClick: this.onFinishTask.bind(this)
+  });
+
+  cancelTaskBtn = LuxAppFooterButtonInfo.generateInfo({
+    label: 'Abbrechen',
+    cmd: 'cancelTask',
+    color: 'warn',
+    onClick: this.onCancelTask.bind(this)
+  });
+
+  constructor(private buttonService: LuxAppFooterButtonService, private linkService: LuxAppFooterLinkService) {}
+
+  ngOnInit(): void {
     this.linkService.linkInfos = [
       new LuxAppFooterLinkInfo('Datenschutz', 'datenschutz', true),
-      new LuxAppFooterLinkInfo('Impressum', 'impressum'),
+      new LuxAppFooterLinkInfo('Impressum', 'impressum')
     ];
- 
-    this.buttonService.buttonInfos = [
-      // Entweder direkt über die Klasse erstellen...
-      new LuxAppFooterButtonInfo('Delegieren', 'delegateTask', 'default', false),
- 
-      // ... oder über die Factory-Methode
-      LuxAppFooterButtonInfo.generateInfo({
-        label: 'Abschließen',
-        color: 'primary',
-        disabled: false,
-        cmd: 'finishTask',
-        alwaysVisible: true
-      })
-    ];
- 
-    this.buttonService.pushButtonInfos(new LuxAppFooterButtonInfo('Abbrechen', 'cancelTask', 'cancel', false));
- 
-    this.subscription = this.buttonService.getButtonObservable().subscribe(buttonCommand => {
-      switch (buttonCommand) {
-        case 'delegateTask':
-          console.log('Delegieren');
-          break;
-        case 'finishTask':
-          console.log('Abschließen');
-          break;
-        case 'cancelTask':
-          console.log('Abbrechen');
-          break;
-      }
-    });
-}
- 
-ngOnDestroy() {
-    this.subscription.unsubscribe();
+
+    // Direkt hinzufügen
+    this.buttonService.buttonInfos = [this.cancelTaskBtn, this.delegateTaskBtn];
+
+    // Später hinzufügen
+    this.buttonService.pushButtonInfos(this.finishTaskBtn);
+
+    // Button manipulieren
+    this.cancelTaskBtn.disabled = true;
+  }
+
+  ngOnDestroy() {
     this.buttonService.buttonInfos = [];
-}
+  }
+
+  onCancelTask() {
+    console.log('cancelTask clicked');
+  }
+
+  onDelegateTask() {
+    console.log('delegateTask clicked');
+  }
+
+  onFinishTask() {
+    console.log('finishTask clicked');
+  }
 ```
 
 Html
 ```
-<lux-app-footer luxVersion="1.0"></lux-app-footer>
+<div class="lux-app-container">
+  <lux-app-header></lux-app-header>
+  <lux-app-content></lux-app-content>
+  <lux-app-footer></lux-app-footer>
+</div>
 ```
 
 ## Zusatzinformationen

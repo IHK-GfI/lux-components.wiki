@@ -67,4 +67,5 @@ onShowError() {
 Html
 ```
 <lux-http-error></lux-http-error>
+<lux-button luxLabel="Fehler anzeigen" (luxClicked)="onShowError()"></lux-button>
 ```

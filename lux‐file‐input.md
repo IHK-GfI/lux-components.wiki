@@ -59,7 +59,7 @@ Sie enthält den Namen der Datei sowie den Base64-Stringwert bzw. den Blob-Conte
 | name | string | Enthält den Namen der Datei. | Nein |
 | type | string | Enthält den Dateityp. | Nein |
 | content | string | Blob | Enthält den Base64-Inhalt bzw. den Blob-Wert der Datei. | Ja |
-| contentCallback | () => any |  () => Observable<any> |  () => Promise<any> | Enthält eine Funktion, welche den Base64-Inhalt/Blob-Wert der Datei wiedergibt. Diese Funktion wird von der View-Action (Standardmäßig der Button mit dem "eye"-Icon aufgerufen, um den Base64 Inhalt nachzuladen. Bei großen Dateien nützlich, um nicht direkt alle Inhalte auf einmal zu laden. | Ja |
+| contentCallback | () => any,<br/> () => Observable<any>,<br/> () => Promise<any> | Enthält eine Funktion, welche den Base64-Inhalt/Blob-Wert der Datei wiedergibt. Diese Funktion wird von der View-Action (Standardmäßig der Button mit dem "eye"-Icon aufgerufen, um den Base64 Inhalt nachzuladen. Bei großen Dateien nützlich, um nicht direkt alle Inhalte auf einmal zu laden. | Ja |
 
 ### ILuxFileError
 Dieses Interface wird von den Objekten genutzt, welche bei Fehlern während der Ausführung der Component (z.B. dem Upload oder der Dateiauswahl) entstehen.

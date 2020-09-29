@@ -194,7 +194,7 @@ Html
 ```
 
 ### 4. Mit Base64-Callback
-[[/lux-form/lux-file-list/assets/example4.png]]
+[[/lux-form/lux-file-list/assets/example4.gif]]
 
 Ts
 ```
@@ -302,7 +302,7 @@ Html
 </lux-file-list>
 ```
 
-### 6. Mit Dateieinschränkung 
+### 6. Mit Dateieinschränkungen 
 [[/lux-form/lux-file-list/assets/example6_1.gif]]
 [[/lux-form/lux-file-list/assets/example6_2.gif]]
 

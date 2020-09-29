@@ -27,7 +27,7 @@
 | luxMinWidthPx | number | 1.7.1 | Bestimmt die Minimalbreite der Tabelle in PX, Voraussetzung dafür ist, das luxCalculateProportions den Wert "true" besitzt. | -1 |
 | luxAutoPaginate | boolean | 1.7.1 | Bestimmt ob die Tabelle automatisch nach 100 Elementen die clientseitige Pagination aktiviert, um so die Ladezeiten zu verbessern und die Belastung durch das Rendern vieler Elemente zu verringern. | true |
 | luxMultiSelect | boolean | 1.7.1 | Bestimmt ob es sich bei dieser Tabelle um eine Multiselect-Tabelle handelt. Wenn ja, erhält jede Zeile eine Checkbox zum Auswählen des jeweiligen Eintrags sowie eine Checkbox zur Auswahl aller Elemente. Die Filterung wird bei luxMultiSelect-Tabellen automatisch aktiviert. Neue Selektionen werden vom EventEmitter luxSelectedChange publik gemacht. | false |
-| luxHideBorders | boolean | 1.7.1 | Ermöglicht es, die Borders dieser Tabelle auszublenden. Ansonsten wird die Tabelle wie gehabt aufgebaut und gerendert. | false |
+| luxHideBorders | boolean | 1.7.1 | Ermöglicht es, die Borders dieser Tabelle auszublenden. Ansonsten wird die Tabelle wie gehabt aufgebaut und dargestellt. | false |
 | luxSelected | any[] | 1.7.8 | Ermöglicht es, programmatisch die selektierten Elemente in dieser Tabelle zu setzen. Voraussetzung dafür ist allerdings, dass das Feld luxMultiSelect den Wert true besitzt. | [ ] |
 | luxCompareWith | Function | 1.7.8 | Wird von der Tabelle benutzt, um über luxSelected hereingereichte Werte mit den Werten aus der Tabelle zu vergleichen. Kann dazu benutzt werden, Objekte mit identischem Aufbau aber unterschiedlicher Referenz (z.B. weil sie vom Backend gekommen sind) zu vergleichen. Standardmäßig werden nur die Objektreferenzen miteinander verglichen. | (o1, o2) => o1 === o2 |
 | luxPickValue | Function | 1.7.8 | Kann dazu benutzt werden, spezielle Werte aus jedem Objekt der Tabelle zu lesen und für den Vergleich für die Selektion zu nutzen. Standardmäßig wird das Objekt selbst wieder zurückgegeben. | (o) => o |
@@ -92,7 +92,10 @@
 | ng-template |  |  | Template, welches für den Footer eingesetzt werden muss. Hier kann dann z.B. eine zusätzliche Beschreibung für die Spalte gesetzt werden. |  |
 
 ## Beispiele
-Alle Beispiele nutzen das folgende Array:
+
+### 1. Simple Table
+[[/lux-common/lux-table/assets/example1.png]]
+
 Ts
 ```
 dataSource: any[] = [
@@ -103,9 +106,6 @@ dataSource: any[] = [
   {position: 5, name: 'Boron', weight: 10.811, symbol: 'B'}
 ];
 ```
-
-### 1. Simple Table
-[[/lux-common/lux-table/assets/example1.png]]
 
 Html
 ```
@@ -132,6 +132,17 @@ Html
 ### 2. Filter
 [[/lux-common/lux-table/assets/example2.png]]
 
+Ts
+```
+dataSource: any[] = [
+  {position: 1, name: 'Hydrogen', weight: 1.0079, symbol: 'H'},
+  {position: 2, name: 'Helium', weight: 4.0026, symbol: 'He'},
+  {position: 3, name: 'Lithium', weight: 6.941, symbol: 'Li'},
+  {position: 4, name: 'Beryllium', weight: 9.0122, symbol: 'Be'},
+  {position: 5, name: 'Boron', weight: 10.811, symbol: 'B'}
+];
+```
+
 Html
 ```
 <lux-table [luxData]="dataSource" [luxShowFilter]="true">
@@ -156,6 +167,17 @@ Html
 
 ### 3. Pagination
 [[/lux-common/lux-table/assets/example3.png]]
+
+Ts
+```
+dataSource: any[] = [
+  {position: 1, name: 'Hydrogen', weight: 1.0079, symbol: 'H'},
+  {position: 2, name: 'Helium', weight: 4.0026, symbol: 'He'},
+  {position: 3, name: 'Lithium', weight: 6.941, symbol: 'Li'},
+  {position: 4, name: 'Beryllium', weight: 9.0122, symbol: 'Be'},
+  {position: 5, name: 'Boron', weight: 10.811, symbol: 'B'}
+];
+```
 
 Html
 ```
@@ -182,6 +204,17 @@ Html
 ### 4. Sortable
 [[/lux-common/lux-table/assets/example4.png]]
 
+Ts
+```
+dataSource: any[] = [
+  {position: 1, name: 'Hydrogen', weight: 1.0079, symbol: 'H'},
+  {position: 2, name: 'Helium', weight: 4.0026, symbol: 'He'},
+  {position: 3, name: 'Lithium', weight: 6.941, symbol: 'Li'},
+  {position: 4, name: 'Beryllium', weight: 9.0122, symbol: 'Be'},
+  {position: 5, name: 'Boron', weight: 10.811, symbol: 'B'}
+];
+```
+
 Html
 ```
 <lux-table [luxData]="dataSource">
@@ -207,6 +240,19 @@ Html
 ### 5. Filter, Pagination, Sortierung und angepassten Spaltenbreiten 
 [[/lux-common/lux-table/assets/example5.png]]
 
+Ts
+```
+colWidths = ['10', '50', '20', '20'];
+
+dataSource: any[] = [
+  {position: 1, name: 'Hydrogen', weight: 1.0079, symbol: 'H'},
+  {position: 2, name: 'Helium', weight: 4.0026, symbol: 'He'},
+  {position: 3, name: 'Lithium', weight: 6.941, symbol: 'Li'},
+  {position: 4, name: 'Beryllium', weight: 9.0122, symbol: 'Be'},
+  {position: 5, name: 'Boron', weight: 10.811, symbol: 'B'}
+];
+```
+
 Html
 ```
 <lux-table [luxData]="dataSource" [luxShowPagination]="true" [luxColWidthsPercent]="colWidths" [luxShowFilter]="true">
@@ -229,11 +275,19 @@ Html
 </lux-table>
 ```
 
-### 6. Custum CSS 
+### 6. Custom CSS 
 [[/lux-common/lux-table/assets/example6.png]]
 
 Ts
 ```
+dataSource: any[] = [
+  {position: 1, name: 'Hydrogen', weight: 1.0079, symbol: 'H'},
+  {position: 2, name: 'Helium', weight: 4.0026, symbol: 'He'},
+  {position: 3, name: 'Lithium', weight: 6.941, symbol: 'Li'},
+  {position: 4, name: 'Beryllium', weight: 9.0122, symbol: 'Be'},
+  {position: 5, name: 'Boron', weight: 10.811, symbol: 'B'}
+];
+
 tableCSS: ICustomCSSConfig[] = [
   {
     class: 'demo-pos-until-3', check(element): boolean {
@@ -342,6 +396,8 @@ class TestHTTPDAO implements ILuxTableHttpDao {
 
 Ts
 ```
+colWidths = ['10', '50', '20', '20'];
+
 httpDAO = new TestHTTPDAO();
 ```
 
@@ -373,6 +429,14 @@ Html
 Ts
 ```
 mySelected;
+
+dataSource: any[] = [
+    {position: 1, name: 'Hydrogen', weight: 1.0079, symbol: 'H'},
+    {position: 2, name: 'Helium', weight: 4.0026, symbol: 'He'},
+    {position: 3, name: 'Lithium', weight: 6.941, symbol: 'Li'},
+    {position: 4, name: 'Beryllium', weight: 9.0122, symbol: 'Be'},
+    {position: 5, name: 'Boron', weight: 10.811, symbol: 'B'}
+  ];
 ```
 
 Html
@@ -407,6 +471,17 @@ In der Media-Query "md":
 
 In der Media-Query "sm":
 [[/lux-common/lux-table/assets/example9_2.png]]
+
+Ts
+```
+dataSource: any[] = [
+  {position: 1, name: 'Hydrogen', weight: 1.0079, symbol: 'H'},
+  {position: 2, name: 'Helium', weight: 4.0026, symbol: 'He'},
+  {position: 3, name: 'Lithium', weight: 6.941, symbol: 'Li'},
+  {position: 4, name: 'Beryllium', weight: 9.0122, symbol: 'Be'},
+  {position: 5, name: 'Boron', weight: 10.811, symbol: 'B'}
+];
+```
 
 Html
 ```

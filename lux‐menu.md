@@ -20,7 +20,7 @@
 | luxDisplayMenuLeft | boolean | 1.5.7 | Bestimmt ob das ausgeklappte Menu links bzw. rechts von der (optionalen) horizontalen Navigation dargestellt wird. | true |
 | luxDisplayExtended | boolean | 1.5.7 | Bestimmt ob nicht nur das normale Menu (ausklappbar über einen Button), sondern auch eine horizontale Navigation angeboten wird. | false |
 | luxMaximumExtended | number | 1.5.7 | Bestimmt wie viele Elemente maximal in der horizontalen Navigation dargestellt werden können. | 5 |
-| luxMenuItems | LuxMenuItemComponents[] | 1.5.7 | Ein Array mit LuxMenuItemComponents, welche dann dargestellt werden. Entspricht einer alternativen Darstellungsweise, wenn über 2 Subkomponenten hinweg Content-Projection stattfindet. | undefined |
+| luxMenuItems | LuxMenuItemComponents[] | 1.5.7 | Ein Array mit LuxMenuItemComponents, welche dann dargestellt werden. Entspricht einer alternativen Darstellungsweise, wenn über 2 Unterkomponenten hinweg Content-Projection stattfindet. | undefined |
 | luxClassName | string | 1.7.5 | Ermöglicht es, dem Menu eigene CSS-Klassen mitzugeben (nützlich, wenn man das Styling nachträglich anpassen möchte). | undefined |
 | luxHidden | boolean | 1.7.17 | Gibt an, ob ein Menüitem ausgeblendet werden soll. | false |
 
@@ -34,9 +34,9 @@
 | luxWeight | number | 1.5.7 | Bestimmt den Start-Wert der Gewichtung für das einzelne Menu-Element. Menu-Elemente welche ein höheres Gewicht haben werden bevorzugt im horizontalen Menu belassen, wenn die Breite der Komponente nicht mehr ausreicht um alles darzustellen. Menu-Elemente die den luxIgnoreStorageWeight-Flag gesetzt haben, werden erst in das Mobile-Menu gezogen, wenn alle anderen verschoben wurden. | 1 |
 | luxIgnoreStorageWeight | boolean | 1.5.7 | Bestimmt ob das Element die Gewichtung ignoriert, also erst im Mobil-Menu angezeigt wird, sobald die anderen Elemente ausgeblendet wurden. | true |
 | luxAlwaysVisible | boolean | 1.5.9 | Bestimmt dass das Element unabhängig von Weight-Wert, maximal-erlaubten Elementen und Screen-Size in der horizontalen Navigation dargestellt werden soll. | false |
-| luxHideLabelfExtended | boolean | 1.7.17 | Über dieses Flag ist es möglich das Label des MenuItems im "ausgeklappten" Zustand zu verstecken. | false |
+| luxHideLabelIfExtended | boolean | 1.7.17 | Über dieses Flag ist es möglich das Label des MenuItems im "ausgeklappten" Zustand zu verstecken. | false |
 | luxLabel | string | 1.7.11 | Bestimmt das Label, welches in dieser Component angezeigt werden soll. | undefined |
-| luxColor | 'primary'  | 'accent' | 'warn' | '' | 1.7.11 | Diese Property definiert die Farben der Component.  | '' |
+| luxColor | 'primary', 'accent', 'warn', '' | 1.7.11 | Diese Property definiert die Farben der Component.  | '' |
 | luxRaised | boolean | 1.7.11 | Gibt an, ob der Button hervorgehoben wird. | undefined |
 | luxIconName | string | 1.7.11 | Name des Font-Awesome oder Material Icons. | undefined |
 | luxTagId | string | 1.7.11 | Id für die automatischen Tests. Die Id muss auf der gesamten Seite eindeutig sein. | undefined |

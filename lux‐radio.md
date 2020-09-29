@@ -120,7 +120,7 @@ Html
 </form>
 ```
 
-### 3. Mit pckValue-Fn
+### 3. Mit pickValue-Fn
 [[/lux-form/lux-radio/assets/example3.png]]
 
 Ts

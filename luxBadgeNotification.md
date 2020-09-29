@@ -1,7 +1,7 @@
 [[/lux-directives/luxBadgeNotification/assets/luxBadgeNotification.png]]
 
 - [Overview / API](#overview--api)
-- [Beispiele](#beispiele)
+- [Beispiel](#beispiel)
 
 ## Overview / API
 ### Allgemein
@@ -23,9 +23,8 @@
 | luxBadgeOverlap | boolean | 1.7.17 | Dieser Flag legt fest ob die Notification neben oder über dem Host-Element liegen soll. | true |
 | luxBadgeCap | number | 1.7.17 | Diese Property bestimmt ob der eingegebene Wert nach einem bestimmten Zahlenwert mithilfe eines "+"-Zeichens abgekürzt werden soll. Voraussetzung dafür ist, das luxBadgeNotification in eine number konvertiert werden kann. Bsp: luxBadgeCap = 10, luxBadgeNotification = "11", output = "10+" | undefined |
 
-## Beispiele
+## Beispiel
 
-### 1. Simple
 [[/lux-directives/luxBadgeNotification/assets/example1.png]]
 
 Html

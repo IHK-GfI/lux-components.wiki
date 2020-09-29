@@ -38,7 +38,7 @@ Die LuxListItemComponent entspricht einem einzelnen Eintrag in der Liste.
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
 | luxTitle | string | 1.3.2 | Bestimmt den Titel dieses Listeneintrags. Dieser wird prominent in der primary-Farbe angezeigt. | undefined |
-| luxSubTitle | string | 1.3.2 | Bestimmt den Untertitel dieses Listeneintrags. Dieser wird unterhalb des TItels in leichtem Grau dargestellt. | undefined |
+| luxSubTitle | string | 1.3.2 | Bestimmt den Untertitel dieses Listeneintrags. Dieser wird unterhalb des Titels in leichtem Grau dargestellt. | undefined |
 | luxSelected | boolean | 1.3.2 | Mit diesem Flag kann das Listenelement als selektiert gekennzeichnet und dargestellt werden. | undefined |
 | luxTitleLineBreak | boolean | 1.3.2 | Definiert ob der Titel (wenn er zu lang ist) in eine zweite Zeile umbrechen kann oder über eine Ellipse (...) abgekürzt wird. | true |
 
@@ -71,7 +71,7 @@ Diese Component umfasst den eigentlichen Inhalt des Listeneintrags.
 #### ng-content
 | Name | Typ | Version | Beschreibung | Standard-Wert |
 | ---- | --- | ------- | ------------ | ------------- |
-| any  |     | 1.3.2   | Hier kann beliebiger Inhalt via content-projection eingesetzt werden. |  | 
+| any  |     | 1.3.2   | Hier kann beliebiger Inhalt via Content-Projection eingesetzt werden. |  | 
 
 ## Beispiele
 
@@ -99,7 +99,7 @@ Html
         <lux-list-item [luxTitle]="listItem.title" [luxSubTitle]="listItem.subtitle" [luxSelected]="listItem.selected"
                        (luxClicked)="onClick(listItem)">
           <lux-list-item-icon>
-            <lux-icon luxIconName="fas fa-cog"></lux-icon>
+            <lux-icon luxIconName="fas fa-cogs"></lux-icon>
           </lux-list-item-icon>
           <lux-list-item-content>
             Value: {{ listItem.value }}
@@ -123,7 +123,7 @@ Html
   <ng-container *ngFor="let listItem of listItems">
     <lux-list-item [luxTitle]="listItem.title" [luxSubTitle]="listItem.subtitle">
       <lux-list-item-icon>
-        <lux-icon luxIconName="fas fa-cog"></lux-icon>
+        <lux-icon luxIconName="fas fa-cogs"></lux-icon>
       </lux-list-item-icon>
       <lux-list-item-content>
         Value: {{ listItem.value }}

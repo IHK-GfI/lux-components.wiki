@@ -1,7 +1,7 @@
 [[/lux-common/lux-badge/assets/lux-badge.png]]
 
 - [Overview / API](#overview--api)
-- [Beispiele](#beispiele)
+- [Beispiel](#beispiel)
 
 ## Overview / API
 ### Allgemein
@@ -17,55 +17,59 @@
 | luxIconName | string | 1.5.4 | Enthält den Namen des Icons, welches für die Badge angezeigt werden soll (z.B. 'fa-bars'). | '' |
 | luxColor | LuxBackgroundColorsEnum (LUX-COLORS-ENUM) | 1.5.4 | Bestimmt die Hintergrundfarbe und davon abhängig die Schrift- farbe des Badges. | gray |
 
-## Beispiele
+#### ng-content
+| Name | Typ | Version | Beschreibung | Standard-Wert | ng-content | 
+| ---- | --- | ------- | ------------ | ------------- | ---------- |
+| [lux-label](lux‐label) |  | 1.4.15 | Die Bezeichnung des Badges. |  |  |
 
-### 1. Badges mit Icons
+## Beispiel
+
 [[/lux-common/lux-badge/assets/example1.png]]
 
 Html
 ```
 <lux-badge luxIconName="fas fa-user" luxColor="red">
-  <lux-label>
+  <lux-label luxId="Badge_red">
     Badge
   </lux-label>
 </lux-badge>
 <lux-badge luxIconName="fas fa-user" luxColor="blue">
-  <lux-label>
+  <lux-label luxId="Badge_blue">
     Badge
   </lux-label>
 </lux-badge>
 <lux-badge luxIconName="fas fa-user" luxColor="green">
-  <lux-label>
+  <lux-label luxId="Badge_green">
     Badge
   </lux-label>
 </lux-badge>
 <lux-badge luxIconName="fas fa-user" luxColor="yellow">
-  <lux-label>
+  <lux-label luxId="Badge_yellow">
     Badge
   </lux-label>
 </lux-badge>
 <lux-badge luxIconName="fas fa-user" luxColor="gray">
-  <lux-label>
+  <lux-label luxId="Badge_gray">
     Badge
   </lux-label>
 </lux-badge>
 <lux-badge luxIconName="fas fa-user" luxColor="orange">
-  <lux-label>
+  <lux-label luxId="Badge_orange">
     Badge
   </lux-label>
 </lux-badge>
 <lux-badge luxIconName="fas fa-user" luxColor="brown">
-  <lux-label>
+  <lux-label luxId="Badge_brown">
     Badge
   </lux-label>
 </lux-badge>
 <lux-badge luxIconName="fas fa-user">
-  <lux-label>
+  <lux-label luxId="Badge_no_color">
     Badge ohne Farbe
   </lux-label>
 </lux-badge>
 <lux-badge luxColor="red" [luxUppercase]="false">
-  <lux-label>
+  <lux-label luxId="Badge_no_icon">
     Badge ohne Icon
   </lux-label>
 </lux-badge>

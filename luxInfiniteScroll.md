@@ -22,32 +22,33 @@
 
 Ts
 ```
-list: any[] = [];
- 
-constructor() {
+  list: any[] = [];
+
+  constructor() {
     for(let i = 0; i < 10; i++) {
       this.list.push(`Item #${i}`);
     }
   }
- 
-  onScrolled() {
-    for (let i = this.list.length; i < this.list.length + 10; i++) {
-      this.list.push(`Item #${i}`);
+
+  onScroll() {
+    const startIndex = this.list.length;
+    for(let i = 0; i < 10; i++) {
+      this.list.push(`Item #${ startIndex + i}`);
     }
-}
+  }
 ```
 
 Html
 ```
-<lux-list luxInfiniteScroll [luxScrollPercent]="80" [luxImmediateCallback]="false" (luxScrolled)="onScrolled()">
-    <lux-list-item [luxTitle]="item" *ngFor="let item of list">
-        <lux-list-item-icon>
-            <lux-icon luxIconName="fas fa-laptop-code"></lux-icon>
-        </lux-list-item-icon>
-        <lux-list-item-content>
-          Ich bin das {{ item }}.
-        </lux-list-item-content>
-    </lux-list-item>
+<lux-list luxInfiniteScroll [luxScrollPercent]="80" [luxImmediateCallback]="true" (luxScrolled)="onScroll()">
+  <lux-list-item [luxTitle]="item" *ngFor="let item of list">
+    <lux-list-item-icon>
+      <lux-icon luxIconName="fas fa-laptop-code"></lux-icon>
+    </lux-list-item-icon>
+    <lux-list-item-content>
+      Ich bin das {{ item }}.
+    </lux-list-item-content>
+  </lux-list-item>
 </lux-list>
 ```
 
@@ -55,25 +56,26 @@ Html
 
 Ts
 ```
-list: any[] = [];
- 
-constructor() {
+  list: any[] = [];
+
+  constructor() {
     for(let i = 0; i < 10; i++) {
       this.list.push(`Item #${i}`);
     }
   }
- 
-  onScrolled() {
-    for (let i = this.list.length; i < this.list.length + 10; i++) {
-      this.list.push(`Item #${i}`);
+
+  onScroll() {
+    const startIndex = this.list.length;
+    for(let i = 0; i < 10; i++) {
+      this.list.push(`Item #${ startIndex + i}`);
     }
-}
+  }
 ```
 
 Html
 ```
 <div style="height: 100%; width: 100%; overflow-y: auto" luxInfiniteScroll [luxScrollPercent]="80"
-         [luxImmediateCallback]="false" (luxScrolled)="onScrolled()">
+         [luxImmediateCallback]="false" (luxScrolled)="onScroll()">
     <div style="min-height: 250px;" *ngFor="let item of list">{{ item }}</div>
 </div>
 ```
