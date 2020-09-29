@@ -58,18 +58,10 @@ value: string = new Date().toLocaleDateString();
 
 Html
 ```
-<lux-datepicker luxLabel="Datepicker" [luxTouchUi]="true" luxLocale="de-DE" luxPlaceholder="DE"
-                [(luxValue)]="value">
-</lux-datepicker>
-<lux-datepicker luxLabel="Datepicker" [luxTouchUi]="true" luxLocale="jp-JP" luxPlaceholder="JP"
-                [(luxValue)]="value">
-</lux-datepicker>
-<lux-datepicker luxLabel="Datepicker" [luxTouchUi]="false" luxLocale="en-US" luxPlaceholder="US"
-                [(luxValue)]="value">
-</lux-datepicker>
-<lux-datepicker luxLabel="Datepicker" [luxDisabled]="true" luxLocale="en-US" luxPlaceholder="Disabled"
-                [(luxValue)]="value">
-</lux-datepicker>
+<lux-datepicker luxLabel="Datepicker" [luxTouchUi]="true" luxLocale="de-DE" luxPlaceholder="DE" [(luxValue)]="value"></lux-datepicker>
+<lux-datepicker luxLabel="Datepicker" [luxTouchUi]="true" luxLocale="jp-JP" luxPlaceholder="JP" [(luxValue)]="value"></lux-datepicker>
+<lux-datepicker luxLabel="Datepicker" [luxTouchUi]="false" luxLocale="en-US" luxPlaceholder="US" [(luxValue)]="value"></lux-datepicker>
+<lux-datepicker luxLabel="Datepicker" [luxDisabled]="true" luxLocale="en-US" luxPlaceholder="Disabled" [(luxValue)]="value"></lux-datepicker>
 ```
 
 ### 2. Mit Formular
@@ -103,8 +95,7 @@ value: string = new Date().toLocaleDateString();
 
 Html
 ```
-<lux-datepicker luxLabel="Datepicker" luxMaxDate="02/02/2002" luxMinDate="02.02.2000" luxLocale="de-DE" [(luxValue)]="value">
-</lux-datepicker>
+<lux-datepicker luxLabel="Datepicker" luxMaxDate="02/02/2002" luxMinDate="02.02.2000" luxLocale="de-DE" [(luxValue)]="value"></lux-datepicker>
 ```
 
 ### 4. Eigener Filter
@@ -121,6 +112,5 @@ myFilter = (d: Date): boolean => {
 
 Html
 ```
-<lux-datepicker luxLabel="Datepicker" [luxCustomFilter]="myFilter" luxLocale="de-DE">
-</lux-datepicker>
+<lux-datepicker luxLabel="Datepicker" [luxCustomFilter]="myFilter" luxLocale="de-DE"></lux-datepicker>
 ```

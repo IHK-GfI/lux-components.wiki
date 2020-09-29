@@ -10,7 +10,7 @@ Filter (zugeklappt):
 - [Overview / API](#overview--api)
 - [Components](#components)
 - [Classes / Services](#classes--services)
-- [Beispiele](#beispiele)
+- [Beispiel](#beispiel)
 
 ## Overview / API  
 ### Allgemein
@@ -90,8 +90,8 @@ Ein LuxFilterLoadDialogComponent zeigt die vorhandenen Filter an und bietet eine
 | hidden | boolean | 1.9.5 | Gibt an, ob das Filteritem ausgeblendet ist. |
 | renderFn | (filter: LuxFilterItem, value: any) => string | 1.9.5 | Die Render-Funktion liefert die Bezeichnung für den Filterwert als Chip. |
 
-## Beispiele
-### 1. Filter
+## Beispiel
+
 [[/lux-filter-form/lux-filter-form/assets/example1_1.png]]
 
 [[/lux-filter-form/lux-filter-form/assets/example1_2.png]]

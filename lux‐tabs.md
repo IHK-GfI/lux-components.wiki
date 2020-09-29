@@ -18,7 +18,7 @@
 | luxActiveTab | number | 1.3.7 | Bestimmt den Starttab, der immer angezeigt werden soll. Wenn der Wert größer als die maximale Anzahl an Tabs ist wird der letzte Tab genommen. | 0 |
 | luxIconSize | string | 1.3.7 | Bestimmt die Größe der Icons innerhalb der Tab-Header, mögliche Werte analog zu denen der LuxIcons (1x,2x,3x,4x,5x). | '2x' |
 | luxTagId | string | 1.4.20 | Id für die automatischen Tests. Die Id muss auf der gesamten Seite eindeutig sein. | undefined |
-| luxDisplayDivider | boolean | 1.5.11 | Bestimmt, ob der Trennstrich angezeigt wird. Mit Version 1.7.8 wird er Standardwert auf true geänert. | true |
+| luxDisplayDivider | boolean | 1.5.11 | Bestimmt, ob der Trennstrich angezeigt wird. Mit Version 1.7.8 wird er Standardwert auf true geändert. | true |
 | luxLazyLoading | boolean | 1.7.3 | Bestimmt, ob die Tabs ihre Inhaltskomponenten direkt laden oder erst wenn ein Tab ausgewählt wird. | false |
 
 ### @Output

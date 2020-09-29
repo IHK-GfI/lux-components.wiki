@@ -3,7 +3,7 @@
 - [Overview / API](#overview--api)
 - [Services](#services)
 - [Classes / Interfaces](#classes--interfaces)
-- [Beispiele](#beispiele)
+- [Beispiel](#beispiel)
 
 ## Overview / API
 ### Allgemein
@@ -46,9 +46,8 @@ Objekte, die das Interface ILuxError implementieren werden von der LuxErrorPageC
 | errorPageUrl | string | Bestimmt die URL für die LuxErrorPageComponent. | Ja |
 | skipLocationChange (ab LUX-Components v1.7.14) | boolean | Bestimmt, ob beim Aufruf der Fehlerseite eine Änderung in der aktuellen URL der Webapplikation durchgeführt werden soll. Wenn false, bleibt die aktuelle URL bestehen obwohl die Fehlerseite angezeigt wird. | Ja |
 
-## Beispiele
+## Beispiel
 
-### 1. Errorpage aufrufen
 [[/lux-error/lux-error-page/assets/example1.png]]
 
 Ts
@@ -87,4 +86,9 @@ constructor(private errorService: LuxErrorService) {
 onError() {
     this.errorService.navigateToErrorPage({errorId: '12345', errorMessage: 'Fehler XY'});
 }
+```
+
+Html
+```
+<lux-button luxLabel="Error-Page" (luxClicked)="onError()"></lux-button>
 ```

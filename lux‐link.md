@@ -14,10 +14,10 @@
 ### Allgemein
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
-| luxHref | string | 1.1.5 | Der Href-Inhalt (z.B. http://www.ihk-gfi.de). Wenn der luxHref ohne http beginnt, routet der LuxLink innerhalb der Angular-Applikation (also auf andere Components). | undefined |
+| luxHref | string | 1.1.5 | Der Href-Inhalt (z.B. http://www.ihk-gfi.de). Wenn der luxHref ohne http beginnt, navigiert der LuxLink innerhalb der Angular-Applikation (also auf andere Components). | undefined |
 | luxBlank | boolean | 1.5.6 | Ermöglicht es, externe Links in einem neuen Tab zu öffnen. | false |
 | luxLabel | string | 1.7.11 | Bestimmt das Label, welches in dieser Component angezeigt werden soll. | undefined |
-| luxColor | 'primary'  | 'accent' | 'warn' | '' | 1.7.11 | Diese Property definiert die Farben der Component.  | '' |
+| luxColor | 'primary', 'accent, 'warn', '' | 1.7.11 | Diese Property definiert die Farben der Component.  | '' |
 | luxRaised | boolean | 1.7.11 | Gibt an, ob der Button hervorgehoben wird. | undefined |
 | luxIconName | string | 1.7.11 | Name des Font-Awesome oder Material Icons. | undefined |
 | luxTagId | string | 1.7.11 | Id für die automatischen Tests. Die Id muss auf der gesamten Seite eindeutig sein. | undefined |

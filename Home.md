@@ -28,7 +28,7 @@ Live-Demo vom Zweig (master):
 - https://lux-components-master.gfi.ihk.de
 
 Die Demo kann auch lokal ausgeführt werden: 
-- LUX-Components via Git runterladen. 
+- LUX-Components via Git herunterladen. 
 - In das entsprechende Verzeichnis wechseln.
 - npm install ausführen.
 - ng serve ausführen.
@@ -45,7 +45,7 @@ Details befinden sich auf der [Config](config)-Seite.
 ## Layout
 Es wird empfohlen, das Layout mit den Components aus dem [Layout-Module](#layout-module) zu erstellen. 
 Die Anwendung sollte mit [lux-card](lux‐card)s und [lux-layout-card-row](lux‐layout‐card‐row)s strukturiert werden.
-Für Formulareelemente (z.B. [lux-input](lux‐input)) gibt es die [lux-layout-form-row](lux‐layout‐form‐row).
+Für Formularelemente (z.B. [lux-input](lux‐input)) gibt es die [lux-layout-form-row](lux‐layout‐form‐row).
 
 ## Modules
 ### Action-Module

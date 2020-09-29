@@ -22,7 +22,7 @@
 ### @Output
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
-| luxClicked | EventEmitter <void> | 1.5.11 | Event das ausgestossen wird, wenn das Tile angeklickt wird. |  |
+| luxClicked | EventEmitter <void> | 1.5.11 | Event das ausgestoßen wird, wenn das Tile angeklickt wird. |  |
 
 ## Beispiele
 

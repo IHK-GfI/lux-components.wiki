@@ -1,5 +1,5 @@
 - [Overview / API](#overview--api)
-- [Beispiele](#beispiele)
+- [Beispiel](#beispiel)
 - [Zusatzinformationen](#zusatzinformationen)
 
 ## Overview / API
@@ -9,9 +9,7 @@
 | import        |         | LuxLayoutModule  |
 | selector      | 1.7.5   | lux-app-content  |
 
-## Beispiele
-
-### 1. LuxAppComponent-Struktur
+## Beispiel
 
 Html
 ```
@@ -32,8 +30,8 @@ Html
 
 ## Zusatzinformationen
 Diese Component beinhaltet das Tag router-outlet und spannt sich mithilfe von eigenen CSS-Styles zwischen 
-LuxAppHeader und LuxAppFooter. Dadurch müssen die Fachentwickler kein eigenes Styling mehr für das 
+LuxAppHeader und LuxAppFooter. Dadurch müssen die Entwickler kein eigenes Styling mehr für das 
 Grundgerüst der Applikation vornehmen.
 
-Optional ist es möglich direkt Inhalte via content-projection in die LuxAppContentComponent hereinzureichen.
+Optional ist es möglich direkt Inhalte via Content-Projection in die LuxAppContentComponent hereinzureichen.
 

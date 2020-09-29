@@ -1,5 +1,5 @@
 - [Overview / API](#overview--api)
-- [Beispiele](#beispiele)
+- [Beispiel](#beispiel)
 
 ## Overview / API
 ### Allgemein
@@ -19,14 +19,16 @@ um möglichst barrierefreie Anwendungen zu erstellen.
 | luxAriaHasPopup | boolean | 1.7.15 | Gibt an, ob das Element (z.B. Select) über ein Popup verfügt. | undefined |
 | luxAriaHasPopupSelector | string | 1.7.15 | Über den CSS-Selector (z.B. button) kann das Element beeinflusst werden, an dem das Aria-Attribut gehängt wird.  | undefined |
 
-## Beispiele
+## Beispiel
 
-### 1. Simple
+Ts
+```
+myPopupState = false; 
+```
 
 Html
 ```
 <lux-button luxIconName="fas fa-bars" [luxAriaHasPopup]="myPopupState" luxAriaLabel="Namen"></lux-button>
-
 ```
 
 

@@ -3,7 +3,7 @@
 - [Overview / API](#overview--api)
 - [Components](#components)
 - [Classes / Interfaces](#classes--interfaces)
-- [Beispiele](#beispiele)
+- [Beispiel](#beispiel)
 - [Zusatzinformationen](#zusatzinformationen)
 
 ## Overview / API
@@ -42,7 +42,7 @@ erfolgt über die luxMessages-Property der LuxMessageBoxComponent.
 #### @Input
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
-| luxMessage | LuxMessage | 1.7.4 | Entspricht einer Nachricht aus der darüberliegenden LuxMessageBoxComponent. | undefined |
+| luxMessage | LuxMessage | 1.7.4 | Entspricht einer Nachricht aus der darüber liegenden LuxMessageBoxComponent. | undefined |
 
 #### @Output
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
@@ -76,8 +76,8 @@ Objekte dieses Interfaces werden beim Schließen einer angezeigten Nachricht als
 | index: number | Der Index-Wert, den dieses Objekt innerhalb des luxMessages-Arrays besitzt. |
 | message: LuxMessage | Das LuxMessage-Objekt dieser Nachricht. |
 
-## Beispiele
-### 1. Simple Messages
+## Beispiel
+
 [[/lux-common/lux-message-box/assets/example1.png]]
 
 Ts

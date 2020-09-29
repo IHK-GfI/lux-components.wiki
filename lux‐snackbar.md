@@ -17,7 +17,7 @@
 | -------- | --- | ------------ |
 | openText(message: string, duration: number, actionName?: string) | void | Diese Methode öffnet eine Snackbar mit einem Text. |
 | openComponent(component: ComponentType:<any>, duration: number = 0, data?: any) | void | Diese Methode öffnet eine Snackbar, in der die übergebene Komponente angezeigt wird. |
-| open(duration: number, config?: LuxSnackbarConfig) | void | Öffnet eine Snackbar anhand der uebergebenen Konfiguration. Ermoeglicht eine genaue Konfiguration der Snackbar. |
+| open(duration: number, config?: LuxSnackbarConfig) | void | Öffnet eine Snackbar anhand der übergebenen Konfiguration. Ermöglicht eine genaue Konfiguration der Snackbar. |
 | onAction() | Observable <void> | Diese Methode liefert ein Observable zurück, das den Aufrufer benachrichtigt, wenn die Action in der Snackbar geklickt wird. |
 | afterDismissed() | Observable <MatSnackBarDismiss> | Diese Methode liefert ein Observable zurück, welches benachrichtigt wird, sobald die Snackbar entfernt wurde. |
 | dismiss() | void | Diese Methode blendet die Snackbar aus. |
@@ -66,8 +66,6 @@ export class BeispielModule {
 
 Ts
 ```
-import {LuxSnackbarService} from "lux-components";
- 
 constructor(private snackbar: LuxSnackbarService) {
     this.snackbar.openText('Lorem ipsum dolor sit amet, consetetur sadipscing elitr, ' +
     'sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat', 6000);
@@ -94,8 +92,6 @@ export class BeispielModule {
 
 Ts
 ```
-import {LuxSnackbarService} from "lux-components";
- 
 constructor(private snackbar: LuxSnackbarService) {
     this.snackbar.open(2000, {
         text: 'Es sind neue Informationen verfügbar.',
@@ -104,7 +100,6 @@ constructor(private snackbar: LuxSnackbarService) {
         iconSize: '2x',
         iconColor: 'yellow',
         action: 'Schließen',
-        // vor v. 1.7.12 nur 'primary', 'warn' oder 'accent' möglich
         actionColor: 'blue'
     });
 }

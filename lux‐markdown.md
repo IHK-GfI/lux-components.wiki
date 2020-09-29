@@ -1,7 +1,7 @@
 [[/lux-markdown/lux-markdown/assets/lux-markdown.png]]
 
 - [Overview / API](#overview--api)
-- [Beispiele](#beispiele)
+- [Beispiel](#beispiel)
 
 ## Overview / API
 Wichtig! Bevor die Komponente verwendet werden kann, muss die Dependency "marked" in der package.json hinzugefügt 
@@ -28,8 +28,8 @@ werden.
 | contentComponent | [LuxHtmlComponent](lux‐html) | 1.9.1 | Die Markdown-Daten werden in HTML transformiert und über die LuxHtmlComponent dargestellt. | LuxHtmlComponent |
 | contentRef | ElementRef | 1.9.1 | Die Markdown-Daten werden in HTML transformiert und über die LuxHtmlComponent dargestellt. | ElementRef |
 
-## Beispiele
-### 1. Markdown
+## Beispiel
+
 [[/lux-markdown/lux-markdown/assets/example1.png]]
 
 Ts

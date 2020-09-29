@@ -1,5 +1,5 @@
 - [Overview / API](#overview--api)
-- [Beispiele](#beispiele)
+- [Beispiel](#beispiel)
 
 ## Overview / API
 ### Allgemein
@@ -19,13 +19,11 @@ um möglichst barrierefreie Anwendungen zu erstellen.
 | luxAriaLabel | string | 1.7.15 | Die Bezeichnung für Screenreader. | undefined |
 | luxAriaLabelSelector | string | 1.7.15 | Über den CSS-Selector (z.B. button) kann das Element beeinflusst werden, an dem das Aria-Attribut gehängt wird.  | undefined |
 
-## Beispiele
-
-### 1. Simple
+## Beispiel
 
 Html
 ```
-<lux-button luxIconName="fas fa-times" (luxClicked)="close()" luxAriaLabel="Nachricht schließen">
+<lux-button luxIconName="fas fa-times" luxAriaLabel="Nachricht schließen"></lux-button>
 ```
 
 

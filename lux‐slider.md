@@ -24,7 +24,7 @@
 | luxMin | number | 1.5.6 | Bestimmt den Minimal-Wert des Slider und kann nicht kleiner 0 und größer/gleich luxMax sein. | 0 |
 | luxStep | number | 1.5.6 | Bestimmt die Größe der Schritte die in diesem Slider gemacht werden können. Diese können nur kleiner/gleich luxMax - luxMin sein. | 1 |
 | luxTagId | string | 1.5.6 | Id für die automatischen Tests. Die Id muss auf der gesamten Seite eindeutig sein. | undefined |
-| luxDisplayWith | (number, null) => string, number | 1.7.10 | Funktion, die die Darstellung des ThumbLabels beinflusst. Erhält als Parameter den Wert den aktuellen Wert der Component und kann einen beliebigen String- oder auch Number-Wert zurückgeben. Dieser wird dann dargestellt. | undefined |
+| luxDisplayWith | (number, null) => string, number | 1.7.10 | Funktion, die die Darstellung des ThumbLabels beeinflusst. Erhält als Parameter den Wert den aktuellen Wert der Component und kann einen beliebigen String- oder auch Number-Wert zurückgeben. Dieser wird dann dargestellt. | undefined |
 | luxRequired | boolean | 1.5.0 | Bestimmt ob die Component ein Pflichtfeld ist oder nicht. | false |
 | luxControlBinding | string | 1.5.0 | Das Controlbinding (z.B. firstname) verbindet das Formularelement mit einem Wert aus dem Modell. (!) Diese Eigenschaft kann nur verwendet werden, wenn das Element innerhalb eines Formulars verwendet wird. | undefined |
 | luxErrorMessage | string | 1.5.0 | Fehlertext, wenn das Formularelement nicht valide ist. Der Fehlertext ersetzt den Hinweistext, wenn es einen gibt. Ersetzt den luxErrorCallback, wenn gesetzt. | undefined |
@@ -53,7 +53,6 @@
 
 Ts
 ```
-...
 color: SLIDER_COLORS    = 'warn';
 disabled: boolean       = false;
 vertical: boolean       = false;
@@ -65,7 +64,6 @@ max: number             = 100;
 min: number             = 10;
 step: number            = 10;
 percent: number         = 0;
-...
 ```
 
 Html
@@ -91,7 +89,6 @@ Html
 
 Ts
 ```
-...
 color: SLIDER_COLORS    = 'primary';
 vertical: boolean       = false;
 invert: boolean         = false;
@@ -103,7 +100,6 @@ step: number            = 10;
 percent: number         = 0;
  
 formGroup: FormGroup;
-...
  
 constructor(private _fb: FormBuilder) {
     this.formGroup = this._fb.group({
@@ -128,7 +124,7 @@ Html
     luxControlBinding="slider"
     luxTagId="sliderform">
   </lux-slider>
-  {{formGroup.value | json}}
+  Formular-Value: {{formGroup.value | json}}
 </div>
 ```
 

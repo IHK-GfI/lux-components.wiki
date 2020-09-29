@@ -22,16 +22,11 @@
 
 Html
 ```
-<lux-datepicker luxLabel="Tabindex 1 (LuxDatepicker)" luxTabIndex="1">
-</lux-datepicker>
-<lux-checkbox luxLabel="Tabindex 3 (LuxCheckbox)" luxTabIndex="3">
-</lux-checkbox>
-<lux-select luxLabel="Tabindex 2 (LuxSelect)" luxTabIndex="2">
-</lux-select>
-<lux-toggle luxLabel="Tabindex 4 (LuxToggle)" luxTabIndex="4">
-</lux-toggle>
-<lux-button luxLabel="Tabindex 5 (LuxButton)" luxTabIndex="5">
-</lux-button>
+<lux-datepicker luxLabel="Tabindex 1 (LuxDatepicker)" luxTabIndex="1"></lux-datepicker>
+<lux-checkbox luxLabel="Tabindex 3 (LuxCheckbox)" luxTabIndex="3"></lux-checkbox>
+<lux-select luxLabel="Tabindex 2 (LuxSelect)" luxTabIndex="2"></lux-select>
+<lux-toggle luxLabel="Tabindex 4 (LuxToggle)" luxTabIndex="4"></lux-toggle>
+<lux-button luxLabel="Tabindex 5 (LuxButton)" luxTabIndex="5"></lux-button>
 ```
 
 ### 2. Nur Parent mit Tabindex versehen
@@ -53,14 +48,9 @@ children = ['input', 'button', 'a', 'textarea', 'div', 'span']
 
 Html
 ```
-<lux-datepicker luxLabel="Tabindex 1 (LuxDatepicker)" luxTabIndex="1" [luxPotentialChildren]="children">
-</lux-datepicker>
-<lux-checkbox luxLabel="Tabindex 3 (LuxCheckbox)" luxTabIndex="3" [luxPotentialChildren]="children">
-</lux-checkbox>
-<lux-select luxLabel="Tabindex 2 (LuxSelect)" luxTabIndex="2" [luxPotentialChildren]="children">
-</lux-select>
-<lux-toggle luxLabel="Tabindex 4 (LuxToggle)" luxTabIndex="4" [luxPotentialChildren]="children">
-</lux-toggle>
-<lux-button luxLabel="Tabindex 5 (LuxButton)" luxTabIndex="5" [luxPotentialChildren]="children">
-</lux-button>
+<lux-datepicker luxLabel="Tabindex 1 (LuxDatepicker)" luxTabIndex="1" [luxPotentialChildren]="children"></lux-datepicker>
+<lux-checkbox luxLabel="Tabindex 3 (LuxCheckbox)" luxTabIndex="3" [luxPotentialChildren]="children"></lux-checkbox>
+<lux-select luxLabel="Tabindex 2 (LuxSelect)" luxTabIndex="2" [luxPotentialChildren]="children"></lux-select>
+<lux-toggle luxLabel="Tabindex 4 (LuxToggle)" luxTabIndex="4" [luxPotentialChildren]="children"></lux-toggle>
+<lux-button luxLabel="Tabindex 5 (LuxButton)" luxTabIndex="5" [luxPotentialChildren]="children"></lux-button>
 ```
