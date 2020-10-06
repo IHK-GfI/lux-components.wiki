@@ -14,6 +14,7 @@ ausgeführt werden.
 1. Manuelle Schritte aus dem Update Guide ausführen!!!
 
 # Versionen
+- [Version 1.9.5](#version-195)
 - [Version 1.9.4](#version-194)
 - [Version 1.9.3](#version-193)
 - [Version 1.9.2](#version-192)
@@ -23,6 +24,15 @@ ausgeführt werden.
 - [Version 1.8.6](#version-186)
 - [Version 1.8.5](#version-185)
 - [Version 1.8.4](#version-184)
+
+## Version 1.9.5
+#### Allgemein
+- [Changelog 1.9.5](https://github.com/IHK-GfI/lux-components/releases/tag/1.9.5)
+#### Automatische Schritte
+- Aktualisierung aller LUX-Components- und Angular9-Abhängigkeiten.
+
+#### Manuelle Schritte
+- Keine
 
 ## Version 1.9.4
 #### Allgemein
