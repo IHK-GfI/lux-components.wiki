@@ -1,7 +1,12 @@
 In diesem Update Guide wird beschrieben, wie man die LUX-Components auf eine neue Version aktualisieren kann.
 
 # Versionen
+- [Version 10.1.0](#version-1010)
 - [Version 10.0.0](#version-1000)
+
+## Version 10.1.0
+- LUX-Components aktualisieren.
+  - `npm install @ihk-gfi/lux-components@10.1.0 --save`
 
 ## Version 10.0.0
 
