@@ -17,32 +17,32 @@ Filter (zugeklappt):
 | Name          | Version | Beschreibung         |
 | ------------- | ------- | -------------------- |
 | import        |         | LuxFilterModule      |
-| selector      | 1.9.5   | lux-filter-form      |
+| selector      | 10.3.0   | lux-filter-form      |
 
 ### @Input
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
-| luxTitle | string | 1.9.5 | Titel des Filters | 'Filter' |
-| luxButtonRaised | boolean | 1.9.5 | Gibt an, ob die Filter-Buttons hervorgehoben dargestellt werden. | false |
-| luxButtonFilterLabel | string | 1.9.5 | Bezeichnung des Filter-Buttons. | 'Filtern' |
-| luxButtonResetLabel | string | 1.9.5 | Bezeichnung des Reset-Buttons. | 'Zurücksetzen' |
-| luxButtonSaveLabel | string | 1.9.5 | Bezeichnung des Speichern-Buttons. | 'Speichen...' |
-| luxButtonLoadLabel | string | 1.9.5 | Bezeichnung des Laden-Buttons. | 'Laden...' |
-| luxDefaultFilterMessage | string | 1.9.5 | Die Standardfilternachricht wird angezeigt, wenn der Filter unverändert ist.  | 'Es wird nach den Standardeinstellungen gefiltert.' |
-| luxShowChips | boolean | 1.9.5 | Gibt an, ob die Filterwerte im eingeklappten Zustand als Chips dargestellt werden. | true |
-| luxStoredFilters | LuxFilter[] | 1.9.5 | Ein Array mit den vorhandenen Filtern | [] |
-| luxFilterExpanded | boolean | 1.9.5 | Gibt an, ob der Filter auf-/zugeklappt dargestellt wird. | false |
-| luxFilterValues | Object | 1.9.5 | Die aktuellen Filterwerte als JSON-Objekt.  | {} |
+| luxTitle | string | 10.3.0 | Titel des Filters | 'Filter' |
+| luxButtonRaised | boolean | 10.3.0 | Gibt an, ob die Filter-Buttons hervorgehoben dargestellt werden. | false |
+| luxButtonFilterLabel | string | 10.3.0 | Bezeichnung des Filter-Buttons. | 'Filtern' |
+| luxButtonResetLabel | string | 10.3.0 | Bezeichnung des Reset-Buttons. | 'Zurücksetzen' |
+| luxButtonSaveLabel | string | 10.3.0 | Bezeichnung des Speichern-Buttons. | 'Speichen...' |
+| luxButtonLoadLabel | string | 10.3.0 | Bezeichnung des Laden-Buttons. | 'Laden...' |
+| luxDefaultFilterMessage | string | 10.3.0 | Die Standardfilternachricht wird angezeigt, wenn der Filter unverändert ist.  | 'Es wird nach den Standardeinstellungen gefiltert.' |
+| luxShowChips | boolean | 10.3.0 | Gibt an, ob die Filterwerte im eingeklappten Zustand als Chips dargestellt werden. | true |
+| luxStoredFilters | LuxFilter[] | 10.3.0 | Ein Array mit den vorhandenen Filtern | [] |
+| luxFilterExpanded | boolean | 10.3.0 | Gibt an, ob der Filter auf-/zugeklappt dargestellt wird. | false |
+| luxFilterValues | Object | 10.3.0 | Die aktuellen Filterwerte als JSON-Objekt.  | {} |
 
 ### @Output
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
-| luxOnFilter | EventEmitter <string> | 1.9.5 | Output-Event welches ausgelöst wird, wenn der Filter-Button gedrückt wird. Als Daten werden die Filterwerte übergeben. |  |
-| luxOnSave | EventEmitter <LuxFilter> | 1.9.5 | Output-Event welches ausgelöst wird, wenn ein neuer Filter gespeichert wird. |  |
-| luxOnLoad | EventEmitter <string> | 1.9.5 | Output-Event welches ausgelöst wird, wenn ein Filter geladen werden soll. |  |
-| luxOnDelete | EventEmitter <LuxFilter> | 1.9.5 | Output-Event welches ausgelöst wird, wenn ein Filter gelöscht werden soll. |  |
-| luxOnReset | EventEmitter <void> | 1.9.5 | Output-Event welches ausgelöst wird, wenn der aktuelle Filter zurückgesetzt werden soll. |  |
-| luxFilterExpandedChange | EventEmitter <boolean> | 1.9.5 | Output-Event welches ausgelöst wird, wenn der Filter ein-/ausgeklappt wird. |  |
+| luxOnFilter | EventEmitter <string> | 10.3.0 | Output-Event welches ausgelöst wird, wenn der Filter-Button gedrückt wird. Als Daten werden die Filterwerte übergeben. |  |
+| luxOnSave | EventEmitter <LuxFilter> | 10.3.0 | Output-Event welches ausgelöst wird, wenn ein neuer Filter gespeichert wird. |  |
+| luxOnLoad | EventEmitter <string> | 10.3.0 | Output-Event welches ausgelöst wird, wenn ein Filter geladen werden soll. |  |
+| luxOnDelete | EventEmitter <LuxFilter> | 10.3.0 | Output-Event welches ausgelöst wird, wenn ein Filter gelöscht werden soll. |  |
+| luxOnReset | EventEmitter <void> | 10.3.0 | Output-Event welches ausgelöst wird, wenn der aktuelle Filter zurückgesetzt werden soll. |  |
+| luxFilterExpandedChange | EventEmitter <boolean> | 10.3.0 | Output-Event welches ausgelöst wird, wenn der Filter ein-/ausgeklappt wird. |  |
 
 ## Components
 ### LuxFilterSaveDialogComponent
@@ -51,7 +51,7 @@ Ein LuxFilterSaveDialogComponent bietet ein Eingabefeld für den Filternamen, ei
 #### Allgemein
 | Name          | Version | Beschreibung           |
 | ------------- | ------- | ---------------------- |
-| selector      | 1.9.5   | lux-filter-save-dialog |
+| selector      | 10.3.0   | lux-filter-save-dialog |
 
 ### LuxFilterLoadDialogComponent
 Ein LuxFilterLoadDialogComponent zeigt die vorhandenen Filter an und bietet eine Möglichkeit, einen Filter auszuwählen.
@@ -59,7 +59,7 @@ Ein LuxFilterLoadDialogComponent zeigt die vorhandenen Filter an und bietet eine
 #### Allgemein
 | Name          | Version | Beschreibung           |
 | ------------- | ------- | ---------------------- |
-| selector      | 1.9.5   | lux-filter-load-dialog |
+| selector      | 10.3.0   | lux-filter-load-dialog |
 
 ### LuxFilterItemDirective
 Über die LuxFilterItemDirective werden die Filteritems bestimmt.
@@ -67,28 +67,28 @@ Ein LuxFilterLoadDialogComponent zeigt die vorhandenen Filter an und bietet eine
 #### Allgemein
 | Name          | Version | Beschreibung   |
 | ------------- | ------- | ---------------|
-| selector      | 1.9.5   | luxFilterItem  |
+| selector      | 10.3.0   | luxFilterItem  |
 
 ## Classes / Services
 ### LuxFilter
 | Name | Typ | Version | Beschreibung | 
 | ---- | --- | ------- | ------------ |
-| id? | string | 1.9.5   | Eine Id. |
-| name | string | 1.9.5   | Ein eindeutiger Filtername. |
-| data | string | 1.9.5   | Die Filterwerte im JSON-Format. |
+| id? | string | 10.3.0   | Eine Id. |
+| name | string | 10.3.0   | Ein eindeutiger Filtername. |
+| data | string | 10.3.0   | Die Filterwerte im JSON-Format. |
 
 ### LuxFilterItem
 | Name | Typ | Version | Beschreibung | 
 | ---- | --- | ------- | ------------ |
-| label | string | 1.9.5 | Eine Bezeichnung (z.B. Land). |
-| binding | string | 1.9.5 | Ein Binding (z.B. country). |
-| component | LuxFormComponentBase | 1.9.5 | Die Formularkomponete (z.B. lux-input). |
-| value | any | 1.9.5 | Der Wert. |
-| defaultValues | any[] | 1.9.5 | Die Defaultwerte. |
-| color | 'primary', 'accent', 'warn', undefined | 1.9.5 | Eine Farbe. |
-| disabled | boolean | 1.9.5 | Gibt an, ob das Filteritem deaktiviert ist. |
-| hidden | boolean | 1.9.5 | Gibt an, ob das Filteritem ausgeblendet ist. |
-| renderFn | (filter: LuxFilterItem, value: any) => string | 1.9.5 | Die Render-Funktion liefert die Bezeichnung für den Filterwert als Chip. |
+| label | string | 10.3.0 | Eine Bezeichnung (z.B. Land). |
+| binding | string | 10.3.0 | Ein Binding (z.B. country). |
+| component | LuxFormComponentBase | 10.3.0 | Die Formularkomponete (z.B. lux-input). |
+| value | any | 10.3.0 | Der Wert. |
+| defaultValues | any[] | 10.3.0 | Die Defaultwerte. |
+| color | 'primary', 'accent', 'warn', undefined | 10.3.0 | Eine Farbe. |
+| disabled | boolean | 10.3.0 | Gibt an, ob das Filteritem deaktiviert ist. |
+| hidden | boolean | 10.3.0 | Gibt an, ob das Filteritem ausgeblendet ist. |
+| renderFn | (filter: LuxFilterItem, value: any) => string | 10.3.0 | Die Render-Funktion liefert die Bezeichnung für den Filterwert als Chip. |
 
 ## Beispiel
 
