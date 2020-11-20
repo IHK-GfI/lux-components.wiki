@@ -15,7 +15,7 @@
 | ---- | --- | ------- | ------------ | ------------- |
 | luxUppercase | boolean | 1.5.4 | Bestimmt ob der Text innerhalb der Badge nur mit Großbuchstaben dargestellt wird | true |
 | luxIconName | string | 1.5.4 | Enthält den Namen des Icons, welches für die Badge angezeigt werden soll (z.B. 'fa-bars'). | '' |
-| luxColor | LuxBackgroundColorsEnum (LUX-COLORS-ENUM) | 1.5.4 | Bestimmt die Hintergrundfarbe und davon abhängig die Schrift- farbe des Badges. | gray |
+| luxColor | [LuxBackgroundColorsEnum](util#luxcolorsenum)| 1.5.4 | Bestimmt die Hintergrundfarbe und davon abhängig die Schrift- farbe des Badges. | gray |
 
 #### ng-content
 | Name | Typ | Version | Beschreibung | Standard-Wert | ng-content | 
