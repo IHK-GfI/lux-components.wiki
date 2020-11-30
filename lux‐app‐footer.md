@@ -17,6 +17,7 @@
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
 | luxVersion | string | 1.4.7 | Ein App-Version (z.B. 1.0.0). Die Version wird allerdings nur in Bildschirmbreiten >= 1920px dargestellt. | undefined |
+| luxAriaRoleFooterLabel | string | 10.4.0 | Aria-Label (z.B. für Screenreader) für das Attribute "role" mit dem Wert "contentinfo". Wenn man den Wert auf '' setzt, wird kein Attribute "role" gesetzt. | 'Fußzeilenbereich / Buttonbereich' |
 
 ### @ViewChild
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
