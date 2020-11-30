@@ -1,10 +1,47 @@
 In diesem Update Guide wird beschrieben, wie man die LUX-Components auf eine neue Version aktualisieren kann.
 
 # Versionen
+- [Version 10.4.0](#version-1040)
 - [Version 10.3.0](#version-1030)
 - [Version 10.2.0](#version-1020)
 - [Version 10.1.0](#version-1010)
 - [Version 10.0.0](#version-1000)
+
+## Version 10.4.0
+Wichtige Anmerkung: 
+Dieses Update enthält ein überarbeitetes Theme in Bezug auf die UX und Barrierefreiheit. 
+
+Änderungen: 
+- Das fokussierte Element wird über einen sichtbaren Rahmen (Outline) hervorgehoben. 
+- Elemente, die blau hervorgehoben sind, sollten klickbar sein. Z.B. ist das Datepickericon jetzt blau. 
+- Texte (inklusive Überschriften) werden grundsätzlich in normaler dunkler Schriftfarbe dargestellt und nicht länger in Blau.
+- Layoutelemente (z.B. LUX-Card) zeichnen ihren Titel als Überschrift aus.
+- Die Themefarben (z.B. Badge, Chips, Snackbar, Icon,...) wurden angepasst, um einen höheren Kontrast (Barrierefreiheit) zu erreichen. 
+- In der neuen Datei "luxcommon.scss" sind Konstanten für die Verwendung in den eigenen SCSS-Dateien enthalten. 
+- Bitte NICHT das ganze Theme (z.B. @import '../../../../theming/luxtheme) in die eigenen SCSS-Dateien importieren!
+
+Neue Theme-Konstante verwenden: 
+```scss
+    @import '../../../../theming/luxcommon';
+    
+    my-item-class {
+      color: $dark-primary-text;
+    }
+```
+
+Farbe aus der Theme-Palette verwenden: 
+```scss
+    @import '../../../../theming/luxcommon';
+    
+    my-item-class {
+      color: map-get($lux-palette_darkblue, 500);
+    }
+```
+
+- LUX-Components aktualisieren.
+  - `npm install @ihk-gfi/lux-components@10.4.0 --save`
+  - `npm install @ihk-gfi/lux-components-update@10.2.0 --save`
+  - `ng generate @ihk-gfi/lux-components-update:update-theme`
 
 ## Version 10.3.0
 - LUX-Components aktualisieren.
