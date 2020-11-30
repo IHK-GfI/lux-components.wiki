@@ -22,25 +22,36 @@ um die passenden Font-Farben anhand der Background-Farben zu erhalten.
 
 Für jede Farbe gibt es ebenfalls eine entsprechende CSS-Klasse:
 - lux-bg-color-{bgColorName}
+- lux-color-{bgColorName}
 - lux-font-color-{fontColorName}
 
-| Farbe  | Hex-Wert (aus _luxstyles.scss) | 
-| ------ | ----------------------------- |
-| red    | #b01211                       |
-| green  | #95bc4c                       |
-| yellow | #ebc000                       |
-| blue   | #335c85                       |
-| gray   | #c8c8c8                       |
-| orange | #ec9c1b                       |
-| brown  | #783f04                       |
+| Farbe  | 
+| ------ | 
+| red    | 
+| green  | 
+| purple | 
+| blue   | 
+| gray   | 
+| orange | 
+| brown  | 
+| white  | 
+| black  | 
 
-### LuxFontColorsEnum
-Siehe [LuxColorsEnum](#luxcolorsenum).
+### LuxMessageBoxColor
+Alle Farben stehen im Abschnitt [LuxColorsEnum](#luxcolorsenum).
 
-| Farbe | Hex-Wert (aus _luxstyles.scss) | 
-| ----- | ----------------------------- |
-| black | #000000                       |
-| white | #ffffff                       |
+Für die Messageboxen können die folgenden Farben verwendet werden: 
+
+| Farbe  | 
+| ------ | 
+| red    | 
+| green  | 
+| purple | 
+| blue   | 
+| gray   | 
+| orange | 
+| brown  | 
+| white  |
 
 ### LuxConsoleService
 Angular-Service, welcher Log-, Warn- und Error-Funktionen zum Anzeigen von Konsolen-Logs anbietet. Die Ausgaben werden nur dann dargestellt, wenn sich die Applikation nicht im Produktiv-Modus befindet.

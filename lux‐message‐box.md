@@ -19,7 +19,7 @@
 | luxMessages | LuxMessage[] | 1.7.4 | Enthält ein Array mit den einzelnen LuxMessage-Objekten. Diese werden dann genutzt, um die Nachrichten anzuzeigen. | [ ] |
 | luxIndex | number | 1.7.4 | Bestimmt die Paginator-Page, die aktuell angezeigt werden soll. Ungültige Eingaben werden abgefangen und korrigiert. | 0 |
 | luxMaximumDisplayed | number | 1.7.4 | Bestimmt, wie viele Nachrichten untereinander angezeigt werden. Über die Pagination sind die übrigen Nachrichten erreichbar. | 1 |
-| luxGrabFocus | boolean | 10.3.0 | Gibt an, ob die Meldungsliste den Fokus erhält, wenn Meldungen eingeblendet werden. | false |
+| luxGrabFocus | boolean | 10.4.0 | Gibt an, ob die Meldungsliste den Fokus erhält, wenn Meldungen eingeblendet werden. | false |
 
 ### @Output
 | Name | Typ | Version | Beschreibung | Standard-Wert | 

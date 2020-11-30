@@ -24,6 +24,12 @@ Komponente zur Darstellung des Applikationsheaders. Hier können ein seitliches 
 | luxIconName | string | 1.7.17 | Name des Font-Awesome oder Material Icons.   Das Icon wird ausschließlich angezeigt, wenn keine LUX-SIDE-NAV (das Appmenü) verwendet wird.  | undefined |
 | luxImageSrc | string | 1.9.2 | Quelle des Bildes (z.B. assets/images/example.svg). Das Icon wird ausschließlich angezeigt, wenn keine LUX-SIDE-NAV (das Appmenü) verwendet wird.  | undefined | 
 | luxImageHeight | string | 1.9.2 | Über diese Property kann die Höhe des Bildes (siehe luxImageSrc) beeinflusst werden.  | '55px' |
+| luxAriaRoleHeaderLabel | string | 10.4.0 | Aria-Label (z.B. für Screenreader) für das Attribute "role" mit dem Wert "banner". Wenn man den Wert auf '' setzt, wird kein Attribute "role" gesetzt. | 'Kopfbereich / Menübereich' |
+| luxAriaAppMenuButtonLabel | string | 10.4.0 | Aria-Label (z.B. für Screenreader) für den Appmenübutton. | 'Anwendungsmenü / Navigation' |
+| luxAriaUserMenuButtonLabel | string | 10.4.0 | Aria-Label (z.B. für Screenreader) für den Benutzermenübutton. | 'BenutzBenutzermenü / Navigationermenü' |
+| luxAriaTitleIconLabel | string | 10.4.0 | Aria-Label (z.B. für Screenreader) für das Titelicon (nur wenn ein Link hinterlegt ist). Wenn der Link zur Hauptseite führt, könnte man den Wert auch auf 'Titelicon / Zur Hauptseite wechseln' ändern. | 'Titelicon' |
+| luxAriaTitleImageLabel | string | 10.4.0 | Aria-Label (z.B. für Screenreader) für das Titelimage (nur wenn ein Link hinterlegt ist). Wenn der Link zur Hauptseite führt, könnte man den Wert auch auf 'Titelimage / Zur Hauptseite wechseln' ändern. | 'Titelbild' |
+| luxAriaTitleLinkLabel | string | 10.4.0 | Aria-Label (z.B. für Screenreader) für Apptitel (nur wenn ein Link hinterlegt ist). Wenn der Link zur Hauptseite führt, könnte man den Wert auch auf 'LUX Components / Zur Hauptseite wechseln' ändern. | Wert aus luxAppTitle |
 
 ### @Output
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
@@ -43,6 +49,7 @@ Komponente zur Darstellung des Applikationsheaders. Hier können ein seitliches 
 | luxDashboardLink | string | 1.7.3 | Link zum Dashboard. Kann auf externe Seiten, aber auch auf andere Routen innerhalb der Applikation verweisen. Für Routen in der Applikation den Link mit einem Slash ( / ) beginnen. | undefined |
 | luxDashboardLinkTitle | string | 1.7.3 | Titel für den Menüeintrag des Dashboardlinks. | LUX Dashboard |
 | luxOpenLinkBlank | boolean | 1.7.3 | Öffnet den Link (vorausgesetzt es handelt sich um einen Link der nicht innerhalb der Applikation navigiert) in einem neuen Browser-Tab. | true |
+| luxAriaRoleNavigationLabel | string | 10.4.0 | Aria-Label (z.B. für Screenreader) für das Attribute "role" mit dem Wert "navigation". Wenn man den Wert auf '' setzt, wird kein Attribute "role" gesetzt. | 'Anwendungsmenü / Navigation' |
 
 ### LuxSideNavItemComponent
 #### Allgemein

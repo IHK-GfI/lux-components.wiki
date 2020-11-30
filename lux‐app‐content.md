@@ -9,6 +9,11 @@
 | import        |         | LuxLayoutModule  |
 | selector      | 1.7.5   | lux-app-content  |
 
+### @Input
+| Name | Typ | Version | Beschreibung | Standard-Wert | 
+| ---- | --- | ------- | ------------ | ------------- |
+| luxAriaRoleMainLabel | string | 10.4.0 | Aria-Label (z.B. für Screenreader) für das Attribute "role" mit dem Wert "main". Wenn man den Wert auf '' setzt, wird kein Attribute "role" gesetzt. | 'Inhaltsbereich' |
+
 ## Beispiel
 
 Html
