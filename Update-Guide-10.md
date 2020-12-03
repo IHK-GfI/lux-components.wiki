@@ -39,21 +39,21 @@ Farbe aus der Theme-Palette verwenden:
 ```
 
 - LUX-Components aktualisieren.
-  - `npm install @ihk-gfi/lux-components@10.4.0 --save`
+  - `npm install @ihk-gfi/lux-components@10.4.0 --save --save-exact`
   - `npm install @ihk-gfi/lux-components-update@10.2.0 --save`
   - `ng generate @ihk-gfi/lux-components-update:update-theme`
 
 ## Version 10.3.0
 - LUX-Components aktualisieren.
-  - `npm install @ihk-gfi/lux-components@10.3.0 --save`
+  - `npm install @ihk-gfi/lux-components@10.3.0 --save --save-exact`
 
 ## Version 10.2.0
 - LUX-Components aktualisieren.
-  - `npm install @ihk-gfi/lux-components@10.2.0 --save`
+  - `npm install @ihk-gfi/lux-components@10.2.0 --save --save-exact`
 
 ## Version 10.1.0
 - LUX-Components aktualisieren.
-  - `npm install @ihk-gfi/lux-components@10.1.0 --save`
+  - `npm install @ihk-gfi/lux-components@10.1.0 --save --save-exact`
 
 ## Version 10.0.0
 
