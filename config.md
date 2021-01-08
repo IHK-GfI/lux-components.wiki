@@ -39,6 +39,11 @@ Dieser Service sollte dann vom Entwickler genutzt werden, wenn die Konfiguration
 | rippleConfiguration | Object | Bestimmt die globalen Einstellungen für die Animationen der LuxRipple-Direktiven. Siehe [rippleConfiguration](#rippleconfiguration). |
 | displayBindingDebugHint | boolean | Flag, welcher festlegt ob bei der Nutzung von Input-/Output-Bindings in ReactiveForm-Components Warnung in der Console ausgegeben werden sollen. |
 
+#### buttonConfiguration
+| Property | Typ | Beschreibung | 
+| -------- | --- | ------------ |
+| throttleTimeMs | number | Verhindert, dass ein Button mehrfach hinter einander ausgelöst wird. |
+
 #### rippleConfiguration
 | Property | Typ | Beschreibung | 
 | -------- | --- | ------------ |
