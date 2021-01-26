@@ -1,12 +1,22 @@
 In diesem Update Guide wird beschrieben, wie man die LUX-Components auf eine neue Version aktualisieren kann.
 
 # Versionen
+- [Version 10.6.0](#version-1060)
 - [Version 10.5.0](#version-1050)
 - [Version 10.4.0](#version-1040)
 - [Version 10.3.0](#version-1030)
 - [Version 10.2.0](#version-1020)
 - [Version 10.1.0](#version-1010)
 - [Version 10.0.0](#version-1000)
+
+## Version 10.6.0
+- In der Datei `package.json` die Abhängigkeit `@ihk-gfi/lux-components` auf `10.6.0` setzen.
+- In der Datei `package.json` prüfen, ob die optionale Abhängigkeit `dompurify` vorhanden ist.
+  - Wenn nein, ist nichts zu tun. 
+  - Wenn ja, bitte die Version auf `2.0.17` setzen.
+  - Details gibt es [hier](https://github.com/advisories/GHSA-63q7-h895-m982).
+- LUX-Components aktualisieren.
+  - `npm install` 
 
 ## Version 10.5.0
 - LUX-Components aktualisieren.
