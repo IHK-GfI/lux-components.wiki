@@ -32,9 +32,11 @@
 ### @Output
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
-| luxFinishButtonClicked | EventEmitter<void> | 1.5.3 | Gibt das ein Event aus, sobald der Abschließen-Button angeklickt wurde. Der Button ist nur im letzten Step verfügbar. |  |
+| luxFinishButtonClicked | EventEmitter<void> | 1.5.3 | Gibt ein Event aus, sobald der Abschließen-Button angeklickt wurde. Der Button ist nur im letzten Step verfügbar. |  |
 | luxStepChanged | EventEmitter< StepperSelectionEvent> | 1.5.10 | Das Event wird immer gefeuert, wenn ein neuer Schritt ausgewählt wird. Die Event-Payload ist vom Typ StepperSelectionEvent. |  |
 | luxCurrentStepNumberChange | EventEmitter<number> | 1.5.11 | Gibt ein Event mit der aktuellen Step-Nummer aus, ermöglicht das Two-Way-Binding an luxCurrentStepNumber. |  |
+| luxStepClicked | EventEmitter<number> | 10.6.0 | Gibt ein Event aus, sobald ein Step angeklickt wurde. |  |
+| luxCheckValidation | EventEmitter<number> | 10.6.0 | Gibt ein Event aus, wenn neu validiert werden sollte. Z.B. wenn kein Formular verwendet wird, sondern das Property "luxCompleted". |  |
 
 ## Components
 ### LuxStepComponent
