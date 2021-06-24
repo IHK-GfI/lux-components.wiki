@@ -23,6 +23,7 @@
 | luxDisabled | boolean | 1.7.11 | Gibt an, ob das Element deaktiviert ist. | undefined |
 | luxRounded | boolean | 1.7.11 | Gibt an, ob ein runder Button verwendet werden soll. | undefined |
 | luxIconAlignWithLabel | boolean | 1.7.11 | Entfernt die vertikale Zentrierung des Icons, so dass es mit dem Label ausgerichtet ist. | undefined |
+| luxThrottleTime | number | 11.0.0 | Verhindert, dass ein Button mehrfach hinter einander ausgelöst wird. Über diese Property kann mann den Standardwert aus der [Config - buttonConfiguration](config#buttonConfiguration) überschreiben. | 600 |
 
 ### @Output
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
