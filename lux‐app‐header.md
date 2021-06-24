@@ -30,6 +30,8 @@ Komponente zur Darstellung des Applikationsheaders. Hier können ein seitliches 
 | luxAriaTitleIconLabel | string | 10.4.0 | Aria-Label (z.B. für Screenreader) für das Titelicon (nur wenn ein Link hinterlegt ist). Wenn der Link zur Hauptseite führt, könnte man den Wert auch auf 'Titelicon / Zur Hauptseite wechseln' ändern. | 'Titelicon' |
 | luxAriaTitleImageLabel | string | 10.4.0 | Aria-Label (z.B. für Screenreader) für das Titelimage (nur wenn ein Link hinterlegt ist). Wenn der Link zur Hauptseite führt, könnte man den Wert auch auf 'Titelimage / Zur Hauptseite wechseln' ändern. | 'Titelbild' |
 | luxAriaTitleLinkLabel | string | 10.4.0 | Aria-Label (z.B. für Screenreader) für Apptitel (nur wenn ein Link hinterlegt ist). Wenn der Link zur Hauptseite führt, könnte man den Wert auch auf 'LUX Components / Zur Hauptseite wechseln' ändern. | Wert aus luxAppTitle |
+| luxLocaleSupported | string[] | 11.0.0 | Array mit den unterstützten Sprachen. Die Sprachauswahl wird erst im App-Header angezeigt, wenn mindestens 2 Sprachen angegeben wurden. | ['de'] |
+| luxLocaleBaseHref | string | 11.0.0 | Der BaseHref, wie z.B. '/subdomain/' | '' |
 
 ### @Output
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
@@ -37,6 +39,19 @@ Komponente zur Darstellung des Applikationsheaders. Hier können ein seitliches 
 | luxClicked | EventEmitter<any> | 1.9.3 | Event, welches beim Klick auf den App-Titel, das App-Icon (falls vorhanden) oder das App-Image (falls vorhanden) ausgelöst wird.  |  |
 
 ## Components
+### LuxLangSelectComponent
+Die Sprachauswahl aus dem LUX-App-Header kann auch als eigenständige Komponente eingesetzt werden. 
+#### Allgemein
+| Name          | Version | Beschreibung     |
+| ------------- | ------- | ---------------- |
+| selector      | 11.0.0   | lux-lang-select |
+
+#### @Input
+| Name | Typ | Version | Beschreibung | Standard-Wert | 
+| ---- | --- | ------- | ------------ | ------------- |
+| luxLocaleSupported | string[] | 11.0.0 | Array mit den unterstützten Sprachen. | ['de'] |
+| luxLocaleBaseHref | string | 11.0.0 | Der BaseHref, wie z.B. '/subdomain/' | '' |
+
 ### LuxSideNavComponent
 #### Allgemein
 | Name          | Version | Beschreibung     |

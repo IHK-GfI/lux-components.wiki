@@ -37,7 +37,6 @@ Dieser Service sollte dann vom Entwickler genutzt werden, wenn die Konfiguration
 | labelConfiguration | Object | Bestimmt, ob die Labels für LuxButtons, LuxLinks, LuxMenuItems, LuxStepper, LuxSideNavItem und LuxTabs immer Uppercase dargestellt werden. Siehe [labelConfiguration](#labelconfiguration). |
 | cardExpansionAnimationActive | boolean | Flag, um die Ausklappanimationen von LuxCards zu aktivieren bzw. zu deaktivieren. |
 | rippleConfiguration | Object | Bestimmt die globalen Einstellungen für die Animationen der LuxRipple-Direktiven. Siehe [rippleConfiguration](#rippleconfiguration). |
-| displayBindingDebugHint | boolean | Flag, welcher festlegt ob bei der Nutzung von Input-/Output-Bindings in ReactiveForm-Components Warnung in der Console ausgegeben werden sollen. |
 
 #### rippleConfiguration
 | Property | Typ | Beschreibung | 
