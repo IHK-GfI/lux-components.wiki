@@ -23,6 +23,8 @@
 | luxMenuItems | LuxMenuItemComponents[] | 1.5.7 | Ein Array mit LuxMenuItemComponents, welche dann dargestellt werden. Entspricht einer alternativen Darstellungsweise, wenn über 2 Unterkomponenten hinweg Content-Projection stattfindet. | undefined |
 | luxClassName | string | 1.7.5 | Ermöglicht es, dem Menu eigene CSS-Klassen mitzugeben (nützlich, wenn man das Styling nachträglich anpassen möchte). | undefined |
 | luxHidden | boolean | 1.7.17 | Gibt an, ob ein Menüitem ausgeblendet werden soll. | false |
+| luxAriaMenuTriggerLabel | string | 11.0.0 | Arialabel für den Menütriggerbutton. | 'Menü' |
+| luxMenuLabel | string | 11.0.0 | Label für den Menütriggerbutton. Tipp, man kann das Icon mit 'luxMenuIconName=""' ausblenden, damit nur das Label sichtbar ist. | '' |
 
 ## Components
 
