@@ -38,6 +38,11 @@ Dieser Service sollte dann vom Entwickler genutzt werden, wenn die Konfiguration
 | cardExpansionAnimationActive | boolean | Flag, um die Ausklappanimationen von LuxCards zu aktivieren bzw. zu deaktivieren. |
 | rippleConfiguration | Object | Bestimmt die globalen Einstellungen für die Animationen der LuxRipple-Direktiven. Siehe [rippleConfiguration](#rippleconfiguration). |
 
+#### buttonConfiguration
+| Property | Typ | Beschreibung | 
+| -------- | --- | ------------ |
+| throttleTimeMs | number | Verhindert, dass ein Button mehrfach hinter einander ausgelöst wird. |
+
 #### rippleConfiguration
 | Property | Typ | Beschreibung | 
 | -------- | --- | ------------ |

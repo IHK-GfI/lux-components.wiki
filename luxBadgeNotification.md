@@ -22,6 +22,7 @@
 | luxBadgeHidden | boolean | 1.7.17 | Dieser Flag blendet die Notification aus. | false |
 | luxBadgeOverlap | boolean | 1.7.17 | Dieser Flag legt fest ob die Notification neben oder über dem Host-Element liegen soll. | true |
 | luxBadgeCap | number | 1.7.17 | Diese Property bestimmt ob der eingegebene Wert nach einem bestimmten Zahlenwert mithilfe eines "+"-Zeichens abgekürzt werden soll. Voraussetzung dafür ist, das luxBadgeNotification in eine number konvertiert werden kann. Bsp: luxBadgeCap = 10, luxBadgeNotification = "11", output = "10+" | undefined |
+| luxBadgeNoBorder | boolean | 11.0.0 | Diese Property bestimmt ob die Border transparent dargestellt wird.  | false |
 
 ## Beispiel
 
