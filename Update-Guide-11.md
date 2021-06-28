@@ -24,6 +24,7 @@ In diesem Update Guide wird beschrieben, wie man die LUX-Components auf eine neu
 #### Update
 - LUX-Components aktualisieren.
   - `ng generate @ihk-gfi/lux-components-update:update`
+  - Hinweis: Der Ordner `/src/theming/` wurde durch den Updater gelöscht. Falls sich in dem Verzeichnis eigene Styles-Dateien befunden haben, müssen diese manuell wieder hergestellt werden. Besser wäre es, die eigenen Styles in die Datei `styles.scss` zu verschieben. 
   - `ng generate @ihk-gfi/lux-components-update:migrate-to-webcomponent`
   - Migration zu ES-Lint (optional, aber empfohlen)  
     - `ng generate @ihk-gfi/lux-components-update:migrate-to-eslint`
