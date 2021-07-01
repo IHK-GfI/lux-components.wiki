@@ -340,6 +340,114 @@ Html
 </lux-stepper>
 ```
 
+### 5. Schritt in eigene Komponente auslagern
+In diesem Beispiel wurde der erste Stepperschritt in die Komponente "lux-step-person" ausgelagert.
+
+Ts - Stepper
+```
+@Component({
+  selector: 'app-stepper-example',
+  templateUrl: './stepper-example.component.html',
+  styleUrls: ['./stepper-example.component.scss']
+})
+export class StepperExampleComponent {
+
+  stepperForm: FormGroup;
+
+  constructor(private fb: FormBuilder) {
+    this.stepperForm = this.fb.group({
+      street: ['', Validators.required],
+      number: ['']
+    });
+  }
+
+}
+```
+
+Html - Stepper
+```
+ <lux-stepper [luxLinear]="true">
+      <lux-step-person></lux-step-person>
+
+      <lux-step [luxStepControl]="stepperForm">
+        <lux-step-header>
+          Adresse
+        </lux-step-header>
+        <lux-step-content [formGroup]="stepperForm">
+          <div fxFlex="50" fxFlex.lt-md="100">
+            <lux-layout-form-row>
+              <lux-input luxLabel="Straße" luxName="street" luxControlBinding="street" *luxLayoutRowItem="{colSpan: 3}"></lux-input>
+              <lux-input luxLabel="Nummer" luxName="number" luxControlBinding="number" *luxLayoutRowItem></lux-input>
+            </lux-layout-form-row>
+          </div>
+        </lux-step-content>
+      </lux-step>
+
+      <lux-step [luxStepControl]="stepperForm">
+        <lux-step-header>
+          Zusammenfassung
+        </lux-step-header>
+        <lux-step-content [formGroup]="stepperForm">
+          <p>ToDo</p>
+        </lux-step-content>
+      </lux-step>
+    </lux-stepper>
+```
+
+Ts - lux-step-person
+```
+@Component({
+  selector: 'lux-step-person',
+  templateUrl: './step-person.component.html',
+  providers: [{ provide: LuxStepComponent, useExisting: StepPersonComponent}]
+})
+export class StepPersonComponent extends LuxStepComponent implements OnInit {
+
+  stepperForm: FormGroup;
+
+  constructor(private fb: FormBuilder) {
+    super();
+  }
+
+  ngOnInit(): void {
+    this.stepperForm = this.fb.group({
+      firstname: ['', Validators.required],
+      lastname: ['', Validators.required]
+    });
+
+    // Stepper-Properties setzen
+    this.luxOptional = false;
+
+    // 1. Variante: Formular legt fest, ob man zum nächsten Schritt darf.
+    this.luxStepControl = this.stepperForm;
+
+    // 2. Variante: Wert von luxCompleted legt fest, ob man zum nächsten Schritt darf.
+    // this.luxCompleted = false;
+    // this.valueSubscription = this.stepperForm.valueChanges.subscribe(() =>  {
+    //   this.luxCompleted = this.stepperForm.valid && andereTolleBedingung;
+    // });
+  }
+
+}
+```
+
+Html - lux-step-person
+```
+<ng-template #header>Person</ng-template>
+
+<ng-template #content>
+  <div fxFlex="50" fxFlex.lt-md="100" [formGroup]="stepperForm">
+    <lux-layout-form-row>
+      <lux-input luxLabel="Vorname" luxName="firstname" luxControlBinding="firstname" *luxLayoutRowItem></lux-input>
+    </lux-layout-form-row>
+    <lux-layout-form-row>
+      <lux-input luxLabel="Nachname" luxName="lastname" luxControlBinding="lastname" *luxLayoutRowItem></lux-input>
+    </lux-layout-form-row>
+  </div>
+</ng-template>
+
+```
+
 ## Zusatzinformationen
 
 ### Allgemein
