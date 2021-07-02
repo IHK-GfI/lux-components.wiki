@@ -42,8 +42,10 @@ In diesem Update Guide wird beschrieben, wie man die LUX-Components auf eine neu
 - Fertig!
 
 #### Troubleshooting
-- Bei einigen Problemen hat es geholfen, einmal die Datei `package-lock.json` und den `node_modules`-Ordner löschen und `npm install` ausführen. 
-- Compilefehler in SCSS-Dateien. Das LUX-Theme ist in ein eigenes NPM-Projekt [lux-components-theme](https://github.com/IHK-GfI/lux-components-theme) ausgelagert worden.
+- **Allgemein**: Bei einigen Problemen hat es geholfen, einmal die Datei `package-lock.json` und den `node_modules`-Ordner zu löschen und `npm install` auszuführen.
+- **Lint**: Das Ausführen von `npm run lint` verändert die Sourcen. Korrekt, dafür ist der Parameter `--fix` in der `package.json` verantwortlich. Wenn das nicht gewollt ist, kann dieser Parameter entfernt werden.
+- **Lint**: Durch die Migration zu ESLint gibt es zu viele Fehler, um sie direkt alle beheben zu können. In diesem Fall kann man die betroffenen Regeln in den `rules`-Abschnitt in der `.eslintrc.json` mit dem Wert `off` eintragen. Zu einem späteren Zeitpunkt sollte man die Regel wieder aktivieren und die Fehler beheben.  
+- **SCSS**: Compilefehler in SCSS-Dateien. Das LUX-Theme ist in ein eigenes NPM-Projekt [lux-components-theme](https://github.com/IHK-GfI/lux-components-theme) ausgelagert worden.
   - Die Dateien (z.B. luxcommon - @import '../../../../theming/luxcommon';) können nicht länger importiert werden. Als Ersatz gibt es entsprechende CSS-Klassen.
 
     Aus `color: $dark-primary-text` (SCSS-Datei) wird `class="lux-color-dark-primary-text` (HTML-Datei).
