@@ -10,6 +10,7 @@ In diesem Update Guide wird beschrieben, wie man die LUX-Components auf eine neu
 - Bitten zuerst die vollständige Anleitung lesen und erst danach mit dem Update beginnen.
 
 #### Vor dem Update
+- Node.js auf 12.x.x aktualisieren. Bitte ausschließlich LTS-Version verwenden.
 - Das Update sollte auf einem Update-Branch durchgeführt werden und nicht direkt auf dem Develop-Branch.
 - LUX-Components auf die letzte Version 10.x.x aktualisieren.
 - Angular auf die letzte Version 10.x.x aktualisieren.
@@ -39,6 +40,52 @@ In diesem Update Guide wird beschrieben, wie man die LUX-Components auf eine neu
 - Einen Smoketest (build-aot, lint und test) ausführen.
   - `npm run smoketest`
 - Fertig!
+
+#### Troubleshooting
+- Bei einigen Problemen hat es geholfen, einmal die Datei `package-lock.json` und den `node_modules`-Ordner löschen und `npm install` ausführen. 
+- Compilefehler in SCSS-Dateien. Das LUX-Theme ist in ein eigenes NPM-Projekt [lux-components-theme](https://github.com/IHK-GfI/lux-components-theme) ausgelagert worden.
+  - Die Dateien (z.B. luxcommon - @import '../../../../theming/luxcommon';) können nicht länger importiert werden. Als Ersatz gibt es entsprechende CSS-Klassen.
+
+    Aus `color: $dark-primary-text` (SCSS-Datei) wird `class="lux-color-dark-primary-text` (HTML-Datei).
+
+    Aus `background-color: map-get($lux-palette_accent, 500);` (SCSS-Datei) wird `class="lux-bg-color-accent-500` (HTML-Datei).
+
+    Aus `border-color: map-get($lux-palette_warn, A100);` (SCSS-Datei) wird `class="lux-border-color-warn-a100` (HTML-Datei).
+    
+    Aus `outline-color: map-get($lux-palette_darkblue, 100);` (SCSS-Datei) wird `class="lux-outline-color-primary-100` (HTML-Datei).
+    
+    Weitere Details können der [README.md](https://github.com/IHK-GfI/lux-components-theme/blob/master/README.md) entnommen werden.
+    
+    Beispiel 1 (alt):
+    ```scss
+    @import '../../../../theming/luxcommon';
+    
+    .my-item-class {
+      color: $dark-primary-text;
+    }
+    ```
+    Beispiel 1 (neu):
+    ```Html
+      <div class="my-item-class lux-color-dark-primary-text">
+        ...
+      </di> 
+    ```
+
+    Beispiel  (alt):
+    ```scss
+     @import '../../../../theming/luxcommon';
+    
+    .my-item-class {
+      color: map-get($lux-palette_darkblue, 500);
+    }
+    ```
+    Beispiel 2 (neu):
+    ```Html
+      ...
+      <div class="my-item-class lux-color-primary-500">
+        ...
+      </di> 
+    ```
 
 #### Ergänzung für JAST-Projekte
 - Im UI-Service in der Datei "ApplicationConfiguration.configure(HttpSecurity).angularApi" muss der Wert `"/styles(-es5|-es2015)?\\.js(\\.map)?"` durch `"/styles(-es5|-es2015)?\\.(js|css)(\\.map)?"` ersetzt werden.

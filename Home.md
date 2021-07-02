@@ -1,6 +1,7 @@
 ## LUX-Components
 - [Demo](#demo)
 - [Update Guide](update-guide)
+- [Theme](#theme)
 - [Config](#config)
 - [Layout](#Layout)
 - [Modules](#modules)
@@ -36,7 +37,10 @@ Die Demo kann auch lokal ausgeführt werden:
 - Ausprobieren!
 
 ## Update Guide
-Details sind auf der [Update Guide](update-guide)-Seite beschrieben. 
+Details sind auf der [Update Guide](update-guide)-Seite beschrieben.
+
+## Theme
+Das LUX-Theme ist ein eigenständiges Projekt [lux-components-theme](https://github.com/IHK-GfI/lux-components-theme) und wird als Abhängigkeit ins LUX-Componentsprojekt eingebunden.
 
 ## Config
 Die LUX-Components können über die globale Konfiguration angepasst werden. 
