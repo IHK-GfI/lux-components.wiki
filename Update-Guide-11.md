@@ -47,10 +47,12 @@ In diesem Update Guide wird beschrieben, wie man die LUX-Components auf eine neu
 - Falls es weitere Abhängigkeiten im Projekt gibt, sollten diese ebenfalls aktualisiert werden.
 - Einen Smoketest (build-aot, lint und test) ausführen.
   - `npm run smoketest`
+- Bitte prüfen, ob das Flag `generateLuxTagIds` in den Dateien `environment.prod.ts` und `environment.prod.ts` korrekt gesetzt ist. Z.B. wenn es (automatische) Tests gibt, die in einer Produktionsumgebung ausgeführt werden, dann sollte das Flag auf `true` gesetzt werden. 
 - Fertig!
 
 #### Troubleshooting
 - **Allgemein**: Bei einigen Problemen hat es geholfen, einmal die Datei `package-lock.json` und den `node_modules`-Ordner zu löschen und `npm install` auszuführen.
+- **Allgemein**: Die LuxTagIds fehlen und die automatischen Tests schlagen fehl. Bitte das Flag `generateLuxTagIds` in der Datei `environment.prod.ts` prüfen. Zusätzlich ist sicherzustellen, dass in der LUX-Componentskonfiguration (siehe `app.module.ts`) auch das Flag aus der Datei `environment.prod.ts` verwendet wird (`generateLuxTagIds: environment.generateLuxTagIds,`).
 - **Lint**: Das Ausführen von `npm run lint` verändert die Sourcen. Korrekt, dafür ist der Parameter `--fix` in der `package.json` verantwortlich. Wenn das nicht gewollt ist, kann dieser Parameter entfernt werden.
 - **Lint**: Durch die Migration zu ESLint gibt es zu viele Fehler, um sie direkt alle beheben zu können. In diesem Fall kann man die betroffenen Regeln in den `rules`-Abschnitt in der `.eslintrc.json` mit dem Wert `off` eintragen. Zu einem späteren Zeitpunkt sollte man die Regel wieder aktivieren und die Fehler beheben.  
 - **SCSS**: Compilefehler in SCSS-Dateien. Das LUX-Theme ist in ein eigenes NPM-Projekt [lux-components-theme](https://github.com/IHK-GfI/lux-components-theme) ausgelagert worden.
