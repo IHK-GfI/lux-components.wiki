@@ -33,8 +33,6 @@
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
 | lux-menu-item |  | 1.3.2 | Selector |  |
-| luxWeight | number | 1.5.7 | Bestimmt den Start-Wert der Gewichtung für das einzelne Menu-Element. Menu-Elemente welche ein höheres Gewicht haben werden bevorzugt im horizontalen Menu belassen, wenn die Breite der Komponente nicht mehr ausreicht um alles darzustellen. Menu-Elemente die den luxIgnoreStorageWeight-Flag gesetzt haben, werden erst in das Mobile-Menu gezogen, wenn alle anderen verschoben wurden. | 1 |
-| luxIgnoreStorageWeight | boolean | 1.5.7 | Bestimmt ob das Element die Gewichtung ignoriert, also erst im Mobil-Menu angezeigt wird, sobald die anderen Elemente ausgeblendet wurden. | true |
 | luxAlwaysVisible | boolean | 1.5.9 | Bestimmt dass das Element unabhängig von Weight-Wert, maximal-erlaubten Elementen und Screen-Size in der horizontalen Navigation dargestellt werden soll. | false |
 | luxHideLabelIfExtended | boolean | 1.7.17 | Über dieses Flag ist es möglich das Label des MenuItems im "ausgeklappten" Zustand zu verstecken. | false |
 | luxLabel | string | 1.7.11 | Bestimmt das Label, welches in dieser Component angezeigt werden soll. | undefined |
@@ -46,6 +44,7 @@
 | luxRounded | boolean | 1.7.11 | Gibt an, ob ein runder Button verwendet werden soll. | undefined |
 | luxIconAlignWithLabel | boolean | 1.7.11 | Entfernt die vertikale Zentrierung des Icons, so dass es mit dem Label ausgerichtet ist. | undefined |
 | luxButtonTooltip | string | 10.3.0 | Tooltip für das Element. Der Tooltip wird aber nur angezeigt, wenn das Element als Button außerhalb des Menüs dargestellt wird.  | '' |
+| luxPrio | number | 11.1.0 | Über die Priorität kann die Anzeigereihenfolge beeinflusst werden. | 0 |
 
 #### @Output
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
