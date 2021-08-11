@@ -1,6 +1,7 @@
 [[/lux-layout/lux-tile/assets/lux-tile.png]]
 
 - [Overview / API](#overview--api)
+- [Styleguide](#styleguide)
 - [Beispiele](#beispiele)
 
 ## Overview / API
