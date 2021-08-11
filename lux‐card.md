@@ -70,7 +70,7 @@ Diese werden unterhalb der LuxCardContentComponent dargestellt.
 | ------------- | ------- | ---------------- |
 | selector      | 1.3.2   | lux-card-actions |
 
-# Style-Guide
+# Styleguide
 Grundlegende Regeln zum Umgang mit Cards sind:
 * Cards mit wenig Informationen in der Desktopansicht nebeneinander darstellen.
 * Kein Schachteln von Cards
