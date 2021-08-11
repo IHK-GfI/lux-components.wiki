@@ -20,6 +20,11 @@
 | luxMargin | string | 1.7.9 | Ermöglicht das Einstellen von Margins nach Oben, Rechts, Unten und Links. Die Syntax entspricht genau der normalen CSS-Syntax. Beispiele: luxMargin='5px', luxMargin='5px 10px', luxMargin='5px 10px 15px 20px' | '0' |
 | luxPadding | string | 1.7.9 | Ermöglicht das Einstellen von Paddings nach Oben, Rechts, Unten und Links. Die Syntax entspricht genau der normalen CSS-Syntax. Beispiele: luxPadding='5px', luxPadding='5px 10px', luxPadding='5px 10px 15px 20px' | '4px' |
 
+# Styleguide
+Grundlegende Regeln zum Umgang mit icons sind:
+* Als einheitliche app-übergreifende Darstellungsart der Icons sind die gerahmten icons vorgesehen.
+* Die Icons sollen innerhalb einer App einheitlich eingerückt sein.
+
 ## Beispiele
 
 ### 1. Simple Icons
