@@ -1,6 +1,7 @@
 [[/lux-icon/lux-icon/assets/lux-icon.png]]
 
 - [Overview / API](#overview--api)
+- [Styleguide](#styleguide)
 - [Beispiele](#beispiele)
 
 ## Overview / API
