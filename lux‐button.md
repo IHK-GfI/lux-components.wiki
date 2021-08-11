@@ -30,7 +30,7 @@
 | ---- | --- | ------- | ------------ | ------------- |
 | luxClicked | EventEmitter <any> | 1.5.16 | Event welches beim Klick auf den Button ausgelöst wird und einen Clicked-Event als Parameter enthält. |  |
 
-# Style-Guide
+# Styleguide
 Grundlegende Regeln zum Umgang mit buttons sind:
 * Der erste Buchstabe der Buttonbeschriftung wird immer groß geschrieben. Danach folgen Kleinbuchstaben.
 * Lange Buttonbezeichnungen sind unschön und verursachen in der mobilen Darstellung Probleme. Daher soll die Buttonbezeichnung 25 Zeichen nicht überschreiten.
