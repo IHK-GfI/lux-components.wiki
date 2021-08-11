@@ -1,6 +1,7 @@
 [[/lux-action/lux-button/assets/lux-button.png]]
 
 - [Overview / API](#overview--api)
+- [Styleguide](#styleguide)
 - [Beispiele](#beispiele)
 - [Zusatzinformationen](#zusatzinformationen)
 
