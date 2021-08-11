@@ -30,6 +30,17 @@
 | ---- | --- | ------- | ------------ | ------------- |
 | luxClicked | EventEmitter <any> | 1.5.16 | Event welches beim Klick auf den Button ausgelöst wird und einen Clicked-Event als Parameter enthält. |  |
 
+# Style-Guide
+Grundlegende Regeln zum Umgang mit buttons sind:
+* Der erste Buchstabe der Buttonbeschriftung wird immer groß geschrieben.
+* Lange Buttonbezeichnungen sind unschön und verursachen in der mobilen Darstellung Probleme. Daher soll die Buttonbezeichnung 25 Zeichen nicht überschreiten.
+* Da es schwierig ist für alle Anwendungsfälle passende Richtlinien zur Button-Benennung festzulegen, soll darauf geachtet werden, dass Buttonbezeichnungen möglichst kurz und verständlich gehalten werden. Z.B. "Übersicht" anstatt "ZUR ÜBERSICHT ABFRAGEN".
+* Die Beschriftung für sonstige Buttons soll maximal aus zwei Wörtern bestehen und der Struktur 'Nomen' + 'Verb' folgen. Z.B. "Artikel löschen". Wobei das 'Nomen' als optional zu betrachten ist und nur Verwendung findet, wenn es dem Sachzusammenhang dienlich ist. Ist dies nicht der Fall, wird als Buttonbeschriftung nur "Löschen" verwendet.
+* Die Reihenfolge (und Beschriftung) für Standard-Buttons soll wie folgt eingehalten werden. "Speichern" -> rechts und "Abbrechen" -> links.
+* Buttons sollen nicht im "freien Raum" hängen, sondern immer z.B. in einer Card bzw. dem Action-Bereich angesiedelt sein.
+* Aufgrund der Reduzierung der Mauswege im Rahmen der UX und der Barrierefreiheit sollen Buttons unten links angeordnet sein.
+_* Die Art der Buttons muss noch definiert werden..._
+
 ## Beispiele
 ### 1. Normale Buttons
 [[/lux-action/lux-button/assets/example1.png]]
