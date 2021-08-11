@@ -24,6 +24,10 @@
 | ---- | --- | ------- | ------------ | ------------- |
 | luxClicked | EventEmitter <void> | 1.5.11 | Event das ausgestoßen wird, wenn das Tile angeklickt wird. |  |
 
+# Style-Guide
+Grundlegende Regeln zum Umgang mit Tile's sind:
+* Die Überschriften bei den Tile's sind analog zur lux-card grundsätzlich links auszurichten.
+
 ## Beispiele
 
 ### 1. Kachel mit Icon
