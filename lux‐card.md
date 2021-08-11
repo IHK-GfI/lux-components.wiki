@@ -70,6 +70,14 @@ Diese werden unterhalb der LuxCardContentComponent dargestellt.
 | ------------- | ------- | ---------------- |
 | selector      | 1.3.2   | lux-card-actions |
 
+# Style-Guide
+Grundlegende Regeln zum Umgang mit Cards sind:
+* Cards mit wenig Informationen in der Desktopansicht nebeneinander darstellen.
+* Kein Schachteln von Cards
+* Schaltflächen, die sich auf Inhalte z.B. einer lux-card beziehen, sollen auch innerhalb der Card untergebracht sein.
+* Nebeneinander angezeigte Cards müssen die gleiche Höhe haben. Alternativ kann um die Höhe anzugleichen die Breite variiert werden, soweit sich dann nach unten kein Flatterbild entwickelt. Responsive Design beachten!
+* Vertikal untereinander angeordnete Cards sollen exakt die gleiche Breite haben. Also generell bündig. Und immer den gesamten Platz ausfüllen, den das umgebende DIV bereit hält.
+
 ## Beispiele
 
 ### 1. Simple Card
