@@ -2,6 +2,7 @@
 
 - [Overview / API](#overview--api)
 - [Components](#components)
+- [Styleguide](#styleguide)
 - [Beispiele](#beispiele)
 
 ## Overview / API
