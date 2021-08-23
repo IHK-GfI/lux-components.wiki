@@ -42,11 +42,12 @@
 | luxHint | string | 1.7.11 | Property, welche einen Tipp/Text unterhalb der FormComponent darstellt. | undefined |
 | luxHintShowOnlyOnFocus | boolean | 10.1.0 | Gibt an, ob der Hinweis (siehe luxHint) nur angezeigt wird, wenn das Element den Fokus hat. | false |
 | luxHeading | number (1..6) | 10.6.0 | Bestimmt, welches Überschriften-Tag (h1...h6) für den luxTitle verwendet wird. | 2 |
+| luxSelectedFilesAlwaysUseArray | boolean | 11.2.0 | Bestimmt, ob immer ein Array für die selektieren Dateien (auch wenn nur eine Datei ausgewählt ist) verwendet wird. Im Default wird bei einer ausgewählten Datei ausschließlich die Datei und kein Array verwendet. | false |
 
 ### @Output
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
-| luxSelectedFilesChange | EventEmitter <any> | 1.7.14 | Output-Event das bei Änderungen am luxSelectedFiles-Feld ausgestoßen wird. Ermöglicht das Two-Way-Binding an luxSelectedFiles. |  |
+| luxSelectedFilesChange | EventEmitter <any> | 1.7.14 | Output-Event das bei Änderungen am luxSelectedFiles-Feld ausgestoßen wird. Ermöglicht das Two-Way-Binding an luxSelectedFiles. Siehe auch luxSelectedFilesAlwaysUseArray. |  |
 | luxFocusIn | EventEmitter <FocusEvent> | 1.5.16 | Event welches beim Fokussieren des Elements ausgelöst wird und ein Objekt vom Typ FocusEvent weitergibt. |  |
 | luxFocusOut | EventEmitter <FocusEvent> | 1.5.16 | Event welches beim Fokusverlust des Elements ausgelöst wird und ein Objekt vom Typ FocusEvent weitergibt. |  |
 | luxDisabledChange | EventEmitter <boolean> | 1.7.21 | Event welches beim Disablen des Elements ausgelöst wird. |  |
