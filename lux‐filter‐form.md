@@ -33,6 +33,12 @@ Filter (zugeklappt):
 | luxStoredFilters | LuxFilter[] | 10.3.0 | Ein Array mit den vorhandenen Filtern | [] |
 | luxFilterExpanded | boolean | 10.3.0 | Gibt an, ob der Filter auf-/zugeklappt dargestellt wird. | false |
 | luxFilterValues | Object | 10.3.0 | Die aktuellen Filterwerte als JSON-Objekt.  | {} |
+| luxButtonFilterColor | String | 11.2.0 | Farbe ('primary', 'accent', 'warn', 'default') | 'primary' |
+| luxButtonDialogSave | String | 11.2.0 | Farbe ('primary', 'accent', 'warn', 'default') | 'primary' |
+| luxButtonDialogCancel | String | 11.2.0 | Farbe ('primary', 'accent', 'warn', 'default') | 'default' |
+| luxButtonDialogLoad | String | 11.2.0 | Farbe ('primary', 'accent', 'warn', 'default') | 'primary' |
+| luxButtonDialogDelete | String | 11.2.0 | Farbe ('primary', 'accent', 'warn', 'default') | 'warn' |
+| luxButtonDialogClose | String | 11.2.0 | Farbe ('primary', 'accent', 'warn', 'default') | 'default' |
 
 ### @Output
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
