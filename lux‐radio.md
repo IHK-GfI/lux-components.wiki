@@ -16,7 +16,7 @@
 | luxGroupName | string | 1.4.18 | Name dieser Radio-Group. Wenn mehrere Radio-Groups auf dieselben Options zugreifen, muss sich der luxGroupName unterscheiden. | ' ' |
 | luxOrientationVertical | boolean | 1.4.18 | Boolean-Flag der definiert ob die Radio-Buttons horizontal oder vertikal angezeigt werden sollen. | true |
 | luxSelected | any | 1.1.9 | Das selektierte Element (luxMultiple = false). Die selektierten Elemente (luxMultiple = true). | null |
-| luxOptions | any[] | 1.1.9 | Array, welches die möglichen Optionen für den Select bereitstellt. | [ ] |
+| luxOptions | any[] | 1.1.9 | Array, welches die möglichen Optionen für den Select bereitstellt. <br/><br/>Ab der Version 11.2.0 kann man über die Property "disabled" einzelne Optionen deaktivieren (siehe Beispiel 1 "Object-Array mit deaktivierter Option"). | [ ] |
 | luxOptionLabelProp | string | 1.1.9 | Gibt das Property an, aus dem das Label geholt wird (siehe Beispiel unten). | '' |
 | luxPickValue | Function | 1.5.22, 1.7.1 | Callback-Funktion die ein einzelnes Objekt vom selben Typ wie die luxOptions entgegennimmt. Hier kann dann ausgesucht werden, welches Property von der Komponente als Rückgabewert genutzt werden soll. Das ist vor allem dann nützlich, wenn nicht das ganze Objekt für die weitere Verwendung genutzt werden soll.  | undefined | 
 | luxCompareWith | Function | 1.1.15 | Hier kann eine Vergleichsfunktion angegeben werden, die die Component dann benutzt um Objekte zu vergleichen. Aufbau: (o1: any, o2: any) => boolean; | (o1, o2) => o1 === o2 | 
@@ -57,14 +57,17 @@ Html
 <lux-radio [luxOptions]="options" [luxSelected]="selected" [luxOrientationVertical]="false"></lux-radio>
 ```
 
-#### Object-Array
+#### Object-Array mit deaktivierter Option
+[[/lux-form/lux-radio/assets/example1a.png]]
+
 Ts
 ```
-options: any[] = [
+options: { label: string, value: string, disabled?: boolean }[] = [
     { label: 'männlich', value: 'm' },
     { label: 'weiblich', value: 'w' },
-];
-selected: any = this.options[1];
+    { label: 'divers', value: 'd', disabled: true },
+  ];
+  selected: any = this.options[1];
 ```
 
 Html
