@@ -1,10 +1,18 @@
 In diesem Update Guide wird beschrieben, wie man die LUX-Components auf eine neue Version aktualisieren kann.
 
 # Versionen
+- [Version 11.2.0](#version-1120)
 - [Version 11.1.1](#version-1111)
 - [Version 11.1.0](#version-1110)
 - [Version 11.0.1](#version-1101)
 - [Version 11.0.0](#version-1100)
+
+## Version 11.2.0
+- LUX-Components-Updater aktualisieren:
+  - `npm update @ihk-gfi/lux-components-update`
+- LUX-Components-Updater ausführen:
+  - `ng generate @ihk-gfi/lux-components-update:update-11.2.0`
+- Fertig!
 
 ## Version 11.1.1
 - LUX-Components-Updater aktualisieren:
