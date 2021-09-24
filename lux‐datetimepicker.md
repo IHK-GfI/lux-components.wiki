@@ -16,8 +16,8 @@
 | luxLabel | string | 11.3.0 | Property welche ein Label oberhalb der FormComponent (Ausnahme: LuxToggle und LuxCheckbox, diese stellen das Label rechts von der Schaltfläche dar) darstellt. | undefined |
 | luxValue | string<br/>(ISO 8601 z.B. '2021-09-21T12:15:00.000Z') | 11.3.0 | Beinhaltet den aktuellen Wert des Datepickers als String (ISO 8601 z.B. '2021-09-21T00:00:00.000Z'). Initial kann auch ein Date-Objekt (UTC z.B. new Date(Date.UTC(2021, 8, 21, 12, 15))) hereingereicht werden, dieses wird dann von der Component konvertiert. | undefined |
 | luxStartView | 'month', 'year', 'multi-year' | 11.3.0 | Bestimmt die Startansicht des Datepickers.| 'month' |
-| luxDefaultTime | number[]<br/>(z.B. \[12, 15\]) | 11.3.0 | Legt die Standardzeit im Popup fest, wenn kein Wert gesetzt ist. | \[0, 0\] |
-| luxStartDate | string<br/>(z.B. 01.01.2000, 00:00) | 11.3.0 | Bestimmt das Startdatum für den Datepicker. | null |
+| luxStartDate | string<br/>(z.B. 01.01.2000, 00:00) | 11.3.0 | Legt die Standarddatum im Popup fest, wenn kein Wert gesetzt ist. | null |
+| luxStartTime | number[]<br/>(z.B. \[12, 15\]) | 11.3.0 | Legt die Standardzeit im Popup fest, wenn kein Wert gesetzt ist. | null |
 | luxMinDate | string<br/>(z.B. 01.01.2000, 00:00) | 11.3.0 | Das minimal zulässige Datum für den Datepicker.  | undefined |
 | luxMaxDate | string<br/>(z.B. 31.12.2000, 23:59) | 11.3.0 | Das maximale zulässige Datum für den Datepicker. | undefined |
 | luxOpened | boolean | 11.3.0 | Bestimmt, ob das Auswahlfenster ausgeklappt oder eingeklappt ist. | false |
@@ -99,7 +99,7 @@ value: string = new Date().toLocaleDateString() + ', 12:45';
 
 Html
 ```
-<lux-datetimepicker luxLabel="Datetimepicker" luxMaxDate="02.02.2002, 12:00" luxMinDate="02.02.2000, 23:59" [(luxValue)]="value"></lux-datetimepicker>
+<lux-datetimepicker luxLabel="Datetimepicker" luxMinDate="02.02.2000, 00:00" luxMaxDate="02.02.2050, 23:59" [(luxValue)]="value"></lux-datetimepicker>
 ```
 
 ### 4. Eigener Filter
