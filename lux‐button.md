@@ -29,7 +29,8 @@
 ### @Output
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
-| luxClicked | EventEmitter <any> | 1.5.16 | Event welches beim Klick auf den Button ausgelöst wird und einen Clicked-Event als Parameter enthält. |  |
+| luxClicked | EventEmitter <any> | 1.5.16 | Event welches beim Klick auf den primären Button ausgelöst wird und einen Clicked-Event als Parameter enthält. |  |
+| luxAuxClicked | EventEmitter <any> | 11.3.0 | Event welches beim Klick auf einen anderen Mausbutton als dem primären Mausbutton ausgelöst wird und einen Clicked-Event als Parameter enthält. |  |
 
 # Styleguide
 Grundlegende Regeln zum Umgang mit buttons sind:
@@ -40,7 +41,7 @@ Grundlegende Regeln zum Umgang mit buttons sind:
 * Die Reihenfolge (und Beschriftung) für Standard-Buttons soll wie folgt eingehalten werden. "Speichern" -> rechts und "Abbrechen" -> links.
 * Buttons sollen nicht im "freien Raum" hängen, sondern immer z.B. in einer Card bzw. dem Action-Bereich angesiedelt sein.
 * Aufgrund der Reduzierung der Mauswege im Rahmen der UX und der Barrierefreiheit sollen Buttons unten links angeordnet sein.
-_* Die Art der Buttons muss noch definiert werden..._
+* _Die Art der Buttons muss noch definiert werden..._
 
 ## Beispiele
 ### 1. Normale Buttons
