@@ -1,8 +1,22 @@
 [[/lux-form/lux-chips/assets/lux-chips.png]]
 
 - [Overview / API](#overview--api)
+  - [Allgemein](#allgemein)
+  - [@Input](#input)
+  - [@Output](#output)
 - [Components](#components)
+  - [LuxChipGroupComponent](#luxchipgroupcomponent)
+    - [Allgemein](#allgemein-1)
+    - [@Input](#input-1)
+    - [@Output](#output-1)
+  - [LuxChipComponent](#luxchipcomponent)
+    - [Allgemein](#allgemein-2)
+    - [@Input](#input-2)
+    - [@Output](#output-2)
 - [Beispiele](#beispiele)
+  - [1. Simple Chips](#1-simple-chips)
+  - [2. Chipgroup mit Eingabefeld](#2-chipgroup-mit-eingabefeld)
+  - [3. Chips mit Autocomplete](#3-chips-mit-autocomplete)
 
 ## Overview / API
 ### Allgemein
@@ -46,7 +60,7 @@ Um den Inhalt eines einzelnen Chips zu definieren, erwartet die LuxChipGroup ein
 | ---- | ------- | ------------ | ------------- |
 | lux-chip-group | 1.4.16 | Selector |  |
 | luxLabels | 1.4.16 | Enthält das Array mit den Labels, die in den einzelnen LuxChips angezeigt werden. Erlaubt auch das Two-Way-Binding (praktisch für die Arbeit in Reactive-Forms). | [ ] |
-| luxColor | 1.4.16 | Definiert die Farbe der LuxChips innerhalb dieser LuxGroup. Mögliche Werte: 'primary' | 'accent' | 'warn' | 'primary' |
+| luxColor | 1.4.16 | Definiert die Farbe der LuxChips innerhalb dieser LuxGroup. Mögliche Werte: 'primary', 'accent' und 'warn' | 'primary' |
 | luxDisabled | 1.4.16 | Boolean-Flag der definiert ob die LuxChips in dieser LuxGroup deaktiviert sind oder nicht. | false |
 | luxRemovable | 1.4.16 | Boolean-Flag der definiert ob die LuxChips in dieser LuxGroup entfernt werden können oder nicht. | true |
 | luxSelected | 1.7.15 | Flag der bestimmt ob die Chips in dieser Group hervorgehoben dargestellt werden sollen. | true |
@@ -70,7 +84,7 @@ Stellt einen einzelnen Chip dar.
 | Name | Version | Beschreibung | Standard-Wert | 
 | ---- | ------- | ------------ | ------------- |
 | lux-chip | 1.4.16 | Selector |  |
-| luxColor | 1.4.16 | Definiert die Farbe dieses LuxChip. Mögliche Werte: 'primary' | 'accent' | 'warn' | 'primary' |
+| luxColor | 1.4.16 | Definiert die Farbe dieses LuxChip. Mögliche Werte: 'primary', 'accent' und 'warn' | 'primary' |
 | luxDisabled | 1.4.16 | Boolean-Flag der definiert ob dieser LuxChip deaktiviert ist oder nicht. Wenn auf true gesetzt, wird das Icon für das Entfernen dieses Chips versteckt. | false |
 | luxRemovable | 1.4.16 | Boolean-Flag der definiert ob dieser LuxChip entfernt werden kann oder nicht. Wenn auf true gesetzt, wird ein Icon mit einem "x"-Symbol dargestellt, welches beim Klick das Remove-Event anstößt. | true |
 | luxSelected | 1.7.15 | Flag, welches bestimmt ob der Chip hervorgehoben dargestellt werden soll. | true |
