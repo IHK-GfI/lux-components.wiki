@@ -27,10 +27,13 @@
 | luxMinWidthPx | number | 1.7.1 | Bestimmt die Minimalbreite der Tabelle in PX, Voraussetzung dafür ist, das luxCalculateProportions den Wert "true" besitzt. | -1 |
 | luxAutoPaginate | boolean | 1.7.1 | Bestimmt ob die Tabelle automatisch nach 100 Elementen die clientseitige Pagination aktiviert, um so die Ladezeiten zu verbessern und die Belastung durch das Rendern vieler Elemente zu verringern. | true |
 | luxMultiSelect | boolean | 1.7.1 | Bestimmt ob es sich bei dieser Tabelle um eine Multiselect-Tabelle handelt. Wenn ja, erhält jede Zeile eine Checkbox zum Auswählen des jeweiligen Eintrags sowie eine Checkbox zur Auswahl aller Elemente. Die Filterung wird bei luxMultiSelect-Tabellen automatisch aktiviert. Neue Selektionen werden vom EventEmitter luxSelectedChange publik gemacht. | false |
+| luxMultiSelectOnlyCheckboxClick | boolean | 11.4.0 | Dieses Flag steuert, ob auch ein Klick auf die Zeile die Checkbox aktiviert oder ausschließlich ein Klick auf die Checkbox selbst. Dies kann nützlich sein, wenn die Tabelle auch Formularelemente (z.B. Textfelder) enthält, dann wird nicht bei einem Klick in das Textfeld auch die Checkbox aktiviert. <br><br> Erfordert `luxMultiSelect = true`. | false |
 | luxHideBorders | boolean | 1.7.1 | Ermöglicht es, die Borders dieser Tabelle auszublenden. Ansonsten wird die Tabelle wie gehabt aufgebaut und dargestellt. | false |
 | luxSelected | any[] | 1.7.8 | Ermöglicht es, programmatisch die selektierten Elemente in dieser Tabelle zu setzen. Voraussetzung dafür ist allerdings, dass das Feld luxMultiSelect den Wert true besitzt. | [ ] |
 | luxCompareWith | Function | 1.7.8 | Wird von der Tabelle benutzt, um über luxSelected hereingereichte Werte mit den Werten aus der Tabelle zu vergleichen. Kann dazu benutzt werden, Objekte mit identischem Aufbau aber unterschiedlicher Referenz (z.B. weil sie vom Backend gekommen sind) zu vergleichen. Standardmäßig werden nur die Objektreferenzen miteinander verglichen. | (o1, o2) => o1 === o2 |
 | luxPickValue | Function | 1.7.8 | Kann dazu benutzt werden, spezielle Werte aus jedem Objekt der Tabelle zu lesen und für den Vergleich für die Selektion zu nutzen. Standardmäßig wird das Objekt selbst wieder zurückgegeben. | (o) => o |
+| luxPagerDisabled | boolean | 11.4.0 | Gibt an, ob der Pager deaktiviert ist. | false |
+| luxPagerTooltip | string | 11.4.0 | Tooltipp  | '' |
 
 ### @Output
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
