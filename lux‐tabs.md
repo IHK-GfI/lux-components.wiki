@@ -123,3 +123,69 @@ Html
   </lux-tab>
 </lux-tabs>
 ```
+
+### 4. Tab in eigene Komponente auslagern
+[[/lux-layout/lux-tabs/assets/example4.png]]
+
+Html - Tabs
+```
+<lux-tabs>
+  <custom-tab></custom-tab>
+  
+  <lux-tab luxTitle="Lesezeichen" luxIconName="fas fa-bookmark">
+    <ng-template>
+      <p>Lesezeichen</p>
+    </ng-template>
+  </lux-tab>
+  
+  <lux-tab luxTitle="Einstellungen" luxIconName="fas fa-toolbox">
+    <ng-template>
+      <p>Einstellungen</p>
+    </ng-template>
+  </lux-tab>
+</lux-tabs>
+```
+
+Html - Custom Tab
+```
+<ng-template>
+  <p>
+    Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat,
+    sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem
+    ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et
+    dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no
+    sea takimata sanctus est Lorem ipsum dolor sit amet.
+  </p>
+</ng-template>
+```
+
+Ts - Custom Tab
+```
+import { AfterViewInit, ChangeDetectorRef, Component, ElementRef, OnInit, TemplateRef, ViewChild } from '@angular/core';
+import { LuxTabComponent } from '../../../../modules/lux-layout/lux-tabs/lux-tabs-subcomponents/lux-tab.component';
+
+@Component({
+  selector: 'custom-tab',
+  templateUrl: './custom-tab.component.html',
+  styleUrls: ['./custom-tab.component.scss'],
+  providers: [{ provide: LuxTabComponent, useExisting: CustomTabComponent }]
+})
+export class CustomTabComponent extends LuxTabComponent implements OnInit, AfterViewInit {
+  @ViewChild(TemplateRef) myContentTemplate: TemplateRef<any>;
+
+  constructor(private cdr: ChangeDetectorRef, public elementRef: ElementRef) {
+    super();
+  }
+
+  ngOnInit() {
+    this.luxTitle = 'Custom Tab';
+    this.luxIconName = 'fas fa-user';
+  }
+
+  ngAfterViewInit() {
+    setTimeout(() => {
+      this.contentTemplate = this.myContentTemplate;
+    });
+  }
+}
+```
