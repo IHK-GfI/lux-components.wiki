@@ -20,7 +20,7 @@
 | luxOptionLabelProp | string | 1.1.9 | Gibt das Property an, aus dem das Label geholt wird (siehe Beispiel unten). | '' |
 | luxPickValue | Function | 1.5.22, 1.7.1 | Callback-Funktion die ein einzelnes Objekt vom selben Typ wie die luxOptions entgegennimmt. Hier kann dann ausgesucht werden, welches Property von der Komponente als Rückgabewert genutzt werden soll. Das ist vor allem dann nützlich, wenn nicht das ganze Objekt für die weitere Verwendung genutzt werden soll.  | undefined | 
 | luxCompareWith | Function | 1.1.15 | Hier kann eine Vergleichsfunktion angegeben werden, die die Component dann benutzt um Objekte zu vergleichen. Aufbau: (o1: any, o2: any) => boolean; | (o1, o2) => o1 === o2 | 
-| luxTagId | string | 1.4.5 | Id für die automatischen Tests. Die Id muss auf der gesamten Seite eindeutig sein. | undefined | 
+| luxTagId | string | 1.4.5 | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests. | undefined | 
 | luxRequired | boolean | 1.5.0 | Bestimmt ob die Component ein Pflichtfeld ist oder nicht. | false |
 | luxControlBinding | string | 1.5.0 | Das Controlbinding (z.B. firstname) verbindet das Formularelement mit einem Wert aus dem Modell. (!) Diese Eigenschaft kann nur verwendet werden, wenn das Element innerhalb eines Formulars verwendet wird. | undefined |
 | luxErrorMessage | string | 1.5.0 | Fehlertext, wenn das Formularelement nicht valide ist. Der Fehlertext ersetzt den Hinweistext, wenn es einen gibt. Ersetzt den luxErrorCallback, wenn gesetzt. | undefined |

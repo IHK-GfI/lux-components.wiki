@@ -19,7 +19,7 @@
 | luxPlaceholder | string | 1.5.16 | Beinhaltet einen Platzhalter, der angezeigt wird solange kein Wert eingegeben wurde. | '' |
 | luxSelectAllOnClick | boolean | 1.5.0 | Bestimmt ob das Anklicken des Input-Felds den kompletten Text darin selektiert. | true |
 | luxStrict | boolean | 1.5.12 | Bestimmt ob nur Elemente aus der Auswahlliste gültig sind oder ob eigene Eingaben ebenfalls als gültiger Wert genommen werden dürfen. | true |
-| luxTagId | string | 1.5.0 | Id für die automatischen Tests. Die Id muss auf der gesamten Seite eindeutig sein. | undefined |
+| luxTagId | string | 1.5.0 | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests. | undefined |
 | luxErrorMessageNotAnOption | string | 1.5.0 | Fehlermeldung, wenn der eingegebene Text keiner möglichen Option entspricht. | 'Der eingegebene Wert ist nicht Teil der Auswahl.' |
 | luxValue | string | 1.5.6 | Two-Way-Binding ebenfalls möglich, wenn das Input-Feld nicht innerhalb eines Reactive-Forms ist. | undefined |
 | luxRequired | boolean | 1.5.0 | Bestimmt ob die Component ein Pflichtfeld ist oder nicht. | false |

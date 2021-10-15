@@ -20,7 +20,7 @@
 | luxStartDate | string | 1.4.21 1.5.25, 1.7.1 | Bestimmt das Startdatum für den Datepicker. Nimmt Date-Objects und Date-Strings (z.B. '01.01.2018') entgegen. Nimmt nur noch Strings als mögliche Werte entgegen. | null |
 | luxShowToggle | boolean | 1.4.21 | Bestimmt ob der Toggle-Button sichtbar ist oder nicht. | true |
 | luxLocale | string | 1.4.21 | Entspricht der Sprachformatierung die für diesen Datepicker genommen werden soll. | 'de-DE' |
-| luxTagId | string | 1.4.21 | Id für die automatischen Tests. Die Id muss auf der gesamten Seite eindeutig sein. | undefined |
+| luxTagId | string | 1.4.21 | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests. | undefined |
 | luxCustomFilter | Function | 1.4.21 | Der optionale eigene Filter für den Datepicker.  | undefined |
 | luxMaxDate | string | 1.4.21 1.5.25, 1.7.1 | Das maximale zulässige Datum für den Datepicker. Nimmt Date-Objects und Date-Strings (z.B. '01.01.2018') entgegen. Nimmt nur noch Strings als mögliche Werte entgegen. | undefined |
 | luxMinDate | string | 1.4.21 1.5.25, 1.7.1 | Das minimal zulässige Datum für den Datepicker. Nimmt Date-Objects und Date-Strings (z.B. '01.01.2018') entgegen. Nimmt nur noch Strings als mögliche Werte entgegen. | undefined |

@@ -13,7 +13,7 @@
 ### @Input
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
-| luxTagId | string | 1.4.5 | Id für die automatischen Tests. Die Id muss auf der gesamten Seite eindeutig sein. | undefined |
+| luxTagId | string | 1.4.5 | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests. | undefined |
 | luxChecked | boolean | 1.4.0 | Beschreibt den Zustand der Component (true = checked, false = unchecked). Two-Way-Binding ebenfalls möglich, wenn die Component nicht innerhalb eines Formulars verwendet wird. | false |
 | luxRequired | boolean | 1.5.0 | Bestimmt ob die Component ein Pflichtfeld ist oder nicht. | false |
 | luxControlBinding | string | 1.5.0 | Das Controlbinding (z.B. firstname) verbindet das Formularelement mit einem Wert aus dem Modell. (!) Diese Eigenschaft kann nur verwendet werden, wenn das Element innerhalb eines Formulars verwendet wird. | undefined |

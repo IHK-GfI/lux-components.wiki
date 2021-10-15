@@ -18,7 +18,7 @@
 | luxValue | number | 1.5.6 | Bestimmt den aktuellen Wert und somit den Fortschritt der Progress-Komponente (nur bei Mode = 'determinate' oder 'buffer'). | 0 |  
 | luxSize | 'small', 'medium', 'large' | 1.7.4 | Bestimmt die Größe des ProgressBars/-Spinners (siehe Werte - luxSize). | 
 | luxColor | [LuxBackgroundColorsEnum](util#luxcolorsenum) | 1.7.4 | Bestimmt die Farbe des ProgressBars/-Spinners. Die möglichen Farbwerte stehen in der _luxstyles.scss; eine Auflistung ist ebenfalls in LuxBackgroundColorsEnum und LuxFontColorsEnum zu finden. | blue | 
-| luxTagId | string | 1.5.6 | Id für die automatischen Tests. Die Id muss auf der gesamten Seite eindeutig sein. | undefined |
+| luxTagId | string | 1.5.6 | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests. | undefined |
 
 ### Werte - luxSize
 | Werte | Höhe in ProgressBar | Durchmesser in Spinner | 

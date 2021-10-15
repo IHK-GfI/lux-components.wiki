@@ -23,7 +23,7 @@
 | luxMax | number | 1.5.6 | Bestimmt den Maximal-Wert des Sliders und kann nicht kleiner/gleich 0 und kleiner/gleich luxMin sein. | 100 |
 | luxMin | number | 1.5.6 | Bestimmt den Minimal-Wert des Slider und kann nicht kleiner 0 und größer/gleich luxMax sein. | 0 |
 | luxStep | number | 1.5.6 | Bestimmt die Größe der Schritte die in diesem Slider gemacht werden können. Diese können nur kleiner/gleich luxMax - luxMin sein. | 1 |
-| luxTagId | string | 1.5.6 | Id für die automatischen Tests. Die Id muss auf der gesamten Seite eindeutig sein. | undefined |
+| luxTagId | string | 1.5.6 | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests. | undefined |
 | luxDisplayWith | (number, null) => string, number | 1.7.10 | Funktion, die die Darstellung des ThumbLabels beeinflusst. Erhält als Parameter den Wert den aktuellen Wert der Component und kann einen beliebigen String- oder auch Number-Wert zurückgeben. Dieser wird dann dargestellt. | undefined |
 | luxRequired | boolean | 1.5.0 | Bestimmt ob die Component ein Pflichtfeld ist oder nicht. | false |
 | luxControlBinding | string | 1.5.0 | Das Controlbinding (z.B. firstname) verbindet das Formularelement mit einem Wert aus dem Modell. (!) Diese Eigenschaft kann nur verwendet werden, wenn das Element innerhalb eines Formulars verwendet wird. | undefined |

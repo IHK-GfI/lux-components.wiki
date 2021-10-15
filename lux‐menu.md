@@ -16,7 +16,7 @@
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
 | luxMenuIconName | string | string[] | 1.3.2 | Ein Iconname (z.B. "fa-user" - http://fontawesome.io/icons/ oder "android - https://material.io/icons/) | undefined |
-| luxTagId | string | 1.5.7 | Id für die automatischen Tests. Die Id muss auf der gesamten Seite eindeutig sein. | undefined |
+| luxTagId | string | 1.5.7 | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests. | undefined |
 | luxDisplayMenuLeft | boolean | 1.5.7 | Bestimmt ob das ausgeklappte Menu links bzw. rechts von der (optionalen) horizontalen Navigation dargestellt wird. | true |
 | luxDisplayExtended | boolean | 1.5.7 | Bestimmt ob nicht nur das normale Menu (ausklappbar über einen Button), sondern auch eine horizontale Navigation angeboten wird. | false |
 | luxMaximumExtended | number | 1.5.7 | Bestimmt wie viele Elemente maximal in der horizontalen Navigation dargestellt werden können. | 5 |
@@ -39,7 +39,7 @@
 | luxColor | 'primary', 'accent', 'warn', '' | 1.7.11 | Diese Property definiert die Farben der Component.  | '' |
 | luxRaised | boolean | 1.7.11 | Gibt an, ob der Button hervorgehoben wird. | undefined |
 | luxIconName | string | 1.7.11 | Name des Font-Awesome oder Material Icons. | undefined |
-| luxTagId | string | 1.7.11 | Id für die automatischen Tests. Die Id muss auf der gesamten Seite eindeutig sein. | undefined |
+| luxTagId | string | 1.7.11 | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests. | undefined |
 | luxDisabled | boolean | 1.7.11 | Gibt an, ob das Element deaktiviert ist. | undefined |
 | luxRounded | boolean | 1.7.11 | Gibt an, ob ein runder Button verwendet werden soll. | undefined |
 | luxIconAlignWithLabel | boolean | 1.7.11 | Entfernt die vertikale Zentrierung des Icons, so dass es mit dem Label ausgerichtet ist. | undefined |

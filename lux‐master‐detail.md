@@ -26,8 +26,8 @@
 | luxMasterList | Array<any> | 1.2.9 | Enthält die aktuelle Master-Liste. | [ ] |
 | luxMasterSpinnerDelay | number | 1.4.13 | Die Zeitverzögerung in ms bis der Spinner angezeigt wird. | 2000 |
 | luxMasterIsLoading | boolean | 1.4.13 | Boolean-Flag der bestimmt, ob der Spinner angezeigt wird. Beim Setzen auf "true" wird die Verzögerung durch luxMasterSpinnerDelay berücksichtigt. | false |
-| luxTagIdMaster | string | 1.4.20 | Id für die automatischen Tests. Die Id muss auf der gesamten Seite eindeutig sein. |  |
-| luxTagIdDetail | string | 1.4.20 | Id für die automatischen Tests. Die Id muss auf der gesamten Seite eindeutig sein. |  |
+| luxTagIdMaster | string | 1.4.20 | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests. |  |
+| luxTagIdDetail | string | 1.4.20 | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests. |  |
 | luxTitleLineBreak | boolean | 1.4.22 | Boolean-Flag der bestimmt, ob die Titel und Untertitel in der Masteransicht überschreiten der Breite mit "..." verkürzt oder mit Umbrüchen angezeigt werden. | false |
 
 ### @Output

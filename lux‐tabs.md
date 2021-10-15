@@ -17,7 +17,7 @@
 | luxTabAnimationActive | boolean | 1.3.7 | Bestimmt ob die Animation für das Ein- und Ausblenden der einzelnen Tab-Inhalte angezeigt wird. | false |
 | luxActiveTab | number | 1.3.7 | Bestimmt den Starttab, der immer angezeigt werden soll. Wenn der Wert größer als die maximale Anzahl an Tabs ist wird der letzte Tab genommen. | 0 |
 | luxIconSize | string | 1.3.7 | Bestimmt die Größe der Icons innerhalb der Tab-Header, mögliche Werte analog zu denen der LuxIcons (1x,2x,3x,4x,5x). | '2x' |
-| luxTagId | string | 1.4.20 | Id für die automatischen Tests. Die Id muss auf der gesamten Seite eindeutig sein. | undefined |
+| luxTagId | string | 1.4.20 | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests. | undefined |
 | luxDisplayDivider | boolean | 1.5.11 | Bestimmt, ob der Trennstrich angezeigt wird. Mit Version 1.7.8 wird er Standardwert auf true geändert. | true |
 | luxLazyLoading | boolean | 1.7.3 | Bestimmt, ob die Tabs ihre Inhaltskomponenten direkt laden oder erst wenn ein Tab ausgewählt wird. | false |
 
@@ -45,8 +45,8 @@ Sie besitzt einen Header- und Content-Bereich und ist auch in der Lage, den Cont
 | luxCounterCap | number | 1.3.7 | Property die bestimmt bis zu welcher Zahl der Counter angezeigt werden soll. Höhere Zahlen werden mithilfe eines "+"-Symbols dargestellt (z.B. counter = 100, counterCap = 99 ==> Ausgabe: 99+) | 10 |
 | luxShowNotification | boolean | 1.3.7 | Property die bestimmt ob und wie das Notifizierungssymbol angezeigt wird. Wenn der Wert true ist, wird ein aktives Symbol angezeigt, bei false ein ausgegrautes und bei undefined wird gar kein Symbol angezeigt. Default-Wert: undefined | false |
 | luxDisabled | boolean | 1.3.7 | Bestimmt ob der Tab deaktiviert ist oder nicht. Default-Wert: false | false |
-| luxTagIdHeader | string | 1.4.20 | Id für die automatischen Tests. Die Id muss auf der gesamten Seite eindeutig sein. | undefined |
-| luxTagIdContent | string | 1.4.20 | Id für die automatischen Tests. Die Id muss auf der gesamten Seite eindeutig sein. | undefined |
+| luxTagIdHeader | string | 1.4.20 | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests. | undefined |
+| luxTagIdContent | string | 1.4.20 | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests. | undefined |
 
 ## Classes / Interfaces
 

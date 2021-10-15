@@ -16,7 +16,7 @@
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
 | luxPlaceholder | string | 1.7.14 | Gibt den Typ (z.B. text, number, password, email,...) an. | '' |
-| luxTagId | string | 1.7.14 | Id für die automatischen Tests. Die Id muss auf der gesamten Seite eindeutig sein. | undefined |
+| luxTagId | string | 1.7.14 | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests. | undefined |
 | luxMaxSizeMB | number | 1.7.14 | Definiert die maximale Dateigröße, die jede Datei haben darf. | 10 (MB) |
 | luxCapture | string | 1.7.14 | Bestimmt für Mobilgeräte, ob die Front bzw. Rückkamera verwendet werden. Mögliche Werte: ''/undefined; user (Frontkamera), environment (Rückkamera) | '' |
 | luxUploadUrl | string | 1.7.14 | Enthält die URL mit der Schnittstelle, die angesprochen werden soll um die Dateien hochzuladen. Wenn diese Property leer ist, wird kein automatischer Upload durchgeführt. | '' |

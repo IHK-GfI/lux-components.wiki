@@ -18,7 +18,7 @@
 | luxTitle | string | 1.3.2 | Titel der Card. | undefined |
 | luxSubTitle | string | 1.3.2 | Subtitel der Card | undefined |
 | luxDisabled | boolean | 1.3.2 | Gibt an, ob die Card angeklickt werden kann. | undefined |
-| luxTagId | string | 1.4.15 | Id für die automatischen Tests. Die Id muss auf der gesamten Seite eindeutig sein. | undefined |
+| luxTagId | string | 1.4.15 | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests. | undefined |
 | luxTitleLineBreak | boolean | 1.4.22 | Boolean-Flag der bestimmt, ob die Titel und Untertitel der LuxCards beim überschreiten der Breite mit "..." verkürzt oder mit Umbrüchen angezeigt werden. | true |
 | luxExpanded | boolean | 1.7.1 | Bestimmt, ob die Card aktuell ausgeklappt ist oder nicht. | false |
 | luxUseTabIndex | boolean | 10.4.0 | Bestimmt, ob die Card einen Tabindex setzt, wenn die Card angeklickt werden kann. (siehe luxClicked) | true |

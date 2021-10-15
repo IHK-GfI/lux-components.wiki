@@ -15,7 +15,7 @@
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
 | luxLabel | string | 1.5.11 | Enthält das Label, welches unten links in dem Tile angezeigt wird. | undefined |
-| luxTagId | string | 1.5.11 | Id für die automatischen Tests. Die Id muss auf der gesamten Seite eindeutig sein. | undefined |
+| luxTagId | string | 1.5.11 | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests. | undefined |
 | luxCounter | number | 1.7.5 | Zeigt eine Zahl auf der rechten, oberen Seite des Tiles an. | undefined |
 | luxCounterCap | number | 1.7.5 | Die Obergrenze für den luxCounter. Wenn der luxCounter größer als der luxCounterCap ist, wird der luxCounterCap mit einem zusätzlichen '+'-Symbol dargestellt. | 10 |
 | luxShowNotification | boolean | 1.7.5 | Bestimmt ob das Symbol für Notifikationen an der rechten, oberen Seite des Tiles dargestellt wird. | undefined |
