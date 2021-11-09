@@ -16,7 +16,7 @@
 | luxName | string | 1.9.1 | Der Name des Elements | undefined |
 | luxMaxRows | number | 1.5.11 | Bestimmt die maximale Anzahl an Zeilen, die dieses Textarea-Feld haben kann. -1 bedeutet, das kein Wert festgelegt ist. | -1 |
 | luxMinRows | number | 1.5.11 | Bestimmt die minimale Anzahl an Zeilen, welche von dieser Textarea angezeigt werden. | 0 |
-| luxMaxLength | number | 1.8.2 | Gibt an, wie viele Zeichen erlaubt sind.  Vorsicht! Das funktioniert nicht für den Type "number". | undefined |
+| luxMaxLength | number | 1.8.2 | Gibt an, wie viele Zeichen erlaubt sind.  Vorsicht! Das funktioniert nicht für den Type "number". <br><br> Ab Version 11.5.0 wird ein Label angezeigt, das angibt, wie viele Zeichen (z.B. 10/50) noch eingegeben werden können. Über die Eigenschaft `luxHideCounterLabel` kann das Verhalten gesteuert werden. Bedingungen: luxType = `text` und das Element hat den Fokus. | undefined |
 | luxPlaceholder | string | 1.5.16 | Text der als Platzhalter, solange kein anderer Wert eingetragen ist, dargestellt wird. | '' |
 | luxAutocomplete | string | 1.4.22 | Steuert, ob der Browser den Inhalt cachen darf. | 'on' |
 | luxValue | string | 1.5.11 | Der Text-Wert des Input-Felds. Two-Way-Binding ebenfalls möglich, wenn das Input-Feld nicht innerhalb eines Reactive-Forms ist. | '' |
@@ -31,6 +31,7 @@
 | luxLabel | string | 1.7.11 | Property welche ein Label oberhalb der FormComponent (Ausnahme: LuxToggle und LuxCheckbox, diese stellen das Label rechts von der Schaltfläche dar) darstellt. | undefined |
 | luxHint | string | 1.7.11 | Property, welche einen Tipp/Text unterhalb der FormComponent darstellt. | undefined |
 | luxHintShowOnlyOnFocus | boolean | 10.1.0 | Gibt an, ob der Hinweis (siehe luxHint) nur angezeigt wird, wenn das Element den Fokus hat. | false |
+| luxHideCounterLabel | boolean | 11.5.0 | Siehe Eigenschaft `luxMaxLength`. | false |
 
 ### @Output
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
