@@ -40,7 +40,11 @@ Sie besitzt einen Header- und Content-Bereich und ist auch in der Lage, den Cont
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
 | ---- | --- | ------- | ------------ | ------------- |
 | luxTitle | string | 1.7.8 | Property für den Text, der im Tab selbst angezeigt wird. Wird bei Smartphone-Ansichten (.sm) ausgeblendet. | undefined |
-| luxIconName | string | 1.5.0 | Property für das Icon, welches links vom Text im Tab angezeigt wird. | undefined |
+| luxIconName | string | 1.5.0 | Property für das Icon, welches im Tab angezeigt wird. | undefined |
+| luxImageSrc | string | 11.6.0 | Property für das Bild, welches im Tab angezeigt wird. Wenn `luxIconName` gesetzt ist, wird diese Property ignoriert. D.h. es kann entweder `luxIconName` oder `luxImageSrc` verwendet werden, aber nicht beides. | undefined |
+| luxImageAlign | 'left', 'center', 'right' | 11.6.0 | Die Ausrichtung des Bildes (siehe luxImageSrc). | 'center' |
+| luxImageWidth | string | 11.6.0 | Die Ausrichtung des Bildes (siehe luxImageSrc). | '36px' |
+| luxImageHeight | string | 11.6.0 | Die Ausrichtung des Bildes (siehe luxImageSrc). | '36px' |
 | luxCounter | number | 1.3.7 | Property für einen optionalen Counter, welcher rechts vom Text im Tab angezeigt wird. Wird bei Smartphone-Ansichten (.sm) ausgeblendet. (ab 1.7.14 wird der Counter auch in mobilen Ansichten angezeigt) | undefined |
 | luxCounterCap | number | 1.3.7 | Property die bestimmt bis zu welcher Zahl der Counter angezeigt werden soll. Höhere Zahlen werden mithilfe eines "+"-Symbols dargestellt (z.B. counter = 100, counterCap = 99 ==> Ausgabe: 99+) | 10 |
 | luxShowNotification | boolean | 1.3.7 | Property die bestimmt ob und wie das Notifizierungssymbol angezeigt wird. Wenn der Wert true ist, wird ein aktives Symbol angezeigt, bei false ein ausgegrautes und bei undefined wird gar kein Symbol angezeigt. Default-Wert: undefined | false |
