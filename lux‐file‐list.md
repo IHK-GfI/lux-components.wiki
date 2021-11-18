@@ -42,7 +42,7 @@
 | luxHint | string | 1.7.11 | Property, welche einen Tipp/Text unterhalb der FormComponent darstellt. | undefined |
 | luxHintShowOnlyOnFocus | boolean | 10.1.0 | Gibt an, ob der Hinweis (siehe luxHint) nur angezeigt wird, wenn das Element den Fokus hat. | false |
 | luxHeading | number (1..6) | 10.6.0 | Bestimmt, welches Überschriften-Tag (h1...h6) für den luxTitle verwendet wird. <br><br> Die Darstellung einer LUX-Card ist fest definiert und sollte überall gleich aussehen. Das man die Überschriften (h1,...h6) ändern kann, zielt nicht auf die Darstellung ab, sondern auf die Struktur der App (Stichwort: Barrierefreiheit). Eine HTML-Seite muss in ihren Überschriften vollständig korrekt strukturiert sein und dafür kann es nötig werden, dass die LUX-Cards ein anderes Überschriftenlevel benötigen, da sonst z.B. Screenreader ein Problem bekommen. | 2 |
-| luxSelectedFilesAlwaysUseArray | boolean | 11.2.0 | Bestimmt, ob immer ein Array für die selektieren Dateien (auch wenn nur eine Datei ausgewählt ist) verwendet wird. Im Default wird bei einer ausgewählten Datei ausschließlich die Datei und kein Array verwendet. | false |
+| luxSelectedFilesAlwaysUseArray | boolean | 11.2.0 | Bestimmt, ob immer ein Array für die selektieren Dateien (auch wenn nur eine Datei ausgewählt ist) verwendet wird. Im Default wird bei einer ausgewählten Datei ausschließlich die Datei und kein Array verwendet. <br><br> Ab Version 12.0.0 gibt es diese Property nicht mehr und die LUX-File-List liefert immer ein Array zurück. | false |
 
 ### @Output
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
