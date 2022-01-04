@@ -91,3 +91,29 @@ Html
                   [luxOptions]="options" luxControlBinding="autocomplete">
 </lux-autocomplete>
 ```
+
+### 3. Mit Suffix und Präfix
+[[/lux-form/lux-autocomplete/assets/example3.png]]
+
+Ts
+```
+options = [
+    {label: 'Meine Aufgaben', value: 'A'},
+    {label: 'Gruppenaufgaben', value: 'B'},
+    {label: 'Zurückgestellte Aufgaben', value: 'C'},
+    {label: 'Vertretungsaufgaben', value: 'D'}
+];
+    
+myGroup = new FormGroup({
+    autocomplete: new FormControl('')
+});
+```
+
+Html
+```
+<lux-autocomplete luxLabel="Mein Autocomplete" luxPlaceholder="Mein Placeholder" luxOptionLabelProp="label"
+                  [luxOptions]="options" luxControlBinding="autocomplete">
+    <lux-input-prefix>ABC</lux-input-prefix>
+    <lux-input-suffix><lux-icon [luxIconName]="'fas fa-tasks'"></lux-icon></lux-input-suffix>
+</lux-autocomplete>
+```
