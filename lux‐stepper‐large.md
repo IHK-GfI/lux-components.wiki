@@ -1,16 +1,16 @@
-# Stepper (groß)
+Desktop: 
 
 [[/lux-layout/lux-stepper-large/assets/lux-stepper-large.png]]
 
-[[/lux-layout/lux-stepper-large/assets/lux-stepper-large-mobile1.png]]
+Mobile:
 
+[[/lux-layout/lux-stepper-large/assets/lux-stepper-large-mobile1.png]]
 [[/lux-layout/lux-stepper-large/assets/lux-stepper-large-mobile2.png]]
 
 - [Overview / API](#overview--api)
 - [Components](#components)
 - [Classes / Interfaces](#classes--interfaces)
 - [Beispiele](#beispiele)
-- [Zusatzinformationen](#zusatzinformationen)
 
 ## Overview / API
 
