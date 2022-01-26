@@ -121,6 +121,7 @@ Für Formularelemente (z.B. [lux-input](lux‐input)) gibt es die [lux-layout-fo
 - [lux-master-detail](lux‐master‐detail)
 - [lux-panel](lux‐panel)
 - [lux-stepper](lux‐stepper)
+- [lux-stepper-large](lux‐stepper‐large)
 - [lux-tabs](lux‐tabs)
 - [lux-tile](lux‐tile)
 
