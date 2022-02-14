@@ -1,4 +1,4 @@
-Desktop: 
+Desktop:
 
 [[/lux-layout/lux-stepper-large/assets/lux-stepper-large.png]]
 
@@ -78,13 +78,14 @@ Diese Component entspricht einem einzelnen Step im Stepper.
 
 ### ILuxStepperLargeStep
 
-| Name            | Typ                                                                | Version | Beschreibung                                                             |
-| --------------- | ------------------------------------------------------------------ | ------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| luxTitle        | string                                                             | 11.8.0  | Der Titel des Schritts, wird z.B. in der Navigationsleiste angezeigt.                                                                                                                                                                                                               |
-| luxTouched      | boolean                                                            | 11.8.0  | Gibt an, ob der Schritt bereits besucht wurde.                                                                                                                                                                                                                                      |
-| luxCompleted    | boolean                                                            | 11.8.0  | Gibt an, ob der Schritt erfolgreich abgeschlossen wurde.                                                                                                                                                                                                                            |
-| luxVetoFn       | (clickEvent:&nbsp;LuxStepperLargeClickEvent) => Promise\<LuxVetoState\> | 11.8.0  | Diese Funktion wird aufgerufen, wenn versucht wird, den Schritt zu wechseln. D.h. hier kann zusätzliche Logik (Validierung im Backend,...) ausgeführt werden. Als Rückgabewert liefert das Promise `LuxVetoState.navigationAccepted` oder `LuxVetoState.navigationRejected` zurück. |
-| contentTemplate | TemplateRef\<any\>                                                 | 11.8.0  | Enthält eine `TemplateRef` auf den Inhalt.                                                                                                                                                                                                                                          |
+| Name            | Typ                                                                     | Version  | Beschreibung                                                             |
+| --------------- | ----------------------------------------------------------------------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| luxTitle        | string                                                                  | 11.8.0   | Der Titel des Schritts, wird z.B. in der Navigationsleiste angezeigt.                                                                                                                                                                                                               |
+| luxTouched      | boolean                                                                 | 11.8.0   | Gibt an, ob der Schritt bereits besucht wurde.                                                                                                                                                                                                                                      |
+| luxCompleted    | boolean                                                                 | 11.8.0   | Gibt an, ob der Schritt erfolgreich abgeschlossen wurde.                                                                                                                                                                                                                            |
+| luxDisabled     | boolean                                                                 | 11.10.0  | Gibt an, ob der Schritt erfolgreich abgeschlossen wurde.                                                                                                                                                                                                                            |
+| luxVetoFn       | (clickEvent:&nbsp;LuxStepperLargeClickEvent) => Promise\<LuxVetoState\> | 11.8.0   | Diese Funktion wird aufgerufen, wenn versucht wird, den Schritt zu wechseln. D.h. hier kann zusätzliche Logik (Validierung im Backend,...) ausgeführt werden. Als Rückgabewert liefert das Promise `LuxVetoState.navigationAccepted` oder `LuxVetoState.navigationRejected` zurück. |
+| contentTemplate | TemplateRef\<any\>                                                      | 11.8.0   | Enthält eine `TemplateRef` auf den Inhalt.                                                                                                                                                                                                                                          |
 
 ### LuxStepperLargeButtonInfo
 
