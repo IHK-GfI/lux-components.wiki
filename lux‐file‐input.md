@@ -41,6 +41,7 @@
 | luxHint | string | 1.7.11 | Property, welche einen Tipp/Text unterhalb der FormComponent darstellt. | undefined |
 | luxHintShowOnlyOnFocus | boolean | 10.1.0 | Gibt an, ob der Hinweis (siehe luxHint) nur angezeigt wird, wenn das Element den Fokus hat. | false |
 | luxClearOnError | boolean | 10.6.0 | Gibt an, ob die aktuelle Datei entfernt wird, wenn bei der neu hochgeladenen Datei die Validierung fehlschlägt. | true |
+| luxLabelLongFormat | boolean | 11.12.0 | Bestimmt, ob das Label mehrzeilig sein kann. Nutzung nur in Spalten empfohlen, da die Höhe des Formcontrols variieren kann. Dadurch kann die Ausrichtung an der Baseline nicht mehr gewährleistet werden. | false |
 
 ### @Output
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
