@@ -37,6 +37,7 @@ Ober-Komponente der LuxChips. Kann einzelne LuxChip- oder auch die LuxChipGroup-
 | luxNewChipGroup | LuxChipGroupComponent | 1.4.16 | Die LuxChipGroup der dynamisch neue LuxChips hinzugefügt werden, wenn eine Eingabe in dem Input-Feld gemacht wird. Wenn nicht gesetzt wird stattdessen das @Output-Event luxChipAdded ausgelöst, damit der Aufrufer selbst reagieren kann. | undefined |
 | luxAutocompleteOptions | string[] | 1.7.10 | Optionales Array, welches dann - vorausgesetzt luxInputAllowed hat den Wert true - in einem Autocomplete-Feld unterhalb des Inputs dargestellt wird. | [] |
 | luxMultiple | boolean | 1.7.15 | Flag welches definiert, ob mehrere Chips als "selected" markiert werden können oder nur ein einzelnes. | true |
+| luxPlaceholder | string | 11.12.0 | Text der als Platzhalter, solange kein anderer Wert eingetragen ist, dargestellt wird. | '' |
 
 ### @Output
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
