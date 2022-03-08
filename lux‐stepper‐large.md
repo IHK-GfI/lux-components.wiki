@@ -25,12 +25,13 @@ Dieser Stepper ist auch für viele Schritte geeignet.
 
 ### @Input
 
-| Name                 | Typ                       | Version | Beschreibung | Standard-Wert |
-| -------------------- | ------------------------- | ------- | ------------ | ------------- |
-| luxPrevButtonConfig  | LuxStepperLargeButtonInfo | 11.8.0  | Konfigurationsobjekt des Zurück-Buttons.                           | LUX_STEPPER_LARGE_DEFAULT_PREV_BTN_CONF |
-| luxNextButtonConfig  | LuxStepperLargeButtonInfo | 11.8.0  | Konfigurationsobjekt des Weiter-Buttons.                           | LUX_STEPPER_LARGE_DEFAULT_NEXT_BTN_CONF |
-| luxFinButtonConfig   | LuxStepperLargeButtonInfo | 11.8.0  | Konfigurationsobjekt des Abschließen-Buttons.                      | LUX_STEPPER_LARGE_DEFAULT_FIN_BTN_CONF  |
-| luxCurrentStepNumber | number                    | 11.8.0  | Der Index des aktuellen Schritts (0..n). (Two-Way-Binding möglich) | 0  |
+| Name                    | Typ                       | Version  | Beschreibung | Standard-Wert |
+| ----------------------- | ------------------------- | -------- | ------------ | ------------- |
+| luxPrevButtonConfig     | LuxStepperLargeButtonInfo | 11.8.0   | Konfigurationsobjekt des Zurück-Buttons.                                                                                                                                                                                                     | LUX_STEPPER_LARGE_DEFAULT_PREV_BTN_CONF |
+| luxNextButtonConfig     | LuxStepperLargeButtonInfo | 11.8.0   | Konfigurationsobjekt des Weiter-Buttons.                                                                                                                                                                                                     | LUX_STEPPER_LARGE_DEFAULT_NEXT_BTN_CONF |
+| luxFinButtonConfig      | LuxStepperLargeButtonInfo | 11.8.0   | Konfigurationsobjekt des Abschließen-Buttons.                                                                                                                                                                                                | LUX_STEPPER_LARGE_DEFAULT_FIN_BTN_CONF  |
+| luxCurrentStepNumber    | number                    | 11.8.0   | Der Index des aktuellen Schritts (0..n). (Two-Way-Binding möglich)                                                                                                                                                                           | 0                                       |
+| luxStepValidationActive | boolean                   | 11.12.0  | Über diese Property kann die Validierung der Schritte (de-)aktiviert werden. Wenn die Validierung deaktiviert wird, dann ist er Weiter-Button immer aktiv und nur die Veto-Funktionen können das Navigieren zum nächsten Schritt verhindern. | true                                    |
 
 ### @Output
 
@@ -105,15 +106,16 @@ Es gibt die folgenden Konstanten für die Standardkonfigurationen:
 
 ### LuxStepperLargeClickEvent
 
-| Name               | Version | Typ                             | Optional | Beschreibung                                                                                |
-| ------------------ | ------- | ------------------------------- | -------- | ------------------------------------------------------------------------------------------- |
-| stepper            | 11.8.0  | LuxStepperLargeComponent        | nein     | Die Stepperkomponente.                                                                      |
-| newIndex           | 11.8.0  | number                          | nein     | Der neue Index zu dem navigiert wird, wenn kein Veto eingelegt wird. (Siehe `luxVetoFn`).   |
-| newStep            | 11.8.0  | ILuxStepperLargeStep            | nein     | Der neue Schritt zu dem navigiert wird, wenn kein Veto eingelegt wird. (Siehe `luxVetoFn`). |
+| Name               | Version  | Typ                                 | Optional | Beschreibung                                                                                |
+| ------------------ | -------- | ----------------------------------- | -------- | ------------------------------------------------------------------------------------------- |
+| stepper            | 11.8.0   | LuxStepperLargeComponent            | nein     | Die Stepperkomponente.                                                                      |
+| newIndex           | 11.8.0   | number                              | nein     | Der neue Index zu dem navigiert wird, wenn kein Veto eingelegt wird. (Siehe `luxVetoFn`).   |
+| newStep            | 11.8.0   | ILuxStepperLargeStep                | nein     | Der neue Schritt zu dem navigiert wird, wenn kein Veto eingelegt wird. (Siehe `luxVetoFn`). |
+| newStep            | 11.12.0  | LuxStepperLargeClickEventSourceType | nein     | Gibt die Quelle des Events an.                                                              |
 
 ### LuxStepperLargeSelectionEvent
 
-| Name               | Version | Typ                             | Optional | Beschreibung                                                                               |
+| Name               | Version | Typ                             | Optional | Beschreibung                       |
 | ------------------ | ------- | ------------------------------- | -------- | -----------------------------------|
 | stepper            | 11.8.0  | LuxStepperLargeComponent        | nein     | Die Stepperkomponente.             |
 | currentIndex       | 11.8.0  | number                          | nein     | Der Index des aktuellen Schritts.  |
