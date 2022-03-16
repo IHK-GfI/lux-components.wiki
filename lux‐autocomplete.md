@@ -35,6 +35,7 @@
 | luxPickValue | Function | 1.9.5 | Callback-Funktion die ein einzelnes Objekt vom selben Typ wie die luxOptions entgegennimmt. Hier kann dann ausgesucht werden, welches Property von der Komponente als Rückgabewert genutzt werden soll. Das ist vor allem dann nützlich, wenn nicht das ganze Objekt für die weitere Verwendung genutzt werden soll. Erfordert *luxStrict = true*  | undefined |
 | luxFilterFn | Function (filterText: string, label: string, option: any) => boolean | 10.2.0 | Callback-Funktion zum Filtern der Optionen. Wenn keine individuelle Funktion angegeben wird, wird eine Teilstringsuche durchgeführt. | undefined |
 | luxPanelWidth | string,number,null | 10.7.0 | Breite des Optionpanels | null (Optionpanel ist so breit wie das Autocomplete-Feld) |
+| luxLabelLongFormat | boolean | 11.12.0 | Bestimmt, ob das Label mehrzeilig sein kann. Nutzung nur in Spalten empfohlen, da die Höhe des Formcontrols variieren kann. Dadurch kann die Ausrichtung an der Baseline nicht mehr gewährleistet werden. | false |
 
 ### @Output
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
@@ -89,5 +90,31 @@ Html
 ```
 <lux-autocomplete luxLabel="Mein Autocomplete" luxPlaceholder="Mein Placeholder" luxOptionLabelProp="label"
                   [luxOptions]="options" luxControlBinding="autocomplete">
+</lux-autocomplete>
+```
+
+### 3. Mit Suffix und Präfix
+[[/lux-form/lux-autocomplete/assets/example3.png]]
+
+Ts
+```
+options = [
+    {label: 'Meine Aufgaben', value: 'A'},
+    {label: 'Gruppenaufgaben', value: 'B'},
+    {label: 'Zurückgestellte Aufgaben', value: 'C'},
+    {label: 'Vertretungsaufgaben', value: 'D'}
+];
+    
+myGroup = new FormGroup({
+    autocomplete: new FormControl('')
+});
+```
+
+Html
+```
+<lux-autocomplete luxLabel="Mein Autocomplete" luxPlaceholder="Mein Placeholder" luxOptionLabelProp="label"
+                  [luxOptions]="options" luxControlBinding="autocomplete">
+    <lux-input-prefix>ABC</lux-input-prefix>
+    <lux-input-suffix><lux-icon [luxIconName]="'fas fa-tasks'"></lux-icon></lux-input-suffix>
 </lux-autocomplete>
 ```

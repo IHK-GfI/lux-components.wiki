@@ -1,4 +1,5 @@
 ## LUX-Components
+
 - [Demo](#demo)
 - [Update Guide](update-guide)
 - [Theme](#theme)
@@ -22,42 +23,53 @@
 - [Util](util)
 
 ## Demo
-Live-Demo vom Zweig (develop): 
-- https://lux-components-develop.gfi.ihk.de
 
-Live-Demo vom Zweig (master): 
-- https://lux-components-master.gfi.ihk.de
+Live-Demo vom Zweig (develop):
 
-Die Demo kann auch lokal ausgeführt werden: 
-- LUX-Components via Git herunterladen. 
+- <https://lux-components-develop.gfi.ihk.de>
+
+Live-Demo vom Zweig (master):
+
+- <https://lux-components-master.gfi.ihk.de>
+
+Die Demo kann auch lokal ausgeführt werden:
+
+- LUX-Components via Git herunterladen.
 - In das entsprechende Verzeichnis wechseln.
 - npm install ausführen.
 - ng serve ausführen.
-- http://localhost:4200/ öffnen.
+- <http://localhost:4200/> öffnen.
 - Ausprobieren!
 
 ## Update Guide
+
 Details sind auf der [Update Guide](update-guide)-Seite beschrieben.
 
 ## Theme
+
 Das LUX-Theme ist ein eigenständiges Projekt [lux-components-theme](https://github.com/IHK-GfI/lux-components-theme) und wird als Abhängigkeit ins LUX-Componentsprojekt eingebunden.
 
 ## Config
-Die LUX-Components können über die globale Konfiguration angepasst werden. 
-Details befinden sich auf der [Config](config)-Seite. 
+
+Die LUX-Components können über die globale Konfiguration angepasst werden.
+Details befinden sich auf der [Config](config)-Seite.
 
 ## Layout
-Es wird empfohlen, das Layout mit den Components aus dem [Layout-Module](#layout-module) zu erstellen. 
+
+Es wird empfohlen, das Layout mit den Components aus dem [Layout-Module](#layout-module) zu erstellen.
 Die Anwendung sollte mit [lux-card](lux‐card)s und [lux-layout-card-row](lux‐layout‐card‐row)s strukturiert werden.
 Für Formularelemente (z.B. [lux-input](lux‐input)) gibt es die [lux-layout-form-row](lux‐layout‐form‐row).
 
 ## Modules
+
 ### Action-Module
+
 - [lux-button](lux‐button)
 - [lux-link](lux‐link)
 - [lux-menu](lux‐menu)
 
 ### Common-Module
+
 - [lux-badge](lux‐badge)
 - [lux-label](lux‐label)
 - [lux-message-box](lux‐message‐box)
@@ -65,6 +77,7 @@ Für Formularelemente (z.B. [lux-input](lux‐input)) gibt es die [lux-layout-fo
 - [lux-table](lux‐table)
 
 ### Directives-Module
+
 - [luxAriaDescribedby](luxariadescribedby)
 - [luxAriaExpanded](luxariaexpanded)
 - [luxAriaHasPopup](luxariahaspopup)
@@ -78,22 +91,27 @@ Für Formularelemente (z.B. [lux-input](lux‐input)) gibt es die [lux-layout-fo
 - [luxTooltip](luxtooltip)
 
 ### Error-Module
+
 - [lux-error-page](lux‐error‐page)
 - [lux-http-error](lux‐http‐error)
 
 ### File-Preview-Module
+
 - [lux-file-preview](lux‐file‐preview)
 
 ### Filter-Module
+
 - [lux-filter-form](lux‐filter‐form)
 
 ### Form-Module
+
 - [lux-autocomplete](lux‐autocomplete)
 - [lux-checkbox](lux‐checkbox)
 - [lux-chips](lux‐chips)
 - [lux-datepicker](lux‐datepicker)
 - [lux-file-input](lux‐file‐input)
 - [lux-file-list](lux‐file‐list)
+- [lux-file-upload](lux‐file‐upload)
 - [lux-input](lux‐input)
 - [lux-radio](lux‐radio)
 - [lux-select](lux‐select)
@@ -102,13 +120,16 @@ Für Formularelemente (z.B. [lux-input](lux‐input)) gibt es die [lux-layout-fo
 - [lux-toggle](lux‐toggle)
 
 ### Html-Module
+
 - [lux-html](lux‐html)
 
 ### Icon-Module
+
 - [lux-icon](lux‐icon)
 - [lux-image](lux‐image)
 
 ### Layout-Module
+
 - [lux-accordion](lux‐accordion)
 - [lux-app-content](lux‐app‐content)
 - [lux-app-footer](lux‐app‐footer)
@@ -121,25 +142,31 @@ Für Formularelemente (z.B. [lux-input](lux‐input)) gibt es die [lux-layout-fo
 - [lux-master-detail](lux‐master‐detail)
 - [lux-panel](lux‐panel)
 - [lux-stepper](lux‐stepper)
+- [lux-stepper-large](lux‐stepper‐large)
 - [lux-tabs](lux‐tabs)
 - [lux-tile](lux‐tile)
 
 ### Lookup-Module
+
 - [lux-lookup-autocomplete](lux‐lookup‐autocomplete)
 - [lux-lookup-combobox](lux‐lookup‐combobox)
 - [lux-lookup-label](lux‐lookup‐label)
 
 ### Markdown-Module
+
 - [lux-markdown](lux‐markdown)
 
 ## Pipes-Module
+
 - [luxPropertyFromObject](luxpropertyfromobject)
 - [luxRelativeTimestamp](luxrelativetimestamp)
 - [luxRenderProperty](luxrenderproperty)
 
 ### Popup-Module
+
 - [lux-dialog](lux‐dialog)
 - [lux-snackbar](lux‐snackbar)
 
 ## Util
-Details sind auf der [Util](util)-Seite beschrieben. 
+
+Details sind auf der [Util](util)-Seite beschrieben.

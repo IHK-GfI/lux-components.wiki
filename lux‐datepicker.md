@@ -36,6 +36,7 @@
 | luxLabel | string | 1.7.11 | Property welche ein Label oberhalb der FormComponent (Ausnahme: LuxToggle und LuxCheckbox, diese stellen das Label rechts von der Schaltfläche dar) darstellt. | undefined |
 | luxHint | string | 1.7.11 | Property, welche einen Tipp/Text unterhalb der FormComponent darstellt. | undefined |
 | luxHintShowOnlyOnFocus | boolean | 10.1.0 | Gibt an, ob der Hinweis (siehe luxHint) nur angezeigt wird, wenn das Element den Fokus hat. | false |
+| luxLabelLongFormat | boolean | 11.12.0 | Bestimmt, ob das Label mehrzeilig sein kann. Nutzung nur in Spalten empfohlen, da die Höhe des Formcontrols variieren kann. Dadurch kann die Ausrichtung an der Baseline nicht mehr gewährleistet werden. | false |
 
 ### @Output
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
@@ -59,7 +60,7 @@ value: string = new Date().toLocaleDateString();
 
 Html
 ```
-<lux-datepicker luxLabel="Datepicker" [luxTouchUi]="true" luxLocale="de-DE" luxPlaceholder="DE" [(luxValue)]="value"></lux-datepicker>
+<lux-datepicker luxLabel="Datepicker" [luxTouchUi]="true" luxPlaceholder="DE" [(luxValue)]="value"></lux-datepicker>
 <lux-datepicker luxLabel="Datepicker" [luxTouchUi]="true" luxLocale="jp-JP" luxPlaceholder="JP" [(luxValue)]="value"></lux-datepicker>
 <lux-datepicker luxLabel="Datepicker" [luxTouchUi]="false" luxLocale="en-US" luxPlaceholder="US" [(luxValue)]="value"></lux-datepicker>
 <lux-datepicker luxLabel="Datepicker" [luxDisabled]="true" luxLocale="en-US" luxPlaceholder="Disabled" [(luxValue)]="value"></lux-datepicker>
@@ -81,7 +82,7 @@ constructor(private fb: FormBuilder) {
 Html
 ```
 <div [formGroup]="form">
-  <lux-datepicker  luxLocale="de-DE" luxLabel="Datepicker" luxControlBinding="datepicker">
+  <lux-datepicker luxLabel="Datepicker" luxControlBinding="datepicker">
   </lux-datepicker>
 </div>
 ```
@@ -96,7 +97,7 @@ value: string = new Date().toLocaleDateString();
 
 Html
 ```
-<lux-datepicker luxLabel="Datepicker" luxMaxDate="02/02/2002" luxMinDate="02.02.2000" luxLocale="de-DE" [(luxValue)]="value"></lux-datepicker>
+<lux-datepicker luxLabel="Datepicker" luxMaxDate="02/02/2002" luxMinDate="02.02.2000" [(luxValue)]="value"></lux-datepicker>
 ```
 
 ### 4. Eigener Filter
@@ -113,5 +114,5 @@ myFilter = (d: Date): boolean => {
 
 Html
 ```
-<lux-datepicker luxLabel="Datepicker" [luxCustomFilter]="myFilter" luxLocale="de-DE"></lux-datepicker>
+<lux-datepicker luxLabel="Datepicker" [luxCustomFilter]="myFilter"></lux-datepicker>
 ```

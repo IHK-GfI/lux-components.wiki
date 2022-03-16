@@ -206,7 +206,97 @@ Ts
   }
 ```
 
-Html
+Html (mit lux-layout-form-row)
+```
+ <lux-filter-form
+      fxFlex="1 1 auto"
+      (luxOnFilter)="onFilter($event)"
+      [(luxFilterExpanded)]="expanded"
+      [luxFilterValues]="initFilter"
+      (luxOnSave)="onSave($event)"
+      (luxOnLoad)="onLoad($event)"
+      (luxOnReset)="onReset()"
+      (luxOnDelete)="onDelete($event)"
+      [luxShowChips]="showFilterChips"
+      [luxStoredFilters]="storedFilters"
+      class="lux-ml-1 lux-mr-1 lux-mb-3"
+    >
+      <lux-layout-form-row luxWrapAt="md">
+        <lux-input
+          luxLabel="Input"
+          luxName="filter_input"
+          luxAutocomplete="off"
+          luxControlBinding="input"
+          [luxFilterDisabled]="inputDisabled"
+          [luxFilterHidden]="inputHidden"
+          luxFilterItem
+          *luxLayoutRowItem="{}"
+        ></lux-input>
+        <lux-autocomplete
+          luxLabel="Autocomplete"
+          luxName="filter_autocomplete"
+          [luxOptions]="autoCompleteOptions"
+          luxControlBinding="autocomplete"
+          [luxFilterDisabled]="autoCompleteDisabled"
+          [luxFilterHidden]="autoCompleteHidden"
+          luxFilterItem
+          *luxLayoutRowItem="{}"
+        ></lux-autocomplete>
+      </lux-layout-form-row>
+      <lux-layout-form-row>
+        <lux-datepicker
+          luxLabel="Datepicker"
+          luxName="filter_datepicker"
+          luxControlBinding="datepicker"
+          [luxFilterDisabled]="datepickerDisabled"
+          [luxFilterHidden]="datepickerHidden"
+          luxFilterItem
+          *luxLayoutRowItem="{}"
+        ></lux-datepicker>
+        <lux-select
+          luxLabel="Single-Select"
+          luxControlBinding="singleSelect"
+          luxOptionLabelProp="label"
+          [luxMultiple]="false"
+          [luxOptions]="singleSelectOptions"
+          [luxCompareWith]="compareValueFn"
+          [luxFilterDisabled]="singleSelectDisabled"
+          [luxFilterHidden]="singleSelectHidden"
+          luxFilterColor="accent"
+          luxFilterItem
+          *luxLayoutRowItem="{}"
+        ></lux-select>
+      </lux-layout-form-row>
+      <lux-layout-form-row>
+        <lux-select
+          luxLabel="Multi-Select"
+          luxControlBinding="multiSelect"
+          luxOptionLabelProp="label"
+          [luxMultiple]="true"
+          [luxOptions]="multiSelectOptions"
+          [luxCompareWith]="compareValueFn"
+          [luxFilterDisabled]="multiSelectDisabled"
+          [luxFilterHidden]="multiSelectHidden"
+          luxFilterColor="accent"
+          luxFilterItem
+          *luxLayoutRowItem="{}"
+        ></lux-select>
+        <lux-toggle
+          luxLabel="Toggle"
+          luxName="filter_toggle"
+          luxControlBinding="toggle"
+          [luxFilterRenderFn]="renderToggleFn"
+          [luxFilterDisabled]="toggleSelectDisabled"
+          [luxFilterHidden]="toggleSelectHidden"
+          luxFilterColor="warn"
+          luxFilterItem
+          *luxLayoutRowItem="{}"
+        ></lux-toggle>
+      </lux-layout-form-row>
+    </lux-filter-form>
+```
+
+Html (ohne lux-layout-form-row)
 ```
 <lux-filter-form
         fxFlex="1 1 auto"
