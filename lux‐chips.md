@@ -38,6 +38,8 @@ Ober-Komponente der LuxChips. Kann einzelne LuxChip- oder auch die LuxChipGroup-
 | luxAutocompleteOptions | string[] | 1.7.10 | Optionales Array, welches dann - vorausgesetzt luxInputAllowed hat den Wert true - in einem Autocomplete-Feld unterhalb des Inputs dargestellt wird. | [] |
 | luxMultiple | boolean | 1.7.15 | Flag welches definiert, ob mehrere Chips als "selected" markiert werden können oder nur ein einzelnes. | true |
 | luxPlaceholder | string | 11.12.0 | Text der als Platzhalter, solange kein anderer Wert eingetragen ist, dargestellt wird. | '' |
+| luxLabelLongFormat | boolean | 11.12.0 | Bestimmt, ob das Label mehrzeilig sein kann. Nutzung nur in Spalten empfohlen, da die Höhe des Formcontrols variieren kann. Dadurch kann die Ausrichtung an der Baseline nicht mehr gewährleistet werden. | false |
+| luxOptionMultiline | boolean | 11.13.0 | Mit dieser Property können im Dropdown-Panel mehrzeilige Optionstexte angezeigt werden. | false |
 
 ### @Output
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
@@ -89,7 +91,7 @@ Stellt einen einzelnen Chip dar.
 | luxDisabled | 1.4.16 | Boolean-Flag der definiert ob dieser LuxChip deaktiviert ist oder nicht. Wenn auf true gesetzt, wird das Icon für das Entfernen dieses Chips versteckt. | false |
 | luxRemovable | 1.4.16 | Boolean-Flag der definiert ob dieser LuxChip entfernt werden kann oder nicht. Wenn auf true gesetzt, wird ein Icon mit einem "x"-Symbol dargestellt, welches beim Klick das Remove-Event anstößt. | true |
 | luxSelected | 1.7.15 | Flag, welches bestimmt ob der Chip hervorgehoben dargestellt werden soll. | true |
-| luxLabelLongFormat | boolean | 11.12.0 | Bestimmt, ob das Label mehrzeilig sein kann. Nutzung nur in Spalten empfohlen, da die Höhe des Formcontrols variieren kann. Dadurch kann die Ausrichtung an der Baseline nicht mehr gewährleistet werden. | false |
+
 
 #### @Output
 | Name | Version | Beschreibung | Standard-Wert | 
