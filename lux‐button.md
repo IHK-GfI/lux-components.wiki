@@ -19,7 +19,6 @@
 | luxLabel | string | 1.7.11 | Bestimmt das Label, welches in dieser Component angezeigt werden soll. | undefined |
 | luxColor | 'primary', 'accent', 'warn', '' | 1.7.11 | Diese Property definiert die Farben der Component.  | '' |
 | luxRaised | boolean | 1.7.11 | Gibt an, ob der Button hervorgehoben wird. | undefined |
-| luxStroked | boolean | 11.14.0 | Gibt an, ob der Button eine Outline erhält. | undefined |
 | luxIconName | string | 1.7.11 | Name des Font-Awesome oder Material Icons. | undefined |
 | luxIconShowRight | boolean | 11.8.0 | Gibt an, ob das Icon rechts angezeigt wird. | false |
 | luxTagId | string | 1.7.11 | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests. | undefined |
@@ -118,24 +117,6 @@ Html
   <lux-button luxIconName="fas fa-user" luxColor="warn" [luxRounded]="true" (luxClicked)="onClick('3')"></lux-button>
   <lux-button luxIconName="fas fa-user" luxColor="accent" [luxRounded]="true" (luxClicked)="onClick('3')"></lux-button>
 </div>
-```
-
-### 5. Stroked Buttons
-[[/lux-action/lux-button/assets/StrokeButtonExample.png]]
-
-Ts
-```
-onClick($event) {
-    console.log($event);
-}
-```
-
-Html
-```
-<lux-button [luxStroked]="true" luxLabel="Speichern" luxIconName="fas fa-save" (luxClicked)="onClick('Lorem ohne')"></lux-button>
-<lux-button [luxStroked]="true" luxLabel="Speichern" luxIconName="fas fa-save" (luxClicked)="onClick('Lorem primary')" luxColor="primary"></lux-button>
-<lux-button [luxStroked]="true" luxLabel="Speichern" luxIconName="fas fa-save" (luxClicked)="onClick('Lorem warn')" luxColor="warn"></lux-button>
-<lux-button [luxStroked]="true" luxLabel="Speichern" luxIconName="fas fa-save"(luxClicked)="onClick('Lorem accent')" luxColor="accent"></lux-button>
 ```
 
 ## Zusatzinformationen
