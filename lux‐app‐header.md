@@ -66,6 +66,11 @@ Die Sprachauswahl aus dem LUX-App-Header kann auch als eigenständige Komponente
 | luxOpenLinkBlank | boolean | 1.7.3 | Öffnet den Link (vorausgesetzt es handelt sich um einen Link der nicht innerhalb der Applikation navigiert) in einem neuen Browser-Tab. | true |
 | luxAriaRoleNavigationLabel | string | 10.4.0 | Aria-Label (z.B. für Screenreader) für das Attribute "role" mit dem Wert "navigation". Wenn man den Wert auf '' setzt, wird kein Attribute "role" gesetzt. | 'Anwendungsmenü / Navigation' |
 
+#### @Output
+| Name | Typ | Version | Beschreibung |
+| ---- | --- | ------- | ------------ |
+| luxSideNavExpandedChange | EventEmitter <boolean> | 11.13.0 | Das Event wird ausgelöst, wenn das App-Menü (SideNav links) geöffnet oder geschlossen wird. |
+
 ### LuxSideNavItemComponent
 #### Allgemein
 Komponente, welche einen einzelnen Eintrag in der seitlichen Navigation darstellt. Diese kann ineinander verschachtelt werden und Lux-Divider als visuelle Trennung annehmen.
