@@ -25,6 +25,7 @@
 | luxHidden | boolean | 1.7.17 | Gibt an, ob ein Menüitem ausgeblendet werden soll. | false |
 | luxAriaMenuTriggerLabel | string | 11.0.0 | Arialabel für den Menütriggerbutton. | 'Menü' |
 | luxMenuLabel | string | 11.0.0 | Label für den Menütriggerbutton. Tipp, man kann das Icon mit 'luxMenuIconName=""' ausblenden, damit nur das Label sichtbar ist. | '' |
+| luxMenuTriggerIconShowRight | boolean | 11.14.0 |  | false |
 
 ## Components
 
