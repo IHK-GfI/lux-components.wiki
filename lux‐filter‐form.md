@@ -39,6 +39,7 @@ Filter (zugeklappt):
 | luxButtonDialogLoad | String | 11.2.0 | Farbe ('primary', 'accent', 'warn', 'default') | 'primary' |
 | luxButtonDialogDelete | String | 11.2.0 | Farbe ('primary', 'accent', 'warn', 'default') | 'warn' |
 | luxButtonDialogClose | String | 11.2.0 | Farbe ('primary', 'accent', 'warn', 'default') | 'default' |
+| luxDisableShortcut | boolean | 11.14.0 | Property, die das Tastaturkürzel für das Auslösen des Filters unterdrückt. | 'false' |
 
 ### @Output
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
