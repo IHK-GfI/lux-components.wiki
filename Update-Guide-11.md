@@ -2,6 +2,7 @@ In diesem Update Guide wird beschrieben, wie man die LUX-Components auf eine neu
 
 # Versionen
 
+- [Version 11.14.0](#version-11140)
 - [Version 11.13.0](#version-11130)
 - [Version 11.12.0](#version-11120)
 - [Version 11.11.0](#version-11110)
@@ -18,6 +19,14 @@ In diesem Update Guide wird beschrieben, wie man die LUX-Components auf eine neu
 - [Version 11.1.0](#version-1110)
 - [Version 11.0.1](#version-1101)
 - [Version 11.0.0](#version-1100)
+
+## Version 11.14.0
+
+- LUX-Components-Updater aktualisieren:
+  - `npm update @ihk-gfi/lux-components-update`
+- LUX-Components-Updater ausführen:
+  - `ng generate @ihk-gfi/lux-components-update:update-11.14.0`
+- Fertig!
 
 ## Version 11.13.0
 
