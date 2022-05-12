@@ -2,6 +2,8 @@ In diesem Update Guide wird beschrieben, wie man die LUX-Components auf eine neu
 
 # Versionen
 
+- [Version 11.14.0](#version-11140)
+- [Version 11.13.0](#version-11130)
 - [Version 11.12.0](#version-11120)
 - [Version 11.11.0](#version-11110)
 - [Version 11.10.0](#version-11100)
@@ -17,6 +19,22 @@ In diesem Update Guide wird beschrieben, wie man die LUX-Components auf eine neu
 - [Version 11.1.0](#version-1110)
 - [Version 11.0.1](#version-1101)
 - [Version 11.0.0](#version-1100)
+
+## Version 11.14.0
+
+- LUX-Components-Updater aktualisieren:
+  - `npm update @ihk-gfi/lux-components-update`
+- LUX-Components-Updater ausführen:
+  - `ng generate @ihk-gfi/lux-components-update:update-11.14.0`
+- Fertig!
+
+## Version 11.13.0
+
+- LUX-Components-Updater aktualisieren:
+  - `npm update @ihk-gfi/lux-components-update`
+- LUX-Components-Updater ausführen:
+  - `ng generate @ihk-gfi/lux-components-update:update-11.13.0`
+- Fertig!
 
 ## Version 11.12.0
 
@@ -170,7 +188,7 @@ In diesem Update Guide wird beschrieben, wie man die LUX-Components auf eine neu
 - Falls es weitere Abhängigkeiten im Projekt gibt, sollten diese ebenfalls aktualisiert werden.
 - Einen Smoketest (build-aot, lint und test) ausführen.
   - `npm run smoketest`
-- Bitte prüfen, ob das Flag `generateLuxTagIds` in den Dateien `environment.prod.ts` und `environment.prod.ts` korrekt gesetzt ist. Z.B. wenn es (automatische) Tests gibt, die in einer Produktionsumgebung ausgeführt werden, dann sollte das Flag auf `true` gesetzt werden.
+- Bitte prüfen, ob das Flag `generateLuxTagIds` in den Dateien `environment.ts` und `environment.prod.ts` korrekt gesetzt ist. Z.B. wenn es (automatische) Tests gibt, die in einer Produktionsumgebung ausgeführt werden, dann sollte das Flag auf `true` gesetzt werden.
 - Fertig!
 
 ### Troubleshooting
@@ -246,6 +264,7 @@ In diesem Update Guide wird beschrieben, wie man die LUX-Components auf eine neu
   ```
 
   - Anleitung "How To: I18N-Funktionalität (Internationalisation) verwenden" abarbeiten, wenn man eine mehrsprachige App benötigt. Ansonsten ist man bereits fertig!
+  - Nicht vergessen, auch in den Jenkins-Dateien die Node.js auf 12.x.x zu aktualisieren.
 
 ### Weiterführende Verweise bei Interesse oder Problemen
 
