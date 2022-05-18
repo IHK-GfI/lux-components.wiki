@@ -16,6 +16,21 @@ Bitte zuerst die vollständige Anleitung lesen und erst danach mit dem Update be
 
 Das Update sollte auf einem eigenen Branch durchgeführt werden und nicht direkt auf dem Develop-Branch.
 
+#### Schnittstellenbrechende Änderungen
+
+- IE11 wird nicht länger unterstützt.
+- `luxSelected` der LUX-Table ist jetzt immer ein `Set<any>` und kein Array mehr. Strenggenommen war es bereits an einigen Codestellen ein Set und kein Array. Ab dieser Version ist es einheitlich zum Set geworden.
+- LUX-File-List: Die Property `luxSelectedFilesUseAlwaysArray` wurde entfernt.
+- Die Property `luxIconAlignWithLabel` aus den Komponenten `lux-button` und `lux-icon` wurde entfernt.
+- In der `tsconfig.json` in den LUX-Components wurde der Wert von `strictTemplates` auf `true`gesetzt. Aus diesem Grund wurden die folgenden Typen eingeführt:
+  - LuxActionColorType
+  - LuxBadgeColor
+  - LuxBadgeSize
+  - LuxBadgePosition
+  - LuxChipsOrientation
+  - LuxDatepickerStartViewType
+  - LuxProgressModeType
+
 #### Vor dem Update
 
 1. LUX-Components auf die letzte Version `11.x.x` aktualisieren.
@@ -33,13 +48,22 @@ Das Update sollte auf einem eigenen Branch durchgeführt werden und nicht direkt
 1. LUX-Components-Updater aktualisieren:
 
    `npm install @ihk-gfi/lux-components-update@13 --save-dev`
+
 1. Updater ausführen:
 
    `ng g @ihk-gfi/lux-components-update:update`
-1. Die deutschen Übersetzungen aktualisieren:
+1. Abhängigkeiten aktualisieren:
+
+   `npm install -force`
+
+   Erklärung: Die Angular-Updater installieren immer die aktuellsten Versionen. D.h. wenn eine neue Angular-Version erscheint und der LUX-Components-Updater noch nicht angepasst wurde, dann kommt es dazu, dass der LUX-Components-Updater eine ältere Version installieren möchte. Das scheitert an der `package-lock.json`, weil dort die neueren Versionen bereits festgelegt sind. Aus diesem Grund wird hier die Option `-force` angegeben.
+1. Noch einmal die Abhängigkeiten ohne die Option `-force` aktualisieren, um auszuschließen, dass echte Probleme dadurch die unterdrückt wurden:
+
+   `npm install`
+1. Die deutschen Übersetzungen der LUX-Components im Projekt aktualisieren:
 
    `npm run xi18n`
-1. Die englischen Übersetzungen aktualisieren:
+1. Die englischen Übersetzungen der LUX-Components im Projekt aktualisieren:
 
    `ng g @ihk-gfi/lux-components-update:update-en-messages`
 1. Fertig!
@@ -55,7 +79,8 @@ Das Update sollte auf einem eigenen Branch durchgeführt werden und nicht direkt
 
 #### Troubleshooting
 
-- Aktuell gibt es noch keine bekannten Probleme.
+- Die Meldung `Could not find Angular Material core theme. Most Material...` in der Browser-Console kann ignoriert werden. Das Theme ist ausgelagert, funktioniert aber tadellos. Nur der Checker erkennt das leider nicht und schreibt diese Warnung in die Browser-Console raus.
+- Sollte die Fehlermeldung `Error: PostCSS received undefined instead of CSS string` auftreten, dann gibt es einen leeren Styles-Eintrag (styles: ['']) in einer Komponente (@Component in einer TypeScript-Datei). Einfach danach suchen und löschen.
 
 #### Ergänzung für JAST-Projekte
 
