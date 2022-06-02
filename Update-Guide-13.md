@@ -47,17 +47,17 @@ Das Update sollte auf einem eigenen Branch durchgeführt werden und nicht direkt
    `npx @angular/cli@13 update @angular/core@13 @angular/cli@13 @angular-eslint/schematics@13 @angular/material@13 ngx-build-plus@13 --allow-dirty --force`
 1. LUX-Components-Updater aktualisieren:
 
-   `npm install @ihk-gfi/lux-components-update@13 --save-dev`
+   `npm install @ihk-gfi/lux-components-update@13 --save-dev --force`
 
 1. Updater ausführen:
 
    `ng g @ihk-gfi/lux-components-update:update`
 1. Abhängigkeiten aktualisieren:
 
-   `npm install -force`
+   `npm install --force`
 
-   Erklärung: Die Angular-Updater installieren immer die aktuellsten Versionen. D.h. wenn eine neue Angular-Version erscheint und der LUX-Components-Updater noch nicht angepasst wurde, dann kommt es dazu, dass der LUX-Components-Updater eine ältere Version installieren möchte. Das scheitert an der `package-lock.json`, weil dort die neueren Versionen bereits festgelegt sind. Aus diesem Grund wird hier die Option `-force` angegeben.
-1. Noch einmal die Abhängigkeiten ohne die Option `-force` aktualisieren, um auszuschließen, dass echte Probleme dadurch die unterdrückt wurden:
+   Erklärung: Die Angular-Updater installieren immer die aktuellsten Versionen. D.h. wenn eine neue Angular-Version erscheint und der LUX-Components-Updater noch nicht angepasst wurde, dann kommt es dazu, dass der LUX-Components-Updater eine ältere Version installieren möchte. Das scheitert an der `package-lock.json`, weil dort die neueren Versionen bereits festgelegt sind. Aus diesem Grund wird hier die Option `--force` angegeben.
+1. Noch einmal die Abhängigkeiten ohne die Option `--force` aktualisieren, um auszuschließen, dass echte Probleme dadurch die unterdrückt wurden:
 
    `npm install`
 1. Die deutschen Übersetzungen der LUX-Components im Projekt aktualisieren:
