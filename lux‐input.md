@@ -124,3 +124,76 @@ Html
   <lux-input luxLabel="Beschreibung" luxControlBinding="description" luxHint="Ich bin ein Hinweis!"></lux-input>
 </form>
 ```
+
+### 4. Komplexe Validierung mit Pattern
+
+[[/lux-form/lux-input/assets/example4a.png]]
+
+[[/lux-form/lux-input/assets/example4b.png]]
+
+Dieses Beispiel zeigt, wie man Validatoren kombinieren kann,
+um komplexere Prüfungen umzusetzen. Zusätzlich wird über
+einen individuellen ErrorCallback die Fehlermeldung bei Pattern-Verstößen
+überschrieben.
+
+Ts - Mit Formular
+
+```typescript
+  myGroup: FormGroup;
+
+  constructor(private fb: FormBuilder) {
+    this.myGroup = fb.group({
+      knr: ['', Validators.compose([Validators.pattern(/^[\d]{1,3}$/), Validators.minLength(3), Validators.maxLength(3), Validators.min(100), Validators.max(199)])]
+    });
+  }
+
+  errorCallback = (value, errors) => {
+    // Hier wird nur die Fehlermeldung für das Muster überschrieben.
+    // Für alle anderen Fehler soll die Standardfehlermeldung
+    // verwendet werden (return null). 
+    if (errors.pattern) {
+      return 'Bitte geben Sie eine 3-stellige Kammernummer (z.B. 189) ein';
+    }
+
+    return null;
+  }
+}  
+```
+
+Html - Mit Formular
+
+```html
+<form [formGroup]="myGroup" >
+      <lux-input luxLabel="Knr" luxControlBinding="knr" [luxErrorCallback]="errorCallback" [luxMaxLength]="3"></lux-input>
+</form>
+```
+
+Ts - Ohne Formular
+
+```typescript
+  
+  knr = '';
+
+  validatorFnArr = [Validators.pattern(/^[\d]{1,3}$/), Validators.minLength(3), Validators.maxLength(3), Validators.min(100), Validators.max(199)];
+
+  constructor() {
+  }
+
+  errorCallback = (value, errors) => {
+    // Hier wurde nur die Fehlermeldung für das Muster überschrieben.
+    if (errors.pattern) {
+      return 'Bitte geben Sie eine 3-stellige Kammernummer (z.B. 189) ein';
+    }
+
+    // null bedeutet, dass die Standardfehlermeldung verwendet werden soll.
+    return null;
+  }
+
+}  
+```
+
+Html - Ohne Formular
+
+```html
+<lux-input luxLabel="Knr" luxName="knr" [(luxValue)]="knr" [luxControlValidators]="validatorFnArr" [luxMaxLength]="3" [luxErrorCallback]="errorCallback"></lux-input>
+```
