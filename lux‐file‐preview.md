@@ -2,18 +2,24 @@
 [[/lux-file-preview/lux-file-preview/assets/lux-file-preview2.png]]
 
 - [Overview / API](#overview--api)
+  - [Allgemein](#allgemein)
 - [Classes / Services](#classes--services)
+  - [LuxFilePreviewService](#luxfilepreviewservice)
+  - [LuxFilePreviewRef](#luxfilepreviewref)
+  - [LuxFilePreviewConfig](#luxfilepreviewconfig)
+  - [LuxFilePreviewData](#luxfilepreviewdata)
 - [Beispiel](#beispiel)
 
 ## Overview / API
-Wichtig! Bevor die LuxFilePreview verwendet werden kann, muss das Projekt einmalig angepasst werden.  
+**Wichtig!**
+Bevor die LuxFilePreview verwendet werden kann, muss das Projekt einmalig angepasst werden.  
 
-| Datei | Änderungen | 
+| Datei | Änderungen |
 | ----- | ---------- |
-| Alle application*.yml-Dateien wie z.B.  application.yml, application-dev.yml und application-frei.yml | Anpassung der Content Security Policy (siehe csp:) die "default-src" muss um die Url "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/x.x.xxx/pdf.worker.min.js" ergänzt werden. die "font-src" muss um "'self' data:" ergänzt werden. Bitte die einfachen Anführungszeichen beachten. die "worker-src" muss um "'self' blob:" ergänzt werden.  die "img-src" muss um "blob:" ergänzt werden. die  connect-src" muss um "blob:" ergänzt werden.  |
-| angular.json | In dem Abschnitt "assets" muss die folgende Zeile ergänzt werden.  { "glob": "**/*", "input": "./node_modules/pdfjs-dist/cmaps/", "output": "./assets/cmaps" } |
-| package.json | In dem Abschnitt "dependencies" muss der "ng2-pdf-viewer": "x.x.x" ergänzt werden.  "npm install" nicht vergessen! |
-| app.module.ts | In dem Abschnitt "imports" muss das LuxFilePreviewModule ergänzt werden.  In dem Abschnitt "entryComponents" muss die LuxFilePreviewComponent ergänzt werden.  |
+| package.json | Im Abschnitt "dependencies" müssen die Abhängigkeiten `"ng2-pdf-viewer": "x.x.x"` und `"pdfjs-dist": "x.x.x"` ergänzt werden. Es müssen dieselben Versionen verwendet werden, welche auch von den LUX-Components im eigenen Projekt verwendet werden. <br><br>D.h. die entsprechenden Versionen können der Datei "package.json" der zum Projekt passenden LUX-Componentsversion (siehe [Releases](https://github.com/IHK-GfI/lux-components/releases) _-> Asstes -> Source code (zip) -> "package.json"_) entnommen werden. <br> `npm install` im Anschluss nicht vergessen! |
+| angular.json | Im Abschnitt "assets" müssen die Zeilen `{"glob":"pdf.worker.min.js","input":"./node_modules/ng2-pdf-viewer/node_modules/pdfjs-dist/build","output":"./assets/pdf"}` und `{"glob":"**/*","input":"./node_modules/pdfjs-dist/cmaps/","output":"./assets/cmaps"}` ergänzt werden. |
+| app.module.ts | Im Abschnitt "imports" muss das LuxFilePreviewModule ergänzt werden. <br><br> Im Konstruktor oder in der Methode "ngDoBootstrap" muss der Assets-Ordner "assets/pdf" (siehe oben) verlinkt werden. Dazu muss die Zeile `(window as any).pdfWorkerSrc = '/assets/pdf/pdf.worker.min.js';` ergänzt werden. Alternativ zur lokalen Worker-Auslieferung, kann auch eine externe URL als `pdfWorkerSrc` angegeben werden. In diesem Fall muss der Worker auch nicht in den lokalen Assets-Ordner kopiert werden. Jedoch muss die externe URL in der CSP ergänzt werden, da ansonsten das Laden des Workers verhindert wird. <br><br>Im Abschnitt "entryComponents" muss die LuxFilePreviewComponent ergänzt werden. <br> **Ab Version 13.0.0 entfällt dieser Teil, da die Angabe der "entryComponent" obsolet geworden ist.** |
+| Gilt nur für JAST-Projekte: <br><br> Alle application*.yml-Dateien wie z.B. application.yml, application-dev.yml und application-frei.yml | Anpassung der Content Security Policy (siehe csp:) Die `font-src` muss um `'self' data:` ergänzt werden. Bitte die einfachen Anführungszeichen beachten. Die `worker-src` muss um `'self' blob:` ergänzt werden. Die `img-src` muss um `blob:` ergänzt werden. Die `connect-src` muss um `blob:` ergänzt werden. |
 
 ### Allgemein
 | Name          | Version | Beschreibung         |
