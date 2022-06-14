@@ -41,9 +41,10 @@
 
 ### @Output
 
-| Name | Typ | Version | Beschreibung | Standard-Wert |
-| ---- | --- | ------- | ------------ | ------------- |
-| luxSelectedChange | EventEmitter <Set<any>> | 1.7.1 | Wird von Multiselect-Tabellen emittet und enthält ein Array mit allen selektierten Einträgen, die diese Tabelle aktuell besitzt. |  |
+| Name | Typ | Version | Beschreibung |
+| ---- | --- | ------- | ------------ |
+| luxSelectedChange | EventEmitter <Set<any>> | 1.7.1 | Wird von Multiselect-Tabellen emittet und enthält ein Set mit allen selektierten Einträgen, die diese Tabelle aktuell besitzt. |
+| luxSelectedAsArrayChange | EventEmitter <any[]> | 13.1.0 | Wird von Multiselect-Tabellen emittet und enthält ein Array mit allen selektierten Einträgen, die diese Tabelle aktuell besitzt. |
 
 ### @ViewChild
 

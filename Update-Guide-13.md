@@ -19,7 +19,7 @@ Das Update sollte auf einem eigenen Branch durchgeführt werden und nicht direkt
 #### Schnittstellenbrechende Änderungen
 
 - IE11 wird nicht länger unterstützt.
-- `luxSelected` der LUX-Table ist jetzt immer ein `Set<any>` und kein Array mehr. Strenggenommen war es bereits an einigen Codestellen ein Set und kein Array. Ab dieser Version ist es einheitlich zum Set geworden.
+- `luxSelected` der LUX-Table ist jetzt immer ein `Set<any>` und kein `any[]` mehr, da im Strict-Modus die Typen vom Getter, Setter und Outputevent identisch sein müssen. Ab dieser Version ist es daher einheitlich zum Set geworden. Sollte man weiterhin ein Array nutzen wollen, kann das Outputevent `luxSelectedAsArrayChange` verwendet werden.
 - LUX-File-List: Die Property `luxSelectedFilesUseAlwaysArray` wurde entfernt.
 - Die Property `luxIconAlignWithLabel` aus den Komponenten `lux-button` und `lux-icon` wurde entfernt.
 - In der `tsconfig.json` in den LUX-Components wurde der Wert von `strictTemplates` auf `true`gesetzt. Aus diesem Grund wurden die folgenden Typen eingeführt:
