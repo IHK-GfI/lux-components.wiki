@@ -17,6 +17,7 @@
   - [1. Simple Chips](#1-simple-chips)
   - [2. Chipgroup mit Eingabefeld](#2-chipgroup-mit-eingabefeld)
   - [3. Chips mit Autocomplete](#3-chips-mit-autocomplete)
+  - [4. Chips im Formular](#4-chips-im-formular)
 
 ## Overview / API
 ### Allgemein
@@ -40,9 +41,13 @@ Ober-Komponente der LuxChips. Kann einzelne LuxChip- oder auch die LuxChipGroup-
 | luxPlaceholder | string | 11.12.0 | Text der als Platzhalter, solange kein anderer Wert eingetragen ist, dargestellt wird. | '' |
 | luxLabelLongFormat | boolean | 11.12.0 | Bestimmt, ob das Label mehrzeilig sein kann. Nutzung nur in Spalten empfohlen, da die Höhe des Formcontrols variieren kann. Dadurch kann die Ausrichtung an der Baseline nicht mehr gewährleistet werden. | false |
 | luxOptionMultiline | boolean | 11.13.0 | Mit dieser Property können im Dropdown-Panel mehrzeilige Optionstexte angezeigt werden. | false |
+| luxStrict | boolean | 13.1.0 | Gibt an, ob nur Chips ausgewählt werden dürfen, die Teil der Optionen sind (siehe `luxAutocompleteOptions`). Doppelte Einträge sind ebenfalls nicht erlaubt. | false |
+| luxControlBinding | string | 13.1.0 | Das Controlbinding (z.B. countries) verbindet das Formularelement mit einem Wert aus dem Modell. (!) Diese Eigenschaft kann nur verwendet werden, wenn das Element innerhalb eines Formulars verwendet wird. | undefined |
+| luxControlValidators | ValidatorFn, ValidatorFn[] | 13.1.0 | Validator-Funktion oder ein Array von Validator-Funktionen, die für diese Component hereingereicht werden können. Diese werden nur für nicht-ReactiveForms-Components angewendet und sollen so eine Validierung für "normale" Komponenten ermöglichen. | undefined |
+| luxRequired | boolean | 13.1.0 | Bestimmt ob die Component ein Pflichtfeld ist oder nicht. | false |
 
 ### @Output
-| Name | Typ | Version | Beschreibung | Standard-Wert | 
+| Name | Typ | Version | Beschreibung | Standard-Wert |
 | ---- | --- | ------- | ------------ | ------------- |
 | luxChipAdded | EventEmitter<string> | 1.4.16 | Output-Event welches ausgelöst wird, wenn keine spezielle LuxChipGroup für neue Chip-Einträge festgelegt ist. |  |
 
@@ -181,4 +186,41 @@ Html
         {{ chip }}
     </lux-chip>
 </lux-chips>
+```
+
+### 4. Chips im Formular
+
+[[/lux-form/lux-chips/assets/example4.png]]
+
+Ts
+
+```typescript
+form: FormGroup;
+autocompleteOptions = ['Belgien', 'Deutschland', 'Frankreich', 'Ukraine', 'USA'];
+
+ngOnInit() {
+    this.form = new FormGroup({
+      countries: new FormControl(null, Validators.required)
+    });
+  }
+```
+
+Html
+
+```html
+<ng-container [formGroup]="form">
+  <lux-chips
+    luxInputLabel="Länder"
+    luxControlBinding="countries"
+    [luxStrict]="true"
+    [luxInputAllowed]="true"
+    [luxAutocompleteOptions]="autocompleteOptions"
+    [luxNewChipGroup]="chipGroupForm">
+    <lux-chip-group
+      [luxRemovable]="true"
+      [luxDisabled]="false"
+      #chipGroupForm>
+    </lux-chip-group>
+  </lux-chips>
+</ng-container>
 ```
