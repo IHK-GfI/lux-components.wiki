@@ -1,8 +1,15 @@
 [[/lux-layout/lux-app-footer/assets/lux-app-footer.png]]
 
 - [Overview / API](#overview--api)
+  - [Allgemein](#allgemein)
+  - [@Input](#input)
+  - [@ViewChild](#viewchild)
 - [Services](#services)
+  - [LuxAppFooterButtonService](#luxappfooterbuttonservice)
+  - [LuxAppFooterLinkService](#luxappfooterlinkservice)
 - [Classes / Interfaces](#classes--interfaces)
+  - [LuxAppFooterButtonInfo](#luxappfooterbuttoninfo)
+  - [LuxAppFooterLinkInfo](#luxappfooterlinkinfo)
 - [Beispiel](#beispiel)
 - [Zusatzinformationen](#zusatzinformationen)
 
@@ -76,6 +83,7 @@ Die Klasse bietet über die statische Methode generateInfo(data: ILuxAppFooterBu
 | alwaysVisible | boolean | Unabhängig von allen Faktoren diesen Eintrag anzeigen. | false | Ja |
 | onClick | Function(that: ILuxAppFooterButtonInfo) | Ab Version 1.7.10. Callback-Funktion, die beim Klick auf den Button aufgerufen wird. Beim Eintragen sollte ein Binding gegen die aufrufende Component stattfinden, um im Callback die this-Referenz zu behalten.  | (that: ILuxAppFooterButtonInfo) => {} | Ja |
 | tooltip | string | 10.3.0 | Tooltip für das Element. Der Tooltip wird aber nur angezeigt, wenn das Element als Button außerhalb des Menüs dargestellt wird.  | '' |
+| prio | number | 13.1.0 | Über die Priorität kann die Anzeigereihenfolge beeinflusst werden. | 0 |
 
 ### LuxAppFooterLinkInfo
 Links können über den LuxAppFooterLinkService hinzugefügt und behandelt. Ein Beispiel ist in dem Blueprint zu sehen. Der Link-Service nimmt Objekte der Klasse LuxAppFooterLinkInfo (implementiert das Interface ILuxAppFooterLinkInfo) entgegen und generiert aus jedem einzelnen Objekt einen Link, der zu einer Seite der Webanwendung führt. Ist das Browserfenster klein, so werden ab einer gewissen Breite nur noch die Links gezeigt, die das alwaysVisible Flag gesetzt haben.
