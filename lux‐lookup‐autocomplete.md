@@ -1,9 +1,20 @@
 [[/lux-lookup/lux-lookup-autocomplete/assets/lux-lookup-autocomplete.png]]
 
 - [Overview / API](#overview--api)
+  - [Allgemein](#allgemein)
+  - [@Input](#input)
+  - [@Output](#output)
 - [Services](#services)
+  - [LuxLookupService](#luxlookupservice)
+  - [LuxLookupHandlerService](#luxlookuphandlerservice)
 - [Classes / Interfaces](#classes--interfaces)
+  - [LuxLookupTableEntry](#luxlookuptableentry)
+  - [LuxLookupParameters](#luxlookupparameters)
+  - [LuxFieldValues](#luxfieldvalues)
+  - [LuxBehandlungsOptionenUngueltige](#luxbehandlungsoptionenungueltige)
 - [Beispiele](#beispiele)
+  - [1. Simple Lookup-Autocomplete](#1-simple-lookup-autocomplete)
+  - [2. Custom Styling](#2-custom-styling)
 
 ## Overview / API
 ### Allgemein
@@ -44,6 +55,7 @@
 | luxBlur | EventEmitter <FocusEvent> | 1.5.16 | Event welches beim Fokusverlust des Elements ausgelöst wird und ein Objekt vom Typ FocusEvent weitergibt. Unterschied zu luxFocusOut (LUX-FORM-COMPONENT-BASE) ist der, dass dieses Event nur ausgegeben wird wenn das Element selbst den Fokus verliert und Kindelemente nicht betrachtet werden. |  |
 | luxFocus | EventEmitter <FocusEvent> | 1.5.16 | Event welches beim Fokussieren des Elements ausgelöst wird und ein Objekt vom Typ FocusEvent weitergibt. Unterschied zu luxFocusIn (LUX-FORM-COMPONENT-BASE) ist der, dass dieses Event nur ausgegeben wird wenn das Element selbst den Fokus erhält und Kindelemente nicht betrachtet werden. |  |
 | luxDataLoaded | EventEmitter <boolean> | 1.5.14 | Output-Emitter, welcher mitteilt wenn Daten geladen wurden (true) oder ein Fehler aufgetreten ist (false). |  |
+| luxDataLoadedAsArray | EventEmitter <LuxLookupTableEntry[]> | 13.2.0 | Output-Emitter, welcher mitteilt wenn Daten geladen wurden. |  |
 | luxValueChange | EventEmitter <LuxLookupTableEntry, LuxLookupTableEntry[]> | 1.5.14 | Output-Emitter, der bei neuen Werten der Komponente ein Event ausgibt. |  |
 | luxFocusIn | EventEmitter <FocusEvent> | 1.5.16 | Event welches beim Fokussieren des Elements ausgelöst wird und ein Objekt vom Typ FocusEvent weitergibt. |  |
 | luxFocusOut | EventEmitter <FocusEvent> | 1.5.16 | Event welches beim Fokusverlust des Elements ausgelöst wird und ein Objekt vom Typ FocusEvent weitergibt. |  |
