@@ -17,14 +17,17 @@
   - [2. Custom Styling](#2-custom-styling)
 
 ## Overview / API
+
 ### Allgemein
+
 | Name          | Version | Beschreibung            |
 | ------------- | ------- | ----------------------- |
 | import        |         | LuxLookupModule         |
 | selector      | 1.5.14  | lux-lookup-autocomplete |
 
 ### @Input
-| Name | Typ | Version | Beschreibung | Standard-Wert | 
+
+| Name | Typ | Version | Beschreibung | Standard-Wert |
 | ---- | --- | ------- | ------------ | ------------- |
 | luxDebounceTime | number | 1.5.14 | Definiert, wie lange die Verzögerung dauert bis die Werte nach dem eingegebenen Wert gefiltert werden | 250 |
 | luxMaximumDisplayed | number | 1.5.14 | Definiert, wie viele Elemente maximal in der Selection-Box dargestellt werden. Wenn mehr Elemente gefunden wurden als hier angegeben, wird eine Box eingeblendet die dem User mitteilt, das weitere Daten durch Anpassen des Suchbegriffs dargestellt werden können. | 50 |
@@ -33,11 +36,11 @@
 | luxRenderProp | string | Function | 1.5.14 | Enthält die Property, welche für die Darstellung einzelnen Schlüsseltabelleneinträge genutzt wird. Wahlweise kann hier auch eine Funktion mitgegeben werden, welche als Parameter ein Objekt vom Typ LuxLookupTableEntry enthält und einen String als Rückgabewert besitzt. |
 | luxBehandlungUngueltige | LuxBehandlungsOptionenUngueltige | 1.5.14 | Bestimmt wie mit ungültigen Einträgen umgegangen wird. Kann dabei folgende Werte beinhalten: LuxBehandlungsOptionenUngueltige.ausgrauen = Deaktiviert die ungültigen Einträge LuxBehandlungsOptionenUngueltige.ausblenden = Blendet die ungültigen Einträge aus LuxBehandlungsOptionenUngueltige.anzeigen = Zeigt die ungültigen Einträge an | ausgrauen |
 | luxParameters | LuxLookupParameters | 1.5.14 | Beinhaltet die Parameter, welche für den Request Richtung Lookup-Service verwendet werden. Hier können die anzuzeigenden Felder, zu filternde Keys sowie die Option ob Schlüsselwerte mit führenden Nullen (raw) geholt werden, eingestellt werden.  | undefined |
-| luxCustomStyles | Object | 1.5.14 | Enthält optional ein Objekt, welches Styles für die Darstellung der einzelnen Schlüsseltabelleneinträgen enthält. 
+| luxCustomStyles | Object | 1.5.14 | Enthält optional ein Objekt, welches Styles für die Darstellung der einzelnen Schlüsseltabelleneinträgen enthält.
 | luxCustomInvalidStyles | Object | 1.5.14 | Enthält optional ein Objekt, welches Styles für die Darstellung von invaliden Schlüsseltabelleneinträgen enthält. Voraussetzung dafür ist allerdings, das die Behandlung der ungültigen Einträge auf "anzeigen" gesetzt ist.  |
 | luxValue | LuxLookupTableEntry, LuxLookupTableEntry[] | 1.5.14 | Beinhaltet den aktuellen Wert der Komponente, es ist ein Two-Way-Binding möglich. | undefined |
 | luxRequired | boolean | 1.5.0 | Bestimmt ob die Component ein Pflichtfeld ist oder nicht. | false |
-| luxControlBinding | string | 1.5.0 | Das Controlbinding (z.B. firstname) verbindet das Formularelement mit einem Wert aus dem Modell. (!) Diese Eigenschaft kann nur verwendet werden, wenn das Element innerhalb eines Formulars verwendet wird. | undefined |
+| luxControlBinding | string | 1.5.0 | Das Controlbinding (z.B. firstname) verbindet das Formularelement mit einem Wert aus dem Modell. (!) Diese Eigenschaft kann nur verwendet werden, wenn das Element innerhalb eines Formulars verwendet wird. | undefined |
 | luxErrorMessage | string | 1.5.0 | Fehlertext, wenn das Formularelement nicht valide ist. Der Fehlertext ersetzt den Hinweistext, wenn es einen gibt. Ersetzt den luxErrorCallback, wenn gesetzt. | undefined |
 | luxDisabled | boolean | 1.5.0 | Bestimmt ob die Component deaktiviert ist oder nicht. Durch den Event-Emitter "luxDisabledChange" ist ein Two-Way-Binding möglich. | false |
 | luxReadonly | boolean | 1.5.16 | Bestimmt ob sich das Feld im reinen Lese-Zustand befindet (ähnlich wie disabled, aber ohne die Auswirkungen auf Forms und andere visuelle Darstellung). | false |
@@ -50,38 +53,44 @@
 | luxOptionMultiline | boolean | 11.13.0 | Mit dieser Property können im Dropdown-Panel mehrzeilige Optionstexte angezeigt werden. | false |
 
 ### @Output
-| Name | Typ | Version | Beschreibung | Standard-Wert | 
+
+| Name | Typ | Version | Beschreibung | Standard-Wert |
 | ---- | --- | ------- | ------------ | ------------- |
-| luxBlur | EventEmitter <FocusEvent> | 1.5.16 | Event welches beim Fokusverlust des Elements ausgelöst wird und ein Objekt vom Typ FocusEvent weitergibt. Unterschied zu luxFocusOut (LUX-FORM-COMPONENT-BASE) ist der, dass dieses Event nur ausgegeben wird wenn das Element selbst den Fokus verliert und Kindelemente nicht betrachtet werden. |  |
-| luxFocus | EventEmitter <FocusEvent> | 1.5.16 | Event welches beim Fokussieren des Elements ausgelöst wird und ein Objekt vom Typ FocusEvent weitergibt. Unterschied zu luxFocusIn (LUX-FORM-COMPONENT-BASE) ist der, dass dieses Event nur ausgegeben wird wenn das Element selbst den Fokus erhält und Kindelemente nicht betrachtet werden. |  |
-| luxDataLoaded | EventEmitter <boolean> | 1.5.14 | Output-Emitter, welcher mitteilt wenn Daten geladen wurden (true) oder ein Fehler aufgetreten ist (false). |  |
-| luxDataLoadedAsArray | EventEmitter <LuxLookupTableEntry[]> | 13.2.0 | Output-Emitter, welcher mitteilt wenn Daten geladen wurden. |  |
-| luxValueChange | EventEmitter <LuxLookupTableEntry, LuxLookupTableEntry[]> | 1.5.14 | Output-Emitter, der bei neuen Werten der Komponente ein Event ausgibt. |  |
-| luxFocusIn | EventEmitter <FocusEvent> | 1.5.16 | Event welches beim Fokussieren des Elements ausgelöst wird und ein Objekt vom Typ FocusEvent weitergibt. |  |
-| luxFocusOut | EventEmitter <FocusEvent> | 1.5.16 | Event welches beim Fokusverlust des Elements ausgelöst wird und ein Objekt vom Typ FocusEvent weitergibt. |  |
-| luxDisabledChange | EventEmitter <boolean> | 1.7.21 | Event welches beim Disablen des Elements ausgelöst wird. |  |
+| luxBlur | EventEmitter \<FocusEvent\> | 1.5.16 | Event welches beim Fokusverlust des Elements ausgelöst wird und ein Objekt vom Typ FocusEvent weitergibt. Unterschied zu luxFocusOut (LUX-FORM-COMPONENT-BASE) ist der, dass dieses Event nur ausgegeben wird wenn das Element selbst den Fokus verliert und Kindelemente nicht betrachtet werden. |  |
+| luxFocus | EventEmitter \<FocusEvent\> | 1.5.16 | Event welches beim Fokussieren des Elements ausgelöst wird und ein Objekt vom Typ FocusEvent weitergibt. Unterschied zu luxFocusIn (LUX-FORM-COMPONENT-BASE) ist der, dass dieses Event nur ausgegeben wird wenn das Element selbst den Fokus erhält und Kindelemente nicht betrachtet werden. |  |
+| luxDataLoaded | EventEmitter \<boolean\> | 1.5.14 | Output-Emitter, welcher mitteilt wenn Daten geladen wurden (true) oder ein Fehler aufgetreten ist (false). |  |
+| luxDataLoadedAsArray | EventEmitter \<LuxLookupTableEntry[]\> | 13.2.0 | Output-Emitter, welcher mitteilt wenn Daten geladen wurden. |  |
+| luxValueChange | EventEmitter \<LuxLookupTableEntry, LuxLookupTableEntry[]\> | 1.5.14 | Output-Emitter, der bei neuen Werten der Komponente ein Event ausgibt. |  |
+| luxFocusIn | EventEmitter \<FocusEvent\> | 1.5.16 | Event welches beim Fokussieren des Elements ausgelöst wird und ein Objekt vom Typ FocusEvent weitergibt. |  |
+| luxFocusOut | EventEmitter \<FocusEvent\> | 1.5.16 | Event welches beim Fokusverlust des Elements ausgelöst wird und ein Objekt vom Typ FocusEvent weitergibt. |  |
+| luxDisabledChange | EventEmitter \<boolean\> | 1.7.21 | Event welches beim Disablen des Elements ausgelöst wird. |  |
 
 ## Services
+
 ### LuxLookupService
+
 Der LuxLookupService dient den LuxLookupComponents dazu, auf die Lookup-Service Instanz der Backend-Seite zuzugreifen.
 
-| Funktion | Typ | Beschreibung | 
+| Funktion | Typ | Beschreibung |
 | -------- | --- | ------------ |
 | getLookupTable(tableNo: string, parameters: LuxLookupParameters) | Observable <LuxLookupTableEntry[]> | Ruft die gleichnamige Schnittstelle des Lookup-Services auf und gibt anschließend Elemente mit den den Parametern entsprechenden Feldern wieder. |
 | getTableEntries(tableNo: string, parameters: LuxLookupParameters) | Observable <LuxLookupTableEntry[]> | Ruft die gleichnamige Schnittstelle des Lookup-Services auf, filtert dabei nach den in den Parametern mitgegebenen "keys" und gibt anschließend die Elemente wieder. Die Funktionalität ist prinzipiell dieselbe wie bei getLookupTable, nur das hier eine Filterung nach "keys" stattfindet. |
 
 ### LuxLookupHandlerService
+
 Der LuxLookupHandlerService dient der aufrufenden Komponente dazu, das Laden von Schlüsseltabelleninformationen auszulösen.
 
-| Funktion | Typ | Beschreibung | 
+| Funktion | Typ | Beschreibung |
 | -------- | --- | ------------ |
 | reloadData(lookupId: string) | void | Triggert das Laden von Schlüsseltabellendaten für eine LookupComponent, vorausgesetzt, die richtige lookupId wird mitgegeben. |
 
 ## Classes / Interfaces
+
 ### LuxLookupTableEntry
+
 Klasse, die einen einzelnen Eintrag aus einer Schlüsseltabelle kennzeichnet.
 
-| Name | Typ | Beschreibung | Optional | 
+| Name | Typ | Beschreibung | Optional |
 | ---- | --- | ------------ | -------- |
 | key | string | Der einzigartige Schlüssel dieses einzelnen Eintrags. | nein |
 | gueltigkeitBis | string, number | Der Timestamp, bis zu dem dieser Eintrag gültig ist. | ja |
@@ -91,9 +100,10 @@ Klasse, die einen einzelnen Eintrag aus einer Schlüsseltabelle kennzeichnet.
 | langText2 | string | Der zweite lange Text dieses Eintrags. | ja |
 
 ### LuxLookupParameters
+
 Klasse, die benutzt wird, um die Abfrage an den Lookup-Service im Backend zu modifizieren.
 
-| Name | Typ | Beschreibung | Optional | 
+| Name | Typ | Beschreibung | Optional |
 | ---- | --- | ------------ | -------- |
 | knr | number | Eine 3-stellige Kammernummer (z.B. 101). | nein |
 | keys | any[] | Array mit den fachlichen Schlüssel der gewünschten Tabelleneinträge. | ja |
@@ -101,9 +111,10 @@ Klasse, die benutzt wird, um die Abfrage an den Lookup-Service im Backend zu mod
 | raw | boolean | Schaltet das Normalisieren der zurückgegebenen Keys ein und aus (0012345 -> 12345) | ja |
 
 ### LuxFieldValues
+
 Definiert welche Werte als "fields" übertragen werden können.
 
-| Name | 
+| Name |
 | ---- |
 | kurz |
 | lang1 |
@@ -112,9 +123,10 @@ Definiert welche Werte als "fields" übertragen werden können.
 | gueltig_bis |
 
 ### LuxBehandlungsOptionenUngueltige
+
 Definiert welche Optionen es gibt, um ungültige Einträge zu behandeln.
 
-| Name | 
+| Name |
 | ---- |
 | anzeigen |
 | ausgrauen |
@@ -123,10 +135,12 @@ Definiert welche Optionen es gibt, um ungültige Einträge zu behandeln.
 ## Beispiele
 
 ### 1. Simple Lookup-Autocomplete
+
 [[/lux-lookup/lux-lookup-autocomplete/assets/example1.png]]
 
 Ts
-```
+
+```typescript
 // Einrichten der API-Route für den Lookup-Service in der Konfiguration
 const myConfiguration: LuxComponentsConfigParameters = {
   lookupServiceUrl: '/lookup/'
@@ -151,7 +165,8 @@ const myConfiguration: LuxComponentsConfigParameters = {
 ```
 
 Ts
-```
+
+```typescript
 selected: LuxLookupTableEntry = undefined;
 /** Einstellungen für die Component vornehmen **/
  
@@ -177,17 +192,20 @@ reloadData() {
 ```
 
 Html
-```
+
+```htmö
 <lux-lookup-autocomplete luxLabel="Beispiel" luxRenderProp="kurzText" [luxParameters]="parameters" [luxBehandlungUngueltige]="behandlungUngueltige"
                          luxTableNo="1032" luxHint="Ich bin ein Hint" (luxValueChange)="selected = $event" luxLookupId="beispiel">
 </lux-lookup-autocomplete>
 ```
 
 ### 2. Custom Styling
+
 [[/lux-lookup/lux-lookup-autocomplete/assets/example2.png]]
 
 Ts
-```
+
+```typescript
 // Einrichten der API-Route für den Lookup-Service in der Konfiguration
 const myConfiguration: LuxComponentsConfigParameters = {
   lookupServiceUrl: '/lookup/'
@@ -212,7 +230,8 @@ const myConfiguration: LuxComponentsConfigParameters = {
 ```
 
 Ts
-```
+
+```typescript
 selected: LuxLookupTableEntry = undefined;
 /** Einstellungen für die Component vornehmen **/
  
@@ -245,7 +264,8 @@ customRenderFn(entry: LuxLookupTableEntry) {
 ```
 
 Html
-```
+
+```html
 <lux-lookup-autocomplete luxLabel="Beispiel" luxPlaceholder="Placeholder" [luxParameters]="parameters" [luxBehandlungUngueltige]="behandlungUngueltige"
                          luxTableNo="1032" luxHint="Ich bin ein Hint" (luxValueChange)="selected = $event" luxLookupId="beispiel"
                          [luxRenderProp]="customRenderFn" [luxCustomStyles]="customValidStyles" [luxCustomInvalidStyles]="customInvalidStyles">
