@@ -1,62 +1,83 @@
+# LUX-Button
+
 [[/lux-action/lux-button/assets/lux-button.png]]
 
-- [Overview / API](#overview--api)
+- [LUX-Button](#lux-button)
+  - [Overview / API](#overview--api)
+    - [Allgemein](#allgemein)
+    - [@Input](#input)
+    - [@Output](#output)
 - [Styleguide](#styleguide)
-- [Beispiele](#beispiele)
-- [Zusatzinformationen](#zusatzinformationen)
+  - [Beispiele](#beispiele)
+    - [1. Normale Buttons](#1-normale-buttons)
+    - [2. Raised Buttons](#2-raised-buttons)
+    - [3. Buttons mit Icons](#3-buttons-mit-icons)
+    - [4. Runde Buttons](#4-runde-buttons)
+  - [Zusatzinformationen](#zusatzinformationen)
+    - [Konfigurationsoptionen](#konfigurationsoptionen)
 
 ## Overview / API
+
 ### Allgemein
-| Name          | Version | Beschreibung     |
-| ------------- | ------- | ---------------- |
-| import        |         | LuxActionModule  |
-| selector      | 1.4.19  | lux-button       |
+
+| Name     | Beschreibung    |
+| -------- | --------------- |
+| import   | LuxActionModule |
+| selector | lux-button      |
 
 ### @Input
-| Name | Typ | Version | Beschreibung | Standard-Wert | 
-| ---- | --- | ------- | ------------ | ------------- |
-| luxType | string | 1.5.12 | Bestimmt den Typ des Buttons, das bestimmt ob in einem ReactiveForm der jeweilige "submit" oder "reset" bzw. kein Form-Event ausgestoßen wird ("button"). Mögliche Werte: "submit", "reset", "button" (Standard-Wert) | 'button' |
-| luxLabel | string | 1.7.11 | Bestimmt das Label, welches in dieser Component angezeigt werden soll. | undefined |
-| luxColor | 'primary', 'accent', 'warn', '' | 1.7.11 | Diese Property definiert die Farben der Component.  | '' |
-| luxRaised | boolean | 1.7.11 | Gibt an, ob der Button hervorgehoben wird. | undefined |
-| luxIconName | string | 1.7.11 | Name des Font-Awesome oder Material Icons. | undefined |
-| luxIconShowRight | boolean | 11.8.0 | Gibt an, ob das Icon rechts angezeigt wird. | false |
-| luxTagId | string | 1.7.11 | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests. | undefined |
-| luxDisabled | boolean | 1.7.11 | Gibt an, ob das Element deaktiviert ist. | undefined |
-| luxRounded | boolean | 1.7.11 | Gibt an, ob ein runder Button verwendet werden soll. | undefined |
-| luxIconAlignWithLabel | boolean | 1.7.11 | Entfernt die vertikale Zentrierung des Icons, so dass es mit dem Label ausgerichtet ist. | undefined |
-| luxThrottleTime | number | 11.0.0 | Verhindert, dass ein Button mehrfach hinter einander ausgelöst wird. Über diese Property kann mann den Standardwert aus der [Config - buttonConfiguration](config#buttonConfiguration) überschreiben. | 600 |
+
+| Name                  | Typ                             | Beschreibung                                                                                                                                                                                          |
+| --------------------- | ------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| luxType               | 'button' \| 'reset' \| 'submit' | Bestimmt den Typ des Buttons, das bestimmt ob in einem ReactiveForm der jeweilige "submit" oder "reset" bzw. kein Form-Event ausgestoßen wird ("button"). Mögliche Werte: "submit", "reset", "button" |
+| luxLabel              | string                          | Bestimmt das Label, welches in dieser Component angezeigt werden soll.                                                                                                                                |
+| luxColor              | LuxThemePalette                 | Diese Property definiert die Farben der Component.                                                                                                                                                    |
+| luxRaised             | boolean                         | Gibt an, ob der Button hervorgehoben wird.                                                                                                                                                            |
+| luxIconName           | string                          | Name des Font-Awesome oder Material Icons.                                                                                                                                                            |
+| luxIconShowRight      | boolean                         | Gibt an, ob das Icon rechts angezeigt wird.                                                                                                                                                           |
+| luxTagId              | string                          | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests.                                                                                                                             |
+| luxDisabled           | boolean                         | Gibt an, ob das Element deaktiviert ist.                                                                                                                                                              |
+| luxRounded            | boolean                         | Gibt an, ob ein runder Button verwendet werden soll.                                                                                                                                                  |
+| luxIconAlignWithLabel | boolean                         | Entfernt die vertikale Zentrierung des Icons, so dass es mit dem Label ausgerichtet ist.                                                                                                              |
+| luxThrottleTime       | number                          | Verhindert, dass ein Button mehrfach hinter einander ausgelöst wird. Über diese Property kann mann den Standardwert aus der [Config - buttonConfiguration](config#buttonConfiguration) überschreiben. |
 
 ### @Output
-| Name | Typ | Version | Beschreibung | Standard-Wert | 
-| ---- | --- | ------- | ------------ | ------------- |
-| luxClicked | EventEmitter <any> | 1.5.16 | Event welches beim Klick auf den primären Button ausgelöst wird und einen Clicked-Event als Parameter enthält. |  |
-| luxAuxClicked | EventEmitter <any> | 11.3.0 | Event welches beim Klick auf einen anderen Mausbutton als dem primären Mausbutton ausgelöst wird und einen Clicked-Event als Parameter enthält. |  |
+
+| Name          | Typ                    | Beschreibung                                                                                                                                    |
+| ------------- | ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| luxClicked    | EventEmitter \<Event\> | Event welches beim Klick auf den primären Button ausgelöst wird und einen Clicked-Event als Parameter enthält.                                  |
+| luxAuxClicked | EventEmitter \<Event\> | Event welches beim Klick auf einen anderen Mausbutton als dem primären Mausbutton ausgelöst wird und einen Clicked-Event als Parameter enthält. |
 
 # Styleguide
+
 Grundlegende Regeln zum Umgang mit buttons sind:
-* Der erste Buchstabe der Buttonbeschriftung wird immer groß geschrieben. Danach folgen Kleinbuchstaben.
-* Lange Buttonbezeichnungen sind unschön und verursachen in der mobilen Darstellung Probleme. Daher soll die Buttonbezeichnung 25 Zeichen nicht überschreiten.
-* Da es schwierig ist für alle Anwendungsfälle passende Richtlinien zur Button-Benennung festzulegen, soll darauf geachtet werden, dass Buttonbezeichnungen möglichst kurz und verständlich gehalten werden. Z.B. "Übersicht" anstatt "Zur Übersicht Abfragen".
-* Die Beschriftung für sonstige Buttons soll maximal aus zwei Wörtern bestehen und der Struktur 'Nomen' + 'Verb' folgen. Z.B. "Artikel löschen". Wobei das 'Nomen' als optional zu betrachten ist und nur Verwendung findet, wenn es dem Sachzusammenhang dienlich ist. Ist dies nicht der Fall, wird als Buttonbeschriftung nur "Löschen" verwendet.
-* Die Reihenfolge (und Beschriftung) für Standard-Buttons soll wie folgt eingehalten werden. "Speichern" -> rechts und "Abbrechen" -> links.
-* Buttons sollen nicht im "freien Raum" hängen, sondern immer z.B. in einer Card bzw. dem Action-Bereich angesiedelt sein.
-* Aufgrund der Reduzierung der Mauswege im Rahmen der UX und der Barrierefreiheit sollen Buttons unten links angeordnet sein.
-* _Die Art der Buttons muss noch definiert werden..._
+
+- Der erste Buchstabe der Buttonbeschriftung wird immer groß geschrieben. Danach folgen Kleinbuchstaben.
+- Lange Buttonbezeichnungen sind unschön und verursachen in der mobilen Darstellung Probleme. Daher soll die Buttonbezeichnung 25 Zeichen nicht überschreiten.
+- Da es schwierig ist für alle Anwendungsfälle passende Richtlinien zur Button-Benennung festzulegen, soll darauf geachtet werden, dass Buttonbezeichnungen möglichst kurz und verständlich gehalten werden. Z.B. "Übersicht" anstatt "Zur Übersicht Abfragen".
+- Die Beschriftung für sonstige Buttons soll maximal aus zwei Wörtern bestehen und der Struktur 'Nomen' + 'Verb' folgen. Z.B. "Artikel löschen". Wobei das 'Nomen' als optional zu betrachten ist und nur Verwendung findet, wenn es dem Sachzusammenhang dienlich ist. Ist dies nicht der Fall, wird als Buttonbeschriftung nur "Löschen" verwendet.
+- Die Reihenfolge (und Beschriftung) für Standard-Buttons soll wie folgt eingehalten werden. "Speichern" -> rechts und "Abbrechen" -> links.
+- Buttons sollen nicht im "freien Raum" hängen, sondern immer z.B. in einer Card bzw. dem Action-Bereich angesiedelt sein.
+- Aufgrund der Reduzierung der Mauswege im Rahmen der UX und der Barrierefreiheit sollen Buttons unten links angeordnet sein.
+- _Die Art der Buttons muss noch definiert werden..._
 
 ## Beispiele
+
 ### 1. Normale Buttons
+
 [[/lux-action/lux-button/assets/example1.png]]
 
 Ts
-```
-onClick($event) {
-    console.log($event);
+
+```typescript
+onClick(label: string) {
+  console.log(label);
 }
 ```
 
 Html
-```
+
+```html
 <lux-button [luxRaised]="false" luxLabel="Lorem ohne" (luxClicked)="onClick('Lorem ohne')"></lux-button>
 <lux-button [luxRaised]="false" luxLabel="Lorem primary" (luxClicked)="onClick('Lorem primary')" luxColor="primary"></lux-button>
 <lux-button [luxRaised]="false" luxLabel="Lorem warn" (luxClicked)="onClick('Lorem warn')" luxColor="warn"></lux-button>
@@ -64,17 +85,20 @@ Html
 ```
 
 ### 2. Raised Buttons
+
 [[/lux-action/lux-button/assets/example2.png]]
 
 Ts
-```
-onClick($event) {
-    console.log($event);
+
+```typescript
+onClick(label: string) {
+  console.log(label);
 }
 ```
 
 Html
-```
+
+```html
 <lux-button [luxRaised]="true" luxLabel="Lorem ohne" (luxClicked)="onClick('Lorem ohne')"></lux-button>
 <lux-button [luxRaised]="true" luxLabel="Lorem primary" (luxClicked)="onClick('Lorem primary')" luxColor="primary"></lux-button>
 <lux-button [luxRaised]="true" luxLabel="Lorem warn" (luxClicked)="onClick('Lorem warn')" luxColor="warn"></lux-button>
@@ -82,17 +106,20 @@ Html
 ```
 
 ### 3. Buttons mit Icons
+
 [[/lux-action/lux-button/assets/example3.png]]
 
 Ts
-```
-onClick($event) {
-    console.log($event);
+
+```typescript
+onClick(label: string) {
+  console.log(label);
 }
 ```
 
 Html
-```
+
+```html
 <lux-button luxIconName="fas fa-save" [luxRaised]="true" luxLabel="Lorem ohne" (luxClicked)="onClick('Lorem ohne')"></lux-button>
 <lux-button luxIconName="fas fa-save" [luxRaised]="true" luxLabel="Lorem primary" luxColor="primary" (luxClicked)="onClick('Lorem primary')"></lux-button>
 <lux-button luxIconName="fas fa-save" [luxRaised]="true" luxLabel="Lorem warn" luxColor="warn" (luxClicked)="onClick('Lorem warn')"></lux-button>
@@ -100,17 +127,20 @@ Html
 ```
 
 ### 4. Runde Buttons
+
 [[/lux-action/lux-button/assets/example4.png]]
 
 Ts
-```
-onClick($event) {
-    console.log($event);
+
+```typescript
+onClick(label: string) {
+  console.log(label);
 }
 ```
 
 Html
-```
+
+```html
 <div fxLayout="row" fxLayoutGap="10px">
   <lux-button luxIconName="fas fa-user" [luxRounded]="true" (luxClicked)="onClick('1')"></lux-button>
   <lux-button luxIconName="fas fa-user" luxColor="primary" [luxRounded]="true" (luxClicked)="onClick('2')"></lux-button>
@@ -122,6 +152,7 @@ Html
 ## Zusatzinformationen
 
 ### Konfigurationsoptionen
+
 Durch Nutzung der [LUX-Components-Config](config) kann für diese Component bestimmt werden, dass der Text immer in Großbuchstaben ausgegeben wird. 
 Will man die LuxButtons als Ausnahmen für die Ausgabe in Großbuchstaben hinzufügen, muss der Selektor "lux-button" dem Config-Module übergeben werden.
 

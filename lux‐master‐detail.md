@@ -1,102 +1,134 @@
+# LUX-Master-Detail
+
 [[/lux-layout/lux-master-detail/assets/lux-master-detail.png]]
 
-- [Overview / API](#overview--api)
-- [Components](#components)
-- [Beispiel](#beispiel)
-- [Zusatzinformationen](#zusatzinformationen)
+- [LUX-Master-Detail](#lux-master-detail)
+  - [Overview / API](#overview--api)
+    - [Allgemein](#allgemein)
+    - [@Input](#input)
+    - [@Output](#output)
+  - [Components](#components)
+    - [LuxMasterViewComponent](#luxmasterviewcomponent)
+    - [LuxMasterSimpleComponent](#luxmastersimplecomponent)
+      - [Allgemein](#allgemein-1)
+      - [@Input](#input-1)
+      - [ng-template-Bezeichner](#ng-template-bezeichner)
+    - [LuxMasterHeaderComponent](#luxmasterheadercomponent)
+    - [LuxMasterHeaderContentComponent](#luxmasterheadercontentcomponent)
+    - [LuxMasterFooterComponent](#luxmasterfootercomponent)
+    - [LuxDetailViewComponent](#luxdetailviewcomponent)
+  - [Beispiel](#beispiel)
+  - [Zusatzinformationen](#zusatzinformationen)
 
 ## Overview / API
+
 ### Allgemein
-| Name          | Version | Beschreibung      |
-| ------------- | ------- | ----------------- |
-| import        |         | LuxLayoutModule   |
-| selector      | 1.2.9   | lux-master-detail |
+
+| Name     | Beschreibung      |
+| -------- | ----------------- |
+| import   | LuxLayoutModule   |
+| selector | lux-master-detail |
 
 ### @Input
-| Name | Typ | Version | Beschreibung | Standard-Wert | 
-| ---- | --- | ------- | ------------ | ------------- |
-| luxEmptyIconMaster | string | 1.2.9 | Name des Icons welches genutzt wird, wenn kein Master-Element selektiert ist. | 'fa fa-hand-spock-o fa-5x' |
-| luxEmptyIconMasterSize | string | 1.4.9 | Größe des Icons, welches bei leerer Master-Liste angezeigt wird (reicht von 1x bis 5x). | '5x' |
-| luxEmptyLabelMaster | string | 1.2.9 | Label welches dargestellt werden soll, wenn kein Master-Element selektiert ist. | 'Keine Daten!' |
-| luxEmptyIconDetail | string | 1.2.9 | Name des Icons welches genutzt wird, wenn kein Detail-Element selektiert ist. | 'fa fa-hand-spock-o' |
-| luxEmptyIconDetailSize | string | 1.4.9 | Größe des Icons, welches bei leerem Detail-Element angezeigt wird (reicht von 1x bis 5x). | '5x' |
-| luxEmptyLabelDetail | string | 1.2.9 | Label welches dargestellt werden soll, wenn kein Detail-Element selektiert ist. | 'Keine Daten!' |
-| luxCompareWith | Function | 1.5.16 | Funktion, welche zwei Objekte entgegen nimmt und von der Komponente zum Vergleich auf Gleichheit der einzelnen Master-Einträge verwendet wird. Löst den luxCompareParameterName ab. | (o1, o2) => o1 === o2 |
-| luxSelectedDetail | any | 1.2.9 | Enthält das aktuell selektierte Element aus der Master-Liste. Kann mithilfe von Two-Way-Binding von außen definiert werden. | undefined |
-| luxMasterList | Array<any> | 1.2.9 | Enthält die aktuelle Master-Liste. | [ ] |
-| luxMasterSpinnerDelay | number | 1.4.13 | Die Zeitverzögerung in ms bis der Spinner angezeigt wird. | 2000 |
-| luxMasterIsLoading | boolean | 1.4.13 | Boolean-Flag der bestimmt, ob der Spinner angezeigt wird. Beim Setzen auf "true" wird die Verzögerung durch luxMasterSpinnerDelay berücksichtigt. | false |
-| luxTagIdMaster | string | 1.4.20 | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests. |  |
-| luxTagIdDetail | string | 1.4.20 | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests. |  |
-| luxTitleLineBreak | boolean | 1.4.22 | Boolean-Flag der bestimmt, ob die Titel und Untertitel in der Masteransicht überschreiten der Breite mit "..." verkürzt oder mit Umbrüchen angezeigt werden. | false |
+
+| Name                   | Typ          | Beschreibung                                                                                                                                                                        |
+| ---------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| luxEmptyIconMaster     | string       | Name des Icons welches genutzt wird, wenn kein Master-Element selektiert ist.                                                                                                       |
+| luxEmptyIconMasterSize | string       | Größe des Icons, welches bei leerer Master-Liste angezeigt wird (reicht von 1x bis 5x).                                                                                             |
+| luxEmptyLabelMaster    | string       | Label welches dargestellt werden soll, wenn kein Master-Element selektiert ist.                                                                                                     |
+| luxEmptyIconDetail     | string       | Name des Icons welches genutzt wird, wenn kein Detail-Element selektiert ist.                                                                                                       |
+| luxEmptyIconDetailSize | string       | Größe des Icons, welches bei leerem Detail-Element angezeigt wird (reicht von 1x bis 5x).                                                                                           |
+| luxEmptyLabelDetail    | string       | Label welches dargestellt werden soll, wenn kein Detail-Element selektiert ist.                                                                                                     |
+| luxCompareWith         | Function     | Funktion, welche zwei Objekte entgegen nimmt und von der Komponente zum Vergleich auf Gleichheit der einzelnen Master-Einträge verwendet wird. Löst den luxCompareParameterName ab. |
+| luxSelectedDetail      | \<T \| null> | Enthält das aktuell selektierte Element aus der Master-Liste. Kann mithilfe von Two-Way-Binding von außen definiert werden.                                                         |
+| luxMasterList          | []\<any>     | Enthält die aktuelle Master-Liste.                                                                                                                                                  |
+| luxMasterSpinnerDelay  | number       | Die Zeitverzögerung in ms bis der Spinner angezeigt wird.                                                                                                                           |
+| luxMasterIsLoading     | boolean      | Boolean-Flag der bestimmt, ob der Spinner angezeigt wird. Beim Setzen auf "true" wird die Verzögerung durch luxMasterSpinnerDelay berücksichtigt.                                   |
+| luxTagIdMaster         | string       | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests.                                                                                                           |
+| luxTagIdDetail         | string       | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests.                                                                                                           |
+| luxTitleLineBreak      | boolean      | Boolean-Flag der bestimmt, ob die Titel und Untertitel in der Masteransicht überschreiten der Breite mit "..." verkürzt oder mit Umbrüchen angezeigt werden.                        |
 
 ### @Output
-| Name | Typ | Version | Beschreibung | Standard-Wert | 
-| ---- | --- | ------- | ------------ | ------------- |
-| luxSelectedDetailChange | EventEmitter | 1.5.16 | Output-Emitter der das Two-Way-Binding von luxSelectedDetail ermöglicht. | - |
-| luxScrolled | EventEmitter | 1.2.9 | Output-Emitter der das Scroll-Event des Infinite-Scrolls auf der Master-Liste weitergibt. Wenn kein Infinite-Scrolling gewünscht ist, kann dieses Event einfach ignoriert werden, entsprechend sollte die Master-Liste direkt alle gewünschten Daten enthalten oder anderweitig befüllt werden. | - |
+
+| Name                    | Typ                       | Beschreibung                                                                                                                                                                                                                                                                                    |
+| ----------------------- | ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| luxSelectedDetailChange | EventEmitter \<T \| null> | Output-Emitter der das Two-Way-Binding von luxSelectedDetail ermöglicht.                                                                                                                                                                                                                        |
+| luxScrolled             | EventEmitter \<void>      | Output-Emitter der das Scroll-Event des Infinite-Scrolls auf der Master-Liste weitergibt. Wenn kein Infinite-Scrolling gewünscht ist, kann dieses Event einfach ignoriert werden, entsprechend sollte die Master-Liste direkt alle gewünschten Daten enthalten oder anderweitig befüllt werden. |
 
 ## Components
+
 ### LuxMasterViewComponent
+
 Kapselnde Komponente für die Masterliste, kann eine LuxMasterSimpleComponent oder ein frei auswählbares Listenelement.
 
-| Name          | Version | Beschreibung     |
-| ------------- | ------- | ---------------- |
-| selector      | 1.2.9   | lux-master-view  |
+| Name     | Beschreibung    |
+| -------- | --------------- |
+| selector | lux-master-view |
 
 ### LuxMasterSimpleComponent
+
 Komponente die dem Nutzer das Erstellen von Masterlisten vereinfachen soll.
 Wird von LuxMasterDetailComponent genutzt um die Liste zu generieren. Erwartet ein ng-template zur Generierung.
 
 #### Allgemein
-| Name          | Version | Beschreibung      |
-| ------------- | ------- | ----------------- |
-| selector      | 1.2.9   | lux-master-simple |
+
+| Name     | Beschreibung      |
+| -------- | ----------------- |
+| selector | lux-master-simple |
 
 #### @Input
-| Name | Typ | Version | Beschreibung | Standard-Wert | 
-| ---- | --- | ------- | ------------ | ------------- | 
-| luxTitleProp | string | 1.2.9 | Name des Attributs der Master-Elemente, welches als Titel angezeigt werden soll. Kann auch auf Attribute von Unterelemente zeigen, beginnend bei dem ersten Unterobjekt (z.B. "base.title"). | undefined | 
-| luxSubTitleProp | string | 1.2.9 | Name des Attributs der Master-Elemente, welches als Untertitel angezeigt werden soll. Kann auch auf Attribute von Unterelemente zeigen, beginnend bei dem ersten Unterobjekt (z.B. "base.subtitle"). | undefined | 
+
+| Name            | Typ    | Beschreibung                                                                                                                                                                                         |
+| --------------- | ------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| luxTitleProp    | string | Name des Attributs der Master-Elemente, welches als Titel angezeigt werden soll. Kann auch auf Attribute von Unterelemente zeigen, beginnend bei dem ersten Unterobjekt (z.B. "base.title").         |
+| luxSubTitleProp | string | Name des Attributs der Master-Elemente, welches als Untertitel angezeigt werden soll. Kann auch auf Attribute von Unterelemente zeigen, beginnend bei dem ersten Unterobjekt (z.B. "base.subtitle"). |
 
 #### ng-template-Bezeichner
-| luxSimpleIcon |  | 1.2.9 | Name des NG-Templates welches das Aussehen des Icon-Objekts definiert (<ng-template #luxSimpleIcon>...</ng-template> | undefined | 
-| luxSimpleContent |  | 1.2.9 | Name des NG-Templates welches das Aussehen des Content-Objekts definiert (<ng-template #luxSimpleContent>...</ng-template> | undefined |
+
+| Templatename     | Beschreibung                                                                                                                |
+| ---------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| luxSimpleIcon    | Name des NG-Templates welches das Aussehen des Icon-Objekts definiert (\<ng-template #luxSimpleIcon>...</ng-template>       |
+| luxSimpleContent | Name des NG-Templates welches das Aussehen des Content-Objekts definiert (\<ng-template #luxSimpleContent>...</ng-template> |
 
 ### LuxMasterHeaderComponent
+
 (Optionale) Komponente die oberhalb der Masterliste einen frei befüllbaren Header-Bereich einräumt.
 
-| Name          | Version | Beschreibung       |
-| ------------- | ------- | ------------------ |
-| selector      | 1.2.9   | lux-master-header  |
+| Name     | Bescheibung       |
+| -------- | ----------------- |
+| selector | lux-master-header |
 
 ### LuxMasterHeaderContentComponent
+
 Diese Komponente ermöglicht es, in dem LuxMasterHeaderComponent einen Content zuzuweisen.
 
-| Name          | Version | Beschreibung               |
-| ------------- | ------- | -------------------------- |
-| selector      | 1.2.9   | lux-master-header-content  |
+| Name     | Beschreibung              |
+| -------- | ------------------------- |
+| selector | lux-master-header-content |
 
 ### LuxMasterFooterComponent
+
 (Optionale) Komponente die unterhalb der Masterliste einen frei befüllbaren Footer-Bereich einräumt.
 
-| Name          | Version | Beschreibung               |
-| ------------- | ------- | -------------------------- |
-| selector      | 1.2.9   | lux-master-footer          |
+| Name     | Beschreibung      |
+| -------- | ----------------- |
+| selector | lux-master-footer |
 
 ### LuxDetailViewComponent
+
 Komponente die zur Generierung der jeweiligen Detail-Ansicht genutzt wird. Erwartet ein ng-template.
 
-| Name          | Version | Beschreibung               |
-| ------------- | ------- | -------------------------- |
-| selector      | 1.2.9   | lux-detail-view            |
+| Name     | Beschreibung    |
+| -------- | --------------- |
+| selector | lux-detail-view |
 
 ## Beispiel
 
 [[/lux-layout/lux-master-detail/assets/example1.gif]]
 
 Ts
-```
+
+```typescript
 masterItems: any[] = [];
 masterIsLoading = true;
 masterSelected: any;
@@ -139,7 +171,8 @@ fillList() {
 ```
 
 Html
-```
+
+```html
 <div fxFill>
   <lux-master-detail fxFill [luxMasterSpinnerDelay]="500" luxEmptyIconDetail="fas fa-pen" luxEmptyIconMaster="fas fa-pen"
                      luxEmptyLabelDetail="Kein Detail selektiert!" [luxMasterIsLoading]="masterIsLoading"
@@ -181,6 +214,7 @@ Html
 ```
 
 ## Zusatzinformationen
+
 Die Master-Detail Komponente erlaubt das Erstellen einer kombinierten Ansicht, die aus einer Auflistung von Elementen auf der einen und einer frei definierbaren Detail-Ansicht auf anderen Seite besteht.
 
 Es wird davon ausgegangen, dass die Master-Liste die vollständigen Elemente enthält, welche dann ausführlich in der Detail-Ansicht dargestellt werden. Für das evtl. anfallende nachträgliche "Befüllen" eines Listen-

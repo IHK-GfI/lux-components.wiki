@@ -1,28 +1,40 @@
+# LUX-Divider
+
 [[/lux-layout/lux-divider/assets/lux-divider.png]]
 
-- [Overview / API](#overview--api)
-- [Beispiele](#beispiele)
+- [LUX-Divider](#lux-divider)
+  - [Overview / API](#overview--api)
+    - [Allgemein](#allgemein)
+    - [@Input](#input)
+  - [Beispiele](#beispiele)
+    - [1. Horizontal Divider](#1-horizontal-divider)
+    - [2. Vertical Divider](#2-vertical-divider)
 
 ## Overview / API
+
 ### Allgemein
-| Name          | Version | Beschreibung     |
-| ------------- | ------- | ---------------- |
-| import        |         | LuxLayoutModule  |
-| selector      | 1.5.6   | lux-divider      |
+
+| Name     | Beschreibung    |
+| -------- | --------------- |
+| import   | LuxLayoutModule |
+| selector | lux-divider     |
 
 ### @Input
-| Name | Typ | Version | Beschreibung | Standard-Wert | 
-| ---- | --- | ------- | ------------ | ------------- |
-| luxInset | boolean | 1.5.6 | Bestimmt ob der Divider über die komplette Breite der aktuellen Komponente geht oder nur mit einem leichten Versatz. | false |
-| luxVertical | boolean | 1.5.6 | Bestimmt ob der Divider vertikal oder horizontal dargestellt wird. | false |
+
+| Name        | Typ     | Beschreibung                                                                                                         |
+| ----------- | ------- | -------------------------------------------------------------------------------------------------------------------- |
+| luxInset    | boolean | Bestimmt ob der Divider über die komplette Breite der aktuellen Komponente geht oder nur mit einem leichten Versatz. |
+| luxVertical | boolean | Bestimmt ob der Divider vertikal oder horizontal dargestellt wird.                                                   |
 
 ## Beispiele
 
 ### 1. Horizontal Divider
+
 [[/lux-layout/lux-divider/assets/example1.png]]
 
 Html
-```
+
+```html
 <div fxLayout="column">
     <p>
       Lorem ipsum
@@ -35,10 +47,12 @@ Html
 ```
 
 ### 2. Vertical Divider
+
 [[/lux-layout/lux-divider/assets/example2.png]]
 
 Html
-```
+
+```html
 <div fxLayout="row">
     <p>
       Lorem ipsum

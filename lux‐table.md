@@ -1,56 +1,85 @@
+# LUX-Table
+
 [[/lux-common/lux-table/assets/lux-table.png]]
 
-- [Overview / API](#overview--api)
-- [Components](#components)
-- [Beispiele](#beispiele)
-- [Zusatzinformationen](#zusatzinformationen)
+- [LUX-Table](#lux-table)
+  - [Overview / API](#overview--api)
+    - [Allgemein](#allgemein)
+    - [@Input](#input)
+    - [@Output](#output)
+    - [@ViewChild](#viewchild)
+  - [Components](#components)
+    - [LuxTableColumnComponent](#luxtablecolumncomponent)
+      - [Allgemein](#allgemein-1)
+      - [@Input](#input-1)
+    - [LuxTableColumnHeaderComponent](#luxtablecolumnheadercomponent)
+      - [Allgemein](#allgemein-2)
+      - [ng-content](#ng-content)
+    - [LuxTableColumnContentComponent](#luxtablecolumncontentcomponent)
+      - [Allgemein](#allgemein-3)
+      - [ng-content](#ng-content-1)
+    - [LuxTableColumnContentComponent](#luxtablecolumncontentcomponent-1)
+      - [Allgemein](#allgemein-4)
+      - [ng-content](#ng-content-2)
+  - [Beispiele](#beispiele)
+    - [1. Simple Table](#1-simple-table)
+    - [2. Filter](#2-filter)
+    - [3. Pagination](#3-pagination)
+    - [4. Sortable](#4-sortable)
+    - [5. Filter, Pagination, Sortierung und angepassten Spaltenbreiten](#5-filter-pagination-sortierung-und-angepassten-spaltenbreiten)
+    - [6. Custom CSS](#6-custom-css)
+    - [7. Async Data](#7-async-data)
+    - [8. Multiselect mit deaktivierten Checkboxen](#8-multiselect-mit-deaktivierten-checkboxen)
+    - [9. Responsive](#9-responsive)
+  - [Zusatzinformationen](#zusatzinformationen)
+    - [Allgemein](#allgemein-5)
 
 ## Overview / API
 
 ### Allgemein
 
-| Name          | Version | Beschreibung     |
-| ------------- | ------- | ---------------- |
-| import        |         | LuxCommonModule  |
-| selector      | 1.5.6   | lux-table        |
+| Name     | Beschreibung    |
+| -------- | --------------- |
+| import   | LuxCommonModule |
+| selector | lux-table       |
 
 ### @Input
 
-| Name | Typ | Version | Beschreibung | Standard-Wert |
-| ---- | --- | ------- | ------------ | ------------- |
-| luxData | any[] | 1.5.6 | Enthält das Array mit den Datensätzen, welche in dieser Tabelle dargestellt werden sollen. Wird von der Komponente zu einem Objekt vom Typ MatTableDataSource umgewandelt. Ab der Version 1.5.9 reagiert die Tabelle auch auf Veränderungen an luxData. | [ ] |
-| luxHttpDAO | ILuxTableHttpDao | 1.5.11 | Alternative zu luxData, welche den asynchronen Abruf von Daten pro Page ermöglicht. Sollte die Funktion loadData(conf: { page: number, pageSize: number, filter?: string, sort?: string, order?: string}: Observable<{totalCount: number, items: any[]}> Das DAO kann das Interface ILuxTableHttpDao implementieren und die Funktion loadData den Rückgabetyp Observable<ILuxTableHttpDaoStructure> besitzen. | undefined |
-| luxColWidthsPercent | number[] | 1.5.6 | Enthält ein Array mit Größenangaben in Prozent für die einzelnen Spalten in der Tabelle. | [ ] |
-| luxShowFilter | boolean | 1.5.6 | Bestimmt ob das Input-Feld für Filtereingaben dargestellt werden soll oder nicht. Der Filter berücksichtigt alle in der Tabelle bekannten Inhalte und Kopfzeilen. | false |
-| luxFilterText | string | 1.5.6 | Bestimmt den Text der als Platzhalter im Filter-Input angezeigt wird. | 'Filter' |
-| luxShowPagination | boolean | 1.5.6 | Bestimmt ob eine Pagination unterhalb der Tabelle angezeigt werden soll oder nicht. Die Pagination erfolgt aktuell noch komplett client-seitig. | false |
-| luxPageSize | number | 1.5.6 | Bestimmt die Anzahl an Einträgen, die pro Pagination-Page für die Tabelle angezeigt werden. | 10 |
-| luxPageSizeOptions | number[] | 1.5.6 | Enthält das Array mit den vom Anwender auswählbaren Page-Sizes. | [5, 10, 25, 50] |
-| luxClasses | ICustomCSSConfig / ICustomCSSConfig[] | 1.5.11 | Enthält ein (optionales) Array mit Objekten vom Typ ICustomCSSConfig, welche eine CSS-Klasse als String sowie eine Funktion mit einer Bedingung beinhalten. (Siehe Beispiel 6) | [ ] |
-| luxMinWidthPx | number | 1.7.1 | Bestimmt die Minimalbreite der Tabelle in PX, Voraussetzung dafür ist, das luxCalculateProportions den Wert "true" besitzt. | -1 |
-| luxAutoPaginate | boolean | 1.7.1 | Bestimmt ob die Tabelle automatisch nach 100 Elementen die clientseitige Pagination aktiviert, um so die Ladezeiten zu verbessern und die Belastung durch das Rendern vieler Elemente zu verringern. | true |
-| luxMultiSelect | boolean | 1.7.1 | Bestimmt ob es sich bei dieser Tabelle um eine Multiselect-Tabelle handelt. Wenn ja, erhält jede Zeile eine Checkbox zum Auswählen des jeweiligen Eintrags sowie eine Checkbox zur Auswahl aller Elemente. Die Filterung wird bei luxMultiSelect-Tabellen automatisch aktiviert. Neue Selektionen werden vom EventEmitter luxSelectedChange publik gemacht. | false |
-| luxMultiSelectOnlyCheckboxClick | boolean | 11.4.0 | Dieses Flag steuert, ob auch ein Klick auf die Zeile die Checkbox aktiviert oder ausschließlich ein Klick auf die Checkbox selbst. Dies kann nützlich sein, wenn die Tabelle auch Formularelemente (z.B. Textfelder) enthält, dann wird nicht bei einem Klick in das Textfeld auch die Checkbox aktiviert. <br><br> Erfordert `luxMultiSelect = true`. | false |
-| luxMultiSelectDisabledProperty | string | 11.12.0 | Ein Name für eine Boolean-Property. Der Wert dieser Property eines jeden Zeilenelements bestimmt, ob die zugehörige Checkbox deaktiviert ist. <br><br> Erfordert `luxMultiSelect = true`. | undefined |
-| luxHideBorders | boolean | 1.7.1 | Ermöglicht es, die Borders dieser Tabelle auszublenden. Ansonsten wird die Tabelle wie gehabt aufgebaut und dargestellt. | false |
-| luxSelected | Set<any> | 1.7.8 | Ermöglicht es, programmatisch die selektierten Elemente in dieser Tabelle zu setzen. Voraussetzung dafür ist allerdings, dass das Feld luxMultiSelect den Wert true besitzt. | leeres Set |
-| luxCompareWith | Function | 1.7.8 | Wird von der Tabelle benutzt, um über luxSelected hereingereichte Werte mit den Werten aus der Tabelle zu vergleichen. Kann dazu benutzt werden, Objekte mit identischem Aufbau aber unterschiedlicher Referenz (z.B. weil sie vom Backend gekommen sind) zu vergleichen. Standardmäßig werden nur die Objektreferenzen miteinander verglichen. | (o1, o2) => o1 === o2 |
-| luxPickValue | Function | 1.7.8 | Kann dazu benutzt werden, spezielle Werte aus jedem Objekt der Tabelle zu lesen und für den Vergleich für die Selektion zu nutzen. Standardmäßig wird das Objekt selbst wieder zurückgegeben. | (o) => o |
-| luxPagerDisabled | boolean | 11.4.0 | Gibt an, ob der Pager deaktiviert ist. | false |
-| luxPagerTooltip | string | 11.4.0 | Tooltipp  | '' |
+| Name                            | Typ                                   | Beschreibung                                                                                                                                                                                                                                                                                                                                                                                                    |
+| ------------------------------- | ------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| luxData                         | any[]                                 | Enthält das Array mit den Datensätzen, welche in dieser Tabelle dargestellt werden sollen. Wird von der Komponente zu einem Objekt vom Typ MatTableDataSource umgewandelt. Ab der Version 1.5.9 reagiert die Tabelle auch auf Veränderungen an luxData.                                                                                                                                                         |
+| luxHttpDAO                      | ILuxTableHttpDao                      | Alternative zu luxData, welche den asynchronen Abruf von Daten pro Page ermöglicht. Sollte die Funktion loadData(conf: { page: number, pageSize: number, filter?: string, sort?: string, order?: string}: Observable<{totalCount: number, items: any[]}> Das DAO kann das Interface ILuxTableHttpDao implementieren und die Funktion loadData den Rückgabetyp Observable \<ILuxTableHttpDaoStructure> besitzen. |
+| luxColWidthsPercent             | number[]                              | Enthält ein Array mit Größenangaben in Prozent für die einzelnen Spalten in der Tabelle.                                                                                                                                                                                                                                                                                                                        |
+| luxShowFilter                   | boolean                               | Bestimmt ob das Input-Feld für Filtereingaben dargestellt werden soll oder nicht. Der Filter berücksichtigt alle in der Tabelle bekannten Inhalte und Kopfzeilen.                                                                                                                                                                                                                                               |
+| luxFilterText                   | string                                | Bestimmt den Text der als Platzhalter im Filter-Input angezeigt wird.                                                                                                                                                                                                                                                                                                                                           |
+| luxShowPagination               | boolean                               | Bestimmt ob eine Pagination unterhalb der Tabelle angezeigt werden soll oder nicht. Die Pagination erfolgt aktuell noch komplett client-seitig.                                                                                                                                                                                                                                                                 |
+| luxPageSize                     | number                                | Bestimmt die Anzahl an Einträgen, die pro Pagination-Page für die Tabelle angezeigt werden.                                                                                                                                                                                                                                                                                                                     |
+| luxPageSizeOptions              | number[]                              | Enthält das Array mit den vom Anwender auswählbaren Page-Sizes.                                                                                                                                                                                                                                                                                                                                                 |
+| luxClasses                      | ICustomCSSConfig / ICustomCSSConfig[] | Enthält ein (optionales) Array mit Objekten vom Typ ICustomCSSConfig, welche eine CSS-Klasse als String sowie eine Funktion mit einer Bedingung beinhalten. (Siehe Beispiel 6)                                                                                                                                                                                                                                  |
+| luxMinWidthPx                   | number                                | Bestimmt die Minimalbreite der Tabelle in PX, Voraussetzung dafür ist, das luxCalculateProportions den Wert "true" besitzt.                                                                                                                                                                                                                                                                                     |
+| luxAutoPaginate                 | boolean                               | Bestimmt ob die Tabelle automatisch nach 100 Elementen die clientseitige Pagination aktiviert, um so die Ladezeiten zu verbessern und die Belastung durch das Rendern vieler Elemente zu verringern.                                                                                                                                                                                                            |
+| luxMultiSelect                  | boolean                               | Bestimmt ob es sich bei dieser Tabelle um eine Multiselect-Tabelle handelt. Wenn ja, erhält jede Zeile eine Checkbox zum Auswählen des jeweiligen Eintrags sowie eine Checkbox zur Auswahl aller Elemente. Die Filterung wird bei luxMultiSelect-Tabellen automatisch aktiviert. Neue Selektionen werden vom EventEmitter luxSelectedChange publik gemacht.                                                     |
+| luxMultiSelectOnlyCheckboxClick | boolean                               | Dieses Flag steuert, ob auch ein Klick auf die Zeile die Checkbox aktiviert oder ausschließlich ein Klick auf die Checkbox selbst. Dies kann nützlich sein, wenn die Tabelle auch Formularelemente (z.B. Textfelder) enthält, dann wird nicht bei einem Klick in das Textfeld auch die Checkbox aktiviert. <br><br> Erfordert `luxMultiSelect = true`.                                                          |
+| luxMultiSelectDisabledProperty  | string                                | Ein Name für eine Boolean-Property. Der Wert dieser Property eines jeden Zeilenelements bestimmt, ob die zugehörige Checkbox deaktiviert ist. <br><br> Erfordert `luxMultiSelect = true`.                                                                                                                                                                                                                       |
+| luxHideBorders                  | boolean                               | Ermöglicht es, die Borders dieser Tabelle auszublenden. Ansonsten wird die Tabelle wie gehabt aufgebaut und dargestellt.                                                                                                                                                                                                                                                                                        |
+| luxSelected                     | Set \<T = any>                        | Ermöglicht es, programmatisch die selektierten Elemente in dieser Tabelle zu setzen. Voraussetzung dafür ist allerdings, dass das Feld luxMultiSelect den Wert true besitzt.                                                                                                                                                                                                                                    |
+| luxCompareWith                  | Function                              | Wird von der Tabelle benutzt, um über luxSelected hereingereichte Werte mit den Werten aus der Tabelle zu vergleichen. Kann dazu benutzt werden, Objekte mit identischem Aufbau aber unterschiedlicher Referenz (z.B. weil sie vom Backend gekommen sind) zu vergleichen. Standardmäßig werden nur die Objektreferenzen miteinander verglichen.                                                                 |
+| luxPickValue                    | Function                              | Kann dazu benutzt werden, spezielle Werte aus jedem Objekt der Tabelle zu lesen und für den Vergleich für die Selektion zu nutzen. Standardmäßig wird das Objekt selbst wieder zurückgegeben.                                                                                                                                                                                                                   |
+| luxPagerDisabled                | boolean                               | Gibt an, ob der Pager deaktiviert ist.                                                                                                                                                                                                                                                                                                                                                                          |
+| luxPagerTooltip                 | string                                | Tooltipp                                                                                                                                                                                                                                                                                                                                                                                                        |
 
 ### @Output
 
-| Name | Typ | Version | Beschreibung |
-| ---- | --- | ------- | ------------ |
-| luxSelectedChange | EventEmitter <Set<any>> | 1.7.1 | Wird von Multiselect-Tabellen emittet und enthält ein Set mit allen selektierten Einträgen, die diese Tabelle aktuell besitzt. |
-| luxSelectedAsArrayChange | EventEmitter <any[]> | 13.1.0 | Wird von Multiselect-Tabellen emittet und enthält ein Array mit allen selektierten Einträgen, die diese Tabelle aktuell besitzt. |
+| Name                     | Typ                           | Beschreibung                                                                                                                     |
+| ------------------------ | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| luxSelectedChange        | EventEmitter \<Set\<T = any>> | Wird von Multiselect-Tabellen emittet und enthält ein Set mit allen selektierten Einträgen, die diese Tabelle aktuell besitzt.   |
+| luxSelectedAsArrayChange | EventEmitter \<\<T = any>[]>  | Wird von Multiselect-Tabellen emittet und enthält ein Array mit allen selektierten Einträgen, die diese Tabelle aktuell besitzt. |
 
 ### @ViewChild
 
-| Name | Typ | Version | Beschreibung |
-| ---- | --- | ------- | ------------ |
-| filterComponent | LuxInputComponent | 1.9.1 | Die Component des Tabellenfilters. |
+| Name            | Typ               | Beschreibung                       |
+| --------------- | ----------------- | ---------------------------------- |
+| filterComponent | LuxInputComponent | Die Component des Tabellenfilters. |
 
 ## Components
 
@@ -58,61 +87,61 @@
 
 #### Allgemein
 
-| Name          | Version | Beschreibung     |
-| ------------- | ------- | ---------------- |
-| selector      | 1.7.1   | lux-table-column |
+| Name     | Beschreibung     |
+| -------- | ---------------- |
+| selector | lux-table-column |
 
 #### @Input
 
-| Name | Typ | Version | Beschreibung | Standard-Wert |
-| ---- | --- | ------- | ------------ | ------------- |
-| luxColumnDef | string | 1.7.1 | Enthält den Namen des Attributs welches für die Zellen in dieser Spalte verwendet werden soll. Muss innerhalb des Typs der einzelnen luxData-Objekte vorhanden sein. Beispiel: Bei luxData-Objekten vom Typ user { id, vorname, name } wären die möglichen luxColumnDefs "id", "vorname" und "name". | undefined |
-| luxSortable | boolean | 1.7.1 | Bestimmt ob diese Spalte auf- bzw. absteigend sortiert werden kann. | false |
-| luxSticky | boolean | 1.7.1 | Bestimmt ob die Zellen dieser Spalte an der linken oder rechten Seite oder überhaupt nicht fixiert werden. Tritt im Zusammenspiel mit einer Tabelle mit festgelegten Breiten (siehe luxTableContainerWidth und luxTableWidth) in Kraft. Mögliche Werte: 'start', 'end', 'none' | 'none' |
-| luxResponsiveAt | string | string[] | 1.7.1 | Bestimmt in welchen MediaQueries sich die Tabelle responsive verhalten soll. Hier kann ein einzelner Wert oder auch ein String-Array eingetragen werden. Mögliche Werte: 'xs', 'sm', 'md', 'lg', 'gt' | undefined |
-| luxResponsiveBehaviour | string | 1.7.1 | Bestimmt das responsive-Verhalten der Spalte. Hier kann der Name (luxColumnDef) einer anderen Spalte eingetragen werden, dann werden die Inhalte dieser Spalte in die hier angegebene verschoben sobald die MediaQueries aus luxResponsiveAt zutreffen. Alternativ kann auch der Wert 'hide' eingetragen werden, dann wird diese Spalte ausgeblendet. | undefined |
+| Name                   | Typ                         | Beschreibung                                                                                                                                                                                                                                                                                                                                          |
+| ---------------------- | --------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| luxColumnDef           | string                      | Enthält den Namen des Attributs welches für die Zellen in dieser Spalte verwendet werden soll. Muss innerhalb des Typs der einzelnen luxData-Objekte vorhanden sein. Beispiel: Bei luxData-Objekten vom Typ user { id, vorname, name } wären die möglichen luxColumnDefs "id", "vorname" und "name".                                                  |
+| luxSortable            | boolean                     | Bestimmt ob diese Spalte auf- bzw. absteigend sortiert werden kann.                                                                                                                                                                                                                                                                                   |
+| luxSticky              | boolean                     | Bestimmt ob die Zellen dieser Spalte an der linken oder rechten Seite oder überhaupt nicht fixiert werden. Tritt im Zusammenspiel mit einer Tabelle mit festgelegten Breiten (siehe luxTableContainerWidth und luxTableWidth) in Kraft. Mögliche Werte: 'start', 'end', 'none'                                                                        |
+| luxResponsiveAt        | string  \| string[] \| null | Bestimmt in welchen MediaQueries sich die Tabelle responsive verhalten soll. Hier kann ein einzelner Wert oder auch ein String-Array eingetragen werden. Mögliche Werte: 'xs', 'sm', 'md', 'lg', 'gt'                                                                                                                                                 |
+| luxResponsiveBehaviour | string                      | Bestimmt das responsive-Verhalten der Spalte. Hier kann der Name (luxColumnDef) einer anderen Spalte eingetragen werden, dann werden die Inhalte dieser Spalte in die hier angegebene verschoben sobald die MediaQueries aus luxResponsiveAt zutreffen. Alternativ kann auch der Wert 'hide' eingetragen werden, dann wird diese Spalte ausgeblendet. |
 
 ### LuxTableColumnHeaderComponent
 
 #### Allgemein
 
-| Name          | Version | Beschreibung            |
-| ------------- | ------- | ----------------------- |
-| selector      | 1.7.1   | lux-table-column-header |
+| Name     | Beschreibung            |
+| -------- | ----------------------- |
+| selector | lux-table-column-header |
 
 #### ng-content
 
-| Name | Typ | Version | Beschreibung | Standard-Wert |
-| ---- | --- | ------- | ------------ | ------------- |
-| ng-template |  |  | Template, welches für den Header eingesetzt werden muss. Hier kann dann z.B. der Titel für die Spalte gesetzt werden. |  |
+| Name        | Typ | Version | Beschreibung                                                                                                          |
+| ----------- | --- | ------- | --------------------------------------------------------------------------------------------------------------------- |
+| ng-template |     |         | Template, welches für den Header eingesetzt werden muss. Hier kann dann z.B. der Titel für die Spalte gesetzt werden. |
 
 ### LuxTableColumnContentComponent
 
 #### Allgemein
 
-| Name          | Version | Beschreibung             |
-| ------------- | ------- | ------------------------ |
-| selector      | 1.7.1   | lux-table-column-content |
+| Name     | Beschreibung             |
+| -------- | ------------------------ |
+| selector | lux-table-column-content |
 
 #### ng-content
 
-| Name | Typ | Version | Beschreibung | Standard-Wert |
-| ---- | --- | ------- | ------------ | ------------- |
-| ng-template |  |  | Template für den Inhalt der einzelnen Zellen dieser Spalte. Es kann direkt an dem template auf die Referenz des jeweiligen Objekts dieser Zelle zugegriffen werden. |  |
+| Name        | Typ | Beschreibung                                                                                                                                                        |
+| ----------- | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ng-template |     | Template für den Inhalt der einzelnen Zellen dieser Spalte. Es kann direkt an dem template auf die Referenz des jeweiligen Objekts dieser Zelle zugegriffen werden. |
 
 ### LuxTableColumnContentComponent
 
 #### Allgemein
 
-| Name          | Version | Beschreibung             |
-| ------------- | ------- | ------------------------ |
-| selector      | 1.7.1   | lux-table-column-footer  |
+| Name     | Beschreibung            |
+| -------- | ----------------------- |
+| selector | lux-table-column-footer |
 
 #### ng-content
 
-| Name | Typ | Version | Beschreibung | Standard-Wert |
-| ---- | --- | ------- | ------------ | ------------- |
-| ng-template |  |  | Template, welches für den Footer eingesetzt werden muss. Hier kann dann z.B. eine zusätzliche Beschreibung für die Spalte gesetzt werden. |  |
+| Name        | Typ | Version | Beschreibung                                                                                                                              |
+| ----------- | --- | ------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| ng-template |     |         | Template, welches für den Footer eingesetzt werden muss. Hier kann dann z.B. eine zusätzliche Beschreibung für die Spalte gesetzt werden. |
 
 ## Beispiele
 
@@ -122,8 +151,8 @@
 
 Ts
 
-```
-dataSource: any[] = [
+```typescript
+dataSource: {position: number, name: string, weight: number, symbol: string}[] = [
   {position: 1, name: 'Hydrogen', weight: 1.0079, symbol: 'H'},
   {position: 2, name: 'Helium', weight: 4.0026, symbol: 'He'},
   {position: 3, name: 'Lithium', weight: 6.941, symbol: 'Li'},
@@ -134,7 +163,7 @@ dataSource: any[] = [
 
 Html
 
-```
+```html
 <lux-table [luxData]="dataSource">
   <lux-table-column luxColumnDef="position">
     <lux-table-column-header><ng-template>ID</ng-template></lux-table-column-header>
@@ -161,8 +190,8 @@ Html
 
 Ts
 
-```
-dataSource: any[] = [
+```typescript
+dataSource: {position: number, name: string, weight: number, symbol: string}[] = [
   {position: 1, name: 'Hydrogen', weight: 1.0079, symbol: 'H'},
   {position: 2, name: 'Helium', weight: 4.0026, symbol: 'He'},
   {position: 3, name: 'Lithium', weight: 6.941, symbol: 'Li'},
@@ -173,7 +202,7 @@ dataSource: any[] = [
 
 Html
 
-```
+```html
 <lux-table [luxData]="dataSource" [luxShowFilter]="true">
   <lux-table-column luxColumnDef="position">
     <lux-table-column-header><ng-template>ID</ng-template></lux-table-column-header>
@@ -200,8 +229,8 @@ Html
 
 Ts
 
-```
-dataSource: any[] = [
+```typescript
+dataSource: {position: number, name: string, weight: number, symbol: string}[] = [
   {position: 1, name: 'Hydrogen', weight: 1.0079, symbol: 'H'},
   {position: 2, name: 'Helium', weight: 4.0026, symbol: 'He'},
   {position: 3, name: 'Lithium', weight: 6.941, symbol: 'Li'},
@@ -212,8 +241,8 @@ dataSource: any[] = [
 
 Html
 
-```
-<lux-table [luxData]="dataSource" [luxShowPagination]="true" [luxPageSize]="20" [luxPageSizeOptions]="[5, 10, 20]">
+```html
+<lux-table [luxData]="dataSource" [luxShowPagination]="true" [luxPageSize]="3" [luxPageSizeOptions]="[3, 5, 10]">
   <lux-table-column luxColumnDef="position">
     <lux-table-column-header><ng-template>ID</ng-template></lux-table-column-header>
     <lux-table-column-content><ng-template let-element>{{element.position}}</ng-template></lux-table-column-content>
@@ -239,8 +268,8 @@ Html
 
 Ts
 
-```
-dataSource: any[] = [
+```typescript
+dataSource: {position: number, name: string, weight: number, symbol: string}[] = [
   {position: 1, name: 'Hydrogen', weight: 1.0079, symbol: 'H'},
   {position: 2, name: 'Helium', weight: 4.0026, symbol: 'He'},
   {position: 3, name: 'Lithium', weight: 6.941, symbol: 'Li'},
@@ -251,7 +280,7 @@ dataSource: any[] = [
 
 Html
 
-```
+```html
 <lux-table [luxData]="dataSource">
   <lux-table-column luxColumnDef="position" [luxSortable]="true">
     <lux-table-column-header><ng-template>ID</ng-template></lux-table-column-header>
@@ -278,10 +307,10 @@ Html
 
 Ts
 
-```
-colWidths = ['10', '50', '20', '20'];
+```typescript
+colWidths = [10, 50, 20, 20];
 
-dataSource: any[] = [
+dataSource: {position: number, name: string, weight: number, symbol: string}[] = [
   {position: 1, name: 'Hydrogen', weight: 1.0079, symbol: 'H'},
   {position: 2, name: 'Helium', weight: 4.0026, symbol: 'He'},
   {position: 3, name: 'Lithium', weight: 6.941, symbol: 'Li'},
@@ -292,7 +321,7 @@ dataSource: any[] = [
 
 Html
 
-```
+```html
 <lux-table [luxData]="dataSource" [luxShowPagination]="true" [luxColWidthsPercent]="colWidths" [luxShowFilter]="true">
   <lux-table-column luxColumnDef="position" [luxSortable]="true">
     <lux-table-column-header><ng-template>ID</ng-template></lux-table-column-header>
@@ -319,8 +348,8 @@ Html
 
 Ts
 
-```
-dataSource: any[] = [
+```typescript
+dataSource: {position: number, name: string, weight: number, symbol: string}[] = [
   {position: 1, name: 'Hydrogen', weight: 1.0079, symbol: 'H'},
   {position: 2, name: 'Helium', weight: 4.0026, symbol: 'He'},
   {position: 3, name: 'Lithium', weight: 6.941, symbol: 'Li'},
@@ -344,18 +373,18 @@ tableCSS: ICustomCSSConfig[] = [
 
 SCSS
 
-```
-::ng-deep .demo-pos-until-3 {
-    background: rgba(46, 84, 125, 0.5);
+```scss
+:host ::ng-deep .demo-pos-until-3 {
+  background: rgba(46, 84, 125, 0.5);
 }
-::ng-deep .demo-weight-above-5 {
-    background: rgba(209, 174, 194, 0.5);
+:host ::ng-deep .demo-weight-above-5 {
+  background: rgba(209, 174, 194, 0.5);
 }
 ```
 
 Html
 
-```
+```html
 <lux-table [luxData]="dataSource" [luxClasses]="tableCSS">
   <lux-table-column luxColumnDef="position" [luxSortable]="true">
     <lux-table-column-header><ng-template>ID</ng-template></lux-table-column-header>
@@ -382,8 +411,8 @@ Html
 
 TestHTTPDAO.ts
 
-```
-class TestHTTPDAO implements ILuxTableHttpDao {
+```typescript
+export class TestHTTPDAO implements ILuxTableHttpDao {
  
   dataSource: any[] = [
     {position: 1, name: 'Hydrogen', weight: 1.0079, symbol: 'H'},
@@ -403,35 +432,35 @@ class TestHTTPDAO implements ILuxTableHttpDao {
     {position: 15, name: 'Phosphorus', weight: 30.9738, symbol: 'P'},
     {position: 16, name: 'Sulfur', weight: 32.065, symbol: 'S'},
   ];
- 
+
   constructor() {
   }
- 
+
   loadData(conf: { page: number, pageSize: number, filter?: string, sort?: string, order?: string }): Observable<any> {
     // nur ein gemocktes Beispiel
     // bis zum return wuerde das alles hier serverseitig stattfinden
     let start = conf.page * (conf.pageSize * 1);
     let end   = start + (conf.pageSize * 1);
- 
+
     let tempDataSourceFix = this.dataSource.slice(0, this.dataSource.length);
-    if (tempDataSourceFix[ 0 ][ conf.sort ]) {
+    if (tempDataSourceFix.length > 0 && conf.sort && tempDataSourceFix[0][conf.sort]) {
       tempDataSourceFix = tempDataSourceFix.sort((a, b) => {
         if (conf.order === 'asc') {
-          return a[ conf.sort ] - b[ conf.sort ];
+          return a[conf.sort!] > b[conf.sort!] ? -1 : 1;
         } else if (conf.order === 'desc') {
-          return b[ conf.sort ] - a[ conf.sort ];
+          return b[conf.sort!] > a[conf.sort!] ? -1 : 1;
         }
         return 0;
       });
     }
- 
+
     if (conf.filter) {
       conf.filter = conf.filter.toLocaleLowerCase();
       tempDataSourceFix = tempDataSourceFix.filter((el: any) =>
-        ('' + el.position).indexOf(conf.filter) > -1 || el.name.toLowerCase().indexOf(conf.filter) > -1 ||
-        ('' + el.weight).indexOf(conf.filter) > -1 || el.symbol.toLowerCase().indexOf(conf.filter) > -1);
+        ('' + el.position).indexOf(conf.filter!) > -1 || el.name.toLowerCase().indexOf(conf.filter) > -1 ||
+        ('' + el.weight).indexOf(conf.filter!) > -1 || el.symbol.toLowerCase().indexOf(conf.filter) > -1);
     }
- 
+
     let result = tempDataSourceFix.slice(start, end);
     return of({items: result, totalCount: tempDataSourceFix.length}).pipe(delay(2000));
   }
@@ -440,16 +469,16 @@ class TestHTTPDAO implements ILuxTableHttpDao {
 
 Ts
 
-```
-colWidths = ['10', '50', '20', '20'];
+```typescript
+colWidths = [10, 50, 20, 20];
 
 httpDAO = new TestHTTPDAO();
 ```
 
 Html
 
-```
-<lux-table [luxShowPagination]="true" [luxColWidthsPercent]="colWidths" [luxShowFilter]="true" luxPageSize="5" [luxHttpDAO]="httpDAO">
+```html
+<lux-table [luxShowPagination]="true" [luxColWidthsPercent]="colWidths" [luxShowFilter]="true" [luxPageSize]="5" [luxHttpDAO]="httpDAO">
   <lux-table-column luxColumnDef="position" [luxSortable]="true">
     <lux-table-column-header><ng-template>ID</ng-template></lux-table-column-header>
     <lux-table-column-content><ng-template let-element>{{element.position}}</ng-template></lux-table-column-content>
@@ -475,22 +504,27 @@ Html
 
 Ts
 
-```
-mySelected;
+```typescript
+  mySelected: Set<{position: number, name: string, weight: number, symbol: string, disabled?: boolean}>= new Set();
+  mySelectedArr: {position: number, name: string, weight: number, symbol: string, disabled?: boolean}[] = [];
 
-dataSource: any[] = [
+  dataSource: {position: number, name: string, weight: number, symbol: string, disabled?: boolean}[] = [
     {position: 1, name: 'Hydrogen', weight: 1.0079, symbol: 'H', disabled: true},
     {position: 2, name: 'Helium', weight: 4.0026, symbol: 'He', disabled: false},
     {position: 3, name: 'Lithium', weight: 6.941, symbol: 'Li', disabled: false},
     {position: 4, name: 'Beryllium', weight: 9.0122, symbol: 'Be', disabled: false},
     {position: 5, name: 'Boron', weight: 10.811, symbol: 'B', disabled: false}
   ];
+
+  onArray(selected: {position: number, name: string, weight: number, symbol: string, disabled?: boolean}[]) {
+    this.mySelectedArr = selected;
+  }
 ```
 
 Html
 
-```
-<lux-table [luxShowPagination]="true" [luxMultiSelect]="true" luxMultiSelectDisabledProperty="disabled" (luxSelectedChange)="mySelected = $event" [luxData]="dataSource">
+```html
+<lux-table [luxShowPagination]="true" [luxMultiSelect]="true" luxMultiSelectDisabledProperty="disabled" (luxSelectedAsArrayChange)="onArray($event)" (luxSelectedChange)="mySelected = $event" [luxData]="dataSource">
   <lux-table-column luxColumnDef="position">
     <lux-table-column-header><ng-template>ID</ng-template></lux-table-column-header>
     <lux-table-column-content><ng-template let-element>{{element.position}}</ng-template></lux-table-column-content>
@@ -524,8 +558,8 @@ In der Media-Query "sm":
 
 Ts
 
-```
-dataSource: any[] = [
+```typescript
+dataSource: {position: number, name: string, weight: number, symbol: string}[] = [
   {position: 1, name: 'Hydrogen', weight: 1.0079, symbol: 'H'},
   {position: 2, name: 'Helium', weight: 4.0026, symbol: 'He'},
   {position: 3, name: 'Lithium', weight: 6.941, symbol: 'Li'},
@@ -536,7 +570,7 @@ dataSource: any[] = [
 
 Html
 
-```
+```html
 <lux-table [luxData]="dataSource">
   <lux-table-column luxColumnDef="position">
     <lux-table-column-header><ng-template>ID</ng-template></lux-table-column-header>

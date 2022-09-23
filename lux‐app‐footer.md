@@ -1,109 +1,128 @@
+# LUX-App-Footer
+
 [[/lux-layout/lux-app-footer/assets/lux-app-footer.png]]
 
-- [Overview / API](#overview--api)
-  - [Allgemein](#allgemein)
-  - [@Input](#input)
-  - [@ViewChild](#viewchild)
-- [Services](#services)
-  - [LuxAppFooterButtonService](#luxappfooterbuttonservice)
-  - [LuxAppFooterLinkService](#luxappfooterlinkservice)
-- [Classes / Interfaces](#classes--interfaces)
-  - [LuxAppFooterButtonInfo](#luxappfooterbuttoninfo)
-  - [LuxAppFooterLinkInfo](#luxappfooterlinkinfo)
-- [Beispiel](#beispiel)
-- [Zusatzinformationen](#zusatzinformationen)
+- [LUX-App-Footer](#lux-app-footer)
+  - [Overview / API](#overview--api)
+    - [Allgemein](#allgemein)
+    - [@Input](#input)
+    - [@ViewChild](#viewchild)
+  - [Services](#services)
+    - [LuxAppFooterButtonService](#luxappfooterbuttonservice)
+    - [LuxAppFooterLinkService](#luxappfooterlinkservice)
+  - [Classes / Interfaces](#classes--interfaces)
+    - [LuxAppFooterButtonInfo](#luxappfooterbuttoninfo)
+    - [LuxAppFooterLinkInfo](#luxappfooterlinkinfo)
+  - [Beispiel](#beispiel)
 
 ## Overview / API
+
 ### Allgemein
-| Name          | Version | Beschreibung     |
-| ------------- | ------- | ---------------- |
-| import        |         | LuxLayoutModule  |
-| selector      | 1.2.1   | lux-app-footer   |
+
+| Name     | Beschreibung    |
+| -------- | --------------- |
+| import   | LuxLayoutModule |
+| selector | lux-app-footer  |
 
 ### @Input
-| Name | Typ | Version | Beschreibung | Standard-Wert | 
-| ---- | --- | ------- | ------------ | ------------- |
-| luxVersion | string | 1.4.7 | Ein App-Version (z.B. 1.0.0). Die Version wird allerdings nur in Bildschirmbreiten >= 1920px dargestellt. | undefined |
-| luxAriaRoleFooterLabel | string | 10.4.0 | Aria-Label (z.B. für Screenreader) für das Attribute "role" mit dem Wert "contentinfo". Wenn man den Wert auf '' setzt, wird kein Attribute "role" gesetzt. | 'Fußzeilenbereich / Buttonbereich' |
+
+| Name                   | Typ    | Beschreibung                                                                                                                                               |
+| ---------------------- | ------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| luxVersion             | string | Ein App-Version (z.B. 1.0.0). Die Version wird allerdings nur in Bildschirmbreiten >= 1920px dargestellt.                                                  |
+| luxAriaRoleFooterLabel | string | Aria-Label (z.B. für Screenreader) für das `role`-Attribut mit dem Wert `contentinfo`. Wird der Wert geleert (''), dann wird kein `role`-Attribut gesetzt. |
 
 ### @ViewChild
-| Name | Typ | Version | Beschreibung | Standard-Wert | 
-| ---- | --- | ------- | ------------ | ------------- |
-| buttonMenu | LuxMenuComponent | 1.8.7 | Das Buttonmenü im Footer. | LuxMenuComponent |
+
+| Name       | Typ              | Beschreibung              |
+| ---------- | ---------------- | ------------------------- |
+| buttonMenu | LuxMenuComponent | Das Buttonmenü im Footer. |
 
 ## Services
 
 ### LuxAppFooterButtonService
-Dieser Service bietet die Möglichkeit in dem LuxAppFooterComponent rechtsbündig eine Reihe von LuxButtonComponents darzustellen.
-Der Service nimmt einzelne Objekte bzw. Arrays von LuxAppFooterButtonInfo entgegen.
 
-!!! In der Methode ngOnDestroy muss zwingend die Subscription gelöst und ggf. die Buttons zurückgesetzt werden.
-```
+Dieser Service bietet die Möglichkeit Buttons rechtsbündig eine Reihe von `LuxButtonComponents` darzustellen.
+Der Service nimmt einzelne Objekte bzw. Arrays von `LuxAppFooterButtonInfo` entgegen.
+
+!!! In der `ngOnDestroy`-Methode muss zwingend die Subscription gelöst und ggf. die Buttons zurückgesetzt werden.
+
+```typescript
 ngOnDestroy() {
   this.buttonService.buttonInfos = [];
   this.buttonSubscription.unsubscribe();
 }
 ```
 
-| Funktion | Beschreibung | 
-| -------- | ------------ |
-| pushButtonInfos(...value: LuxAppFooterButtonInfo[]) | Ermöglicht es, dem aktuellen Array von Buttons für den Footer neue Einträge hinzuzufügen. Hier kann ein Array, aber auch ein einzelnes Objekt übergeben werden. |
-| removeButtonInfoAtIndex(i: number) | Entfernt einen Button an der Position i aus dem aktuellen Array von Buttons. |
-| removeButtonInfoByCmd(cmd: string) | Entfernt einen Button anhand des ihm zugewiesenen cmd-Strings aus dem Array von Buttons. |
-| clearButtonInfos() | Entfernt alle Buttons aus dem Footer. |
-| sendButtonCommand(cmd: string) | Triggert die Information, dass ein bestimmter Button mit dem übergebenen cmd-String angeklickt wurde. |
-| getButtonInfoByCmd(cmd: string) | Gibt ein LuxAppFooterButtonInfo-Objekt aus dem Array buttonInfos anhand eines übergebenen CMD-Strings zurück. Wenn kein Objekt gefunden werden konnte, wird undefined wiedergegeben. |
+| Funktion                                                              | Beschreibung                                                                                                                                                                         |
+| --------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| buttonInfos(): LuxAppFooterButtonInfo[]                               | Die Funktion liefert die angezeigten Buttons zurück.                                                                                                                                 |
+| getButtonInfosAsObservable(): Observable \<LuxAppFooterButtonInfo[]\> | Die Funktion Liefert ein Observable zurück.                                                                                                                                          |
+| pushButtonInfos(...value: LuxAppFooterButtonInfo[]): void             | Ermöglicht es, dem aktuellen Array von Buttons für den Footer neue Einträge hinzuzufügen. Hier kann ein Array, aber auch ein einzelnes Objekt übergeben werden.                      |
+| removeButtonInfoAtIndex(i: number):void                               | Entfernt einen Button an der Position i aus dem aktuellen Array von Buttons.                                                                                                         |
+| removeButtonInfoByCmd(cmd: string): void                              | Entfernt einen Button anhand des ihm zugewiesenen cmd-Strings aus dem Array von Buttons.                                                                                             |
+| clearButtonInfos(): void                                              | Entfernt alle Buttons aus dem Footer.                                                                                                                                                |
+| sendButtonCommand(cmd: string): void                                  | Triggert die Information, dass ein bestimmter Button mit dem übergebenen cmd-String angeklickt wurde.                                                                                |
+| getButtonInfoByCmd(cmd: string): string \| undefined                  | Gibt ein LuxAppFooterButtonInfo-Objekt aus dem Array buttonInfos anhand eines übergebenen CMD-Strings zurück. Wenn kein Objekt gefunden werden konnte, wird undefined wiedergegeben. |
 
 ### LuxAppFooterLinkService
-Dieser Service bietet die Möglichkeit in dem LuxAppFooterComponent linksbündig eine Reihe von LuxLinkComponents 
-darzustellen. Der Service nimmt einzelne Objekte bzw. Arrays von LuxAppFooterLinkInfo entgegen.
 
-| Funktion | Beschreibung | 
-| -------- | ------------ |
-| pushLinkInfos(...value: LuxAppFooterLinkInfo[]) | Ermöglicht es, dem aktuellen Array von Links für den Footer neue Einträge hinzuzufügen. Hier kann ein Array, aber auch ein einzelnes Objekt übergeben werden. |
-| removeLinkInfoAtIndex(i: number) | Entfernt einen Link an der Position i aus dem aktuellen Array von Links. |
-| clearLinkInfos() | Entfernt alle Links aus dem Footer. |
+Dieser Service bietet die Möglichkeit Links linksbündig eine Reihe von `LuxLinkComponents` darzustellen.
+darzustellen. Der Service nimmt einzelne Objekte bzw. Arrays von `LuxAppFooterLinkInfo` entgegen.
+
+| Funktion                                                          | Beschreibung                                                                                                          |
+| ----------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| linkInfos(): LuxAppFooterLinkInfo[]                               | Die Funktion liefert die angezeigten Links zurück.                                                                    |
+| getLinkInfosAsObservable(): Observable \<LuxAppFooterLinkInfo[]\> | Die Funktion Liefert ein Observable zurück.                                                                           |
+| pushLinkInfos(...links: LuxAppFooterLinkInfo[]): void             | Die Fukntion ermöglicht es, neue Links hinzuzufügen. Es können einzelne Links oder ein ganzes Array übergeben werden. |
+| removeLinkInfoAtIndex(i: number): void                            | Die Funktion entfernt den Link an der übergebenen Position.                                                           |
+| clearLinkInfos(): void                                            | Die Funktion entfernt alle Links.                                                                                     |
 
 ## Classes / Interfaces
 
 ### LuxAppFooterButtonInfo
-Die Buttons können über den LuxAppFooterButtonService hinzugefügt und behandelt werden. Ein Beispiel ist in dem Blueprint zu sehen. Der Button-Service nimmt Objekte der Klasse LuxAppFooterButtonInfo (implementiert das Interface ILuxAppFooterButtonInfo) entgegen und generiert daraus das unten angezeigt Menü.
 
-Die Klasse bietet über die statische Methode generateInfo(data: ILuxAppFooterButtonInfo) eine Factory-Methode für die Erstellung von Info-Objekten an.
+Die Buttons können über den `LuxAppFooterButtonService` hinzugefügt werden.
+Der Service nimmt Objekte der Klasse `LuxAppFooterButtonInfo` (implementiert das Interface `ILuxAppFooterButtonInfo`) entgegen und generiert daraus das Button-Menü im Footer.
 
-| Name | Typ | Beschreibung | Standard-Wert | Optional | 
-| ---- | --- | ------------ | ------------- | -------- |
-| label | string | Label das für den Eintrag angezeigt wird. | undefined | Nein |
-| color | string | Farbe ('primary', 'accent', 'warn', 'default'). | undefined | Ja (ab v.1.7.10) |
-| disabled | boolean | Aktiver/Inaktiver Eintrag. | undefined | Ja (ab v.1.7.10) |
-| hidden v1.8.2 | boolean | Blendet einen Button ein/aus. | undefined | ja |
-| cmd | string | Eindeutige Kennung für diesen Eintrag. | undefined | Nein |
-| raised | boolean | Eintrag hervorheben. | true | Ja |
-| iconName | string | Icon des Eintrags. | undefined | Ja |
-| alwaysVisible | boolean | Unabhängig von allen Faktoren diesen Eintrag anzeigen. | false | Ja |
-| onClick | Function(that: ILuxAppFooterButtonInfo) | Ab Version 1.7.10. Callback-Funktion, die beim Klick auf den Button aufgerufen wird. Beim Eintragen sollte ein Binding gegen die aufrufende Component stattfinden, um im Callback die this-Referenz zu behalten.  | (that: ILuxAppFooterButtonInfo) => {} | Ja |
-| tooltip | string | 10.3.0 | Tooltip für das Element. Der Tooltip wird aber nur angezeigt, wenn das Element als Button außerhalb des Menüs dargestellt wird.  | '' |
-| prio | number | 13.1.0 | Über die Priorität kann die Anzeigereihenfolge beeinflusst werden. | 0 |
+Die Klasse bietet über die statische `generateInfo`-Methode eine Factory-Methode für die Erzeugung an.
+
+| Name          | Typ                                     | Beschreibung                                                                                                   |
+| ------------- | --------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| label         | string                                  | Eine Buttonbezeichnung.                                                                                        |
+| cmd           | string                                  | Eindeutige Buttonkennung.                                                                                      |
+| color         | LuxThemePalette                         | Eine Themepalette `primary` \| `accent` \| `warn` oder `undefined`.                                            |
+| disabled      | boolean                                 | Gibt an, ob der Button deaktiviert werden soll.                                                                |
+| hidden        | boolean                                 | Gibt an, ob der Button ausgeblendet werden soll.                                                               |
+| raised        | boolean                                 | Eintrag hervorheben.                                                                                           |
+| iconName      | string                                  | Ein Iconname.                                                                                                  |
+| alwaysVisible | boolean                                 | Diesen Button bevorzugt anzeigen (siehe auch `prio`).                                                          |
+| onClick       | (that: ILuxAppFooterButtonInfo) => void | Die Funktion wird aufgerufen, wenn der Button betätigt wurde.                                                  |
+| tooltip       | string                                  | Tooltip für das Element. Der Tooltip wird nur angezeigt, wenn der Button außerhalb des Menüs dargestellt wird. |
+| prio          | number                                  | Eine Priorität, welche die Anzeigereihenfolge festlegt.                                                        |
 
 ### LuxAppFooterLinkInfo
-Links können über den LuxAppFooterLinkService hinzugefügt und behandelt. Ein Beispiel ist in dem Blueprint zu sehen. Der Link-Service nimmt Objekte der Klasse LuxAppFooterLinkInfo (implementiert das Interface ILuxAppFooterLinkInfo) entgegen und generiert aus jedem einzelnen Objekt einen Link, der zu einer Seite der Webanwendung führt. Ist das Browserfenster klein, so werden ab einer gewissen Breite nur noch die Links gezeigt, die das alwaysVisible Flag gesetzt haben.
 
-Die Klasse bietet über die statische Methode generateInfo(data: ILuxAppFooterLinkInfo) eine Factory-Methode für die Erstellung von Info-Objekten an.
+Links können über den `LuxAppFooterLinkService` hinzugefügt werden.
+Der Service nimmt Objekte der Klasse `LuxAppFooterLinkInfo` (implementiert das Interface `ILuxAppFooterLinkInfo`) entgegen und generiert daraus das Button-Menü im Footer.
+Ein Beispiel ist in dem Blueprint zu sehen. Der Link-Service nimmt Objekte der Klasse LuxAppFooterLinkInfo (implementiert das Interface ILuxAppFooterLinkInfo) entgegen und generiert aus jedem einzelnen Objekt einen Link, der zu einer Seite der Webanwendung führt. Ist das Browserfenster klein, so werden ab einer gewissen Breite nur noch die Links gezeigt, die das alwaysVisible Flag gesetzt haben.
 
-| Name | Typ | Beschreibung | Standard-Wert | Optional | 
-| ---- | --- | ------------ | ------------- | -------- |
-| label | string | Label das für den Eintrag angezeigt wird. | undefined | Nein |
-| path | string | Pfad, der über den Routing Service zu einer Seite der Webanwendung führt | undefined | Nein |
-| alwaysVisible | boolean | Unabhängig von allen Faktoren diesen Eintrag anzeigen. | undefined | Ja |
-| blank | boolean | Ermöglicht es, einen externen Link in einem neuen Tab zu öffnen | undefined | Ja |
+Die Klasse bietet über die statische `generateInfo`-Methode eine Factory-Methode für die Erzeugung an.
+
+| Name          | Typ     | Beschreibung                                                             |
+| ------------- | ------- | ------------------------------------------------------------------------ |
+| label         | string  | Label das für den Eintrag angezeigt wird.                                |
+| path          | string  | Pfad, der über den Routing Service zu einer Seite der Webanwendung führt |
+| alwaysVisible | boolean | Unabhängig von allen Faktoren diesen Eintrag anzeigen.                   |
+| blank         | boolean | Ermöglicht es, einen externen Link in einem neuen Tab zu öffnen.         |
 
 ## Beispiel
 
 [[/lux-layout/lux-app-footer/assets/example1.png]]
 
 Ts
-```
-delegateTaskBtn = LuxAppFooterButtonInfo.generateInfo({
+
+```typescript
+  delegateTaskBtn = LuxAppFooterButtonInfo.generateInfo({
     label: 'Delegieren',
     cmd: 'delegateTask',
     alwaysVisible: false,
@@ -134,14 +153,14 @@ delegateTaskBtn = LuxAppFooterButtonInfo.generateInfo({
       new LuxAppFooterLinkInfo('Impressum', 'impressum')
     ];
 
+    // Button manipulieren
+    this.cancelTaskBtn.disabled = true;
+
     // Direkt hinzufügen
     this.buttonService.buttonInfos = [this.cancelTaskBtn, this.delegateTaskBtn];
 
     // Später hinzufügen
     this.buttonService.pushButtonInfos(this.finishTaskBtn);
-
-    // Button manipulieren
-    this.cancelTaskBtn.disabled = true;
   }
 
   ngOnDestroy() {
@@ -162,14 +181,11 @@ delegateTaskBtn = LuxAppFooterButtonInfo.generateInfo({
 ```
 
 Html
-```
+
+```html
 <div class="lux-app-container">
   <lux-app-header></lux-app-header>
   <lux-app-content></lux-app-content>
   <lux-app-footer></lux-app-footer>
 </div>
 ```
-
-## Zusatzinformationen
-Der LuxAppFooter ist der graue Bereich am unteren Ende einer Webanwendung, die mit dem LUX Framework realisiert wurde.
-Dieser Footer dient zur Anzeige der Versionsnummer, zum Anzeigen von Links und von kontext-abhängigen Buttons.

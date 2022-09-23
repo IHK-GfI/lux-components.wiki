@@ -1,43 +1,39 @@
-## LUX-Components
+# LUX-Components
 
-- [Demo](#demo)
-- [Update Guide](update-guide)
-- [Theme](#theme)
-- [Config](#config)
-- [Layout](#Layout)
-- [Modules](#modules)
-  - [Action-Module](#action-module)
-  - [Common-Module](#common-module)
-  - [Directives-Module](#directives-module)
-  - [Error-Module](#error-module)
-  - [File-Preview-Module](#file-preview-module)
-  - [Filter-Module](#filter-module)
-  - [Form-Module](#form-module)
-  - [Html-Module](#html-module)
-  - [Icon-Module](#icon-module)
-  - [Layout-Module](#layout-module)
-  - [Lookup-Module](#lookup-module)
-  - [Markdown-Module](#markdown-module)
+- [LUX-Components](#lux-components)
+  - [Demos](#demos)
+  - [Update Guide](#update-guide)
+  - [Theme](#theme)
+  - [Config](#config)
+  - [Layout](#layout)
+  - [Modules](#modules)
+    - [Action-Module](#action-module)
+    - [Common-Module](#common-module)
+    - [Directives-Module](#directives-module)
+    - [Error-Module](#error-module)
+    - [File-Preview-Module](#file-preview-module)
+    - [Filter-Module](#filter-module)
+    - [Form-Module](#form-module)
+    - [Html-Module](#html-module)
+    - [Icon-Module](#icon-module)
+    - [Layout-Module](#layout-module)
+    - [Lookup-Module](#lookup-module)
+    - [Markdown-Module](#markdown-module)
   - [Pipes-Module](#pipes-module)
-  - [Popup-Module](#popup-module)
-- [Util](util)
+    - [Popup-Module](#popup-module)
+  - [Util](#util)
 
-## Demo
+## Demos
 
-Live-Demo vom Zweig (develop):
-
-- <https://lux-components-develop.gfi.ihk.de>
-
-Live-Demo vom Zweig (master):
-
-- <https://lux-components-master.gfi.ihk.de>
+- [Develop](https://lux-components-develop.gfi.ihk.de)
+- [Master](https://lux-components-master.gfi.ihk.de)
 
 Die Demo kann auch lokal ausgeführt werden:
 
 - LUX-Components via Git herunterladen.
 - In das entsprechende Verzeichnis wechseln.
-- npm install ausführen.
-- ng serve ausführen.
+- `npm install` ausführen.
+- `ng serve` ausführen.
 - <http://localhost:4200/> öffnen.
 - Ausprobieren!
 

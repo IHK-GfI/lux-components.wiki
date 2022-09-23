@@ -1,34 +1,37 @@
+# Update Guide 11
+
 In diesem Update Guide wird beschrieben, wie man die LUX-Components auf eine neue Version aktualisieren kann.
 
-# Versionen
+## Versionen
 
-- [Versionen](#versionen)
-  - [Version 11.14.0](#version-11140)
-  - [Version 11.13.0](#version-11130)
-  - [Version 11.12.0](#version-11120)
-  - [Version 11.11.0](#version-11110)
-  - [Version 11.10.0](#version-11100)
-  - [Version 11.9.0](#version-1190)
-  - [Version 11.8.0](#version-1180)
-  - [Version 11.7.0](#version-1170)
-  - [Version 11.6.0](#version-1160)
-  - [Version 11.5.0](#version-1150)
-  - [Version 11.4.0](#version-1140)
-  - [Version 11.3.0](#version-1130)
-  - [Version 11.2.0](#version-1120)
-  - [Version 11.1.1](#version-1111)
-  - [Version 11.1.0](#version-1110)
-  - [Version 11.0.1](#version-1101)
-  - [Version 11.0.0](#version-1100)
-    - [Allgemein](#allgemein)
-    - [Vor dem Update](#vor-dem-update)
+- [Update Guide 11](#update-guide-11)
+  - [Versionen](#versionen)
+    - [Version 11.14.0](#version-11140)
+    - [Version 11.13.0](#version-11130)
+    - [Version 11.12.0](#version-11120)
+    - [Version 11.11.0](#version-11110)
+    - [Version 11.10.0](#version-11100)
+    - [Version 11.9.0](#version-1190)
+    - [Version 11.8.0](#version-1180)
+    - [Version 11.7.0](#version-1170)
+    - [Version 11.6.0](#version-1160)
+    - [Version 11.5.0](#version-1150)
+    - [Version 11.4.0](#version-1140)
+    - [Version 11.3.0](#version-1130)
+    - [Version 11.2.0](#version-1120)
+    - [Version 11.1.1](#version-1111)
+    - [Version 11.1.0](#version-1110)
+    - [Version 11.0.1](#version-1101)
+    - [Version 11.0.0](#version-1100)
+      - [Allgemein](#allgemein)
+      - [Vor dem Update](#vor-dem-update)
     - [Update](#update)
     - [Nach dem Update](#nach-dem-update)
     - [Troubleshooting](#troubleshooting)
     - [Ergänzung für JAST-Projekte](#ergänzung-für-jast-projekte)
     - [Weiterführende Verweise bei Interesse oder Problemen](#weiterführende-verweise-bei-interesse-oder-problemen)
 
-## Version 11.14.0
+### Version 11.14.0
 
 In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren kann. Alle Updates sind inkrementelle Updates. D.h. alle Updates müssen in der korrekten Reihenfolge ausgeführt werden und **es darf kein Update übersprungen werden**, da jedes Update, neben der Versionsaktualisierung in der `package.json`, auch potenziell weitere wichtige Änderungen enthalten kann, die sonst fehlen würden.
 
@@ -38,7 +41,7 @@ In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren k
   - `ng generate @ihk-gfi/lux-components-update:update-11.14.0`
 - Fertig!
 
-## Version 11.13.0
+### Version 11.13.0
 
 In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren kann. Alle Updates sind inkrementelle Updates. D.h. alle Updates müssen in der korrekten Reihenfolge ausgeführt werden und **es darf kein Update übersprungen werden**, da jedes Update, neben der Versionsaktualisierung in der `package.json`, auch potenziell weitere wichtige Änderungen enthalten kann, die sonst fehlen würden.
 
@@ -48,7 +51,7 @@ In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren k
   - `ng generate @ihk-gfi/lux-components-update:update-11.13.0`
 - Fertig!
 
-## Version 11.12.0
+### Version 11.12.0
 
 In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren kann. Alle Updates sind inkrementelle Updates. D.h. alle Updates müssen in der korrekten Reihenfolge ausgeführt werden und **es darf kein Update übersprungen werden**, da jedes Update, neben der Versionsaktualisierung in der `package.json`, auch potenziell weitere wichtige Änderungen enthalten kann, die sonst fehlen würden.
 
@@ -58,7 +61,7 @@ In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren k
   - `ng generate @ihk-gfi/lux-components-update:update-11.12.0`
 - Fertig!
 
-## Version 11.11.0
+### Version 11.11.0
 
 In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren kann. Alle Updates sind inkrementelle Updates. D.h. alle Updates müssen in der korrekten Reihenfolge ausgeführt werden und **es darf kein Update übersprungen werden**, da jedes Update, neben der Versionsaktualisierung in der `package.json`, auch potenziell weitere wichtige Änderungen enthalten kann, die sonst fehlen würden.
 
@@ -68,7 +71,7 @@ In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren k
   - `ng generate @ihk-gfi/lux-components-update:update-11.11.0`
 - Fertig!
 
-## Version 11.10.0
+### Version 11.10.0
 
 In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren kann. Alle Updates sind inkrementelle Updates. D.h. alle Updates müssen in der korrekten Reihenfolge ausgeführt werden und **es darf kein Update übersprungen werden**, da jedes Update, neben der Versionsaktualisierung in der `package.json`, auch potenziell weitere wichtige Änderungen enthalten kann, die sonst fehlen würden.
 
@@ -78,7 +81,7 @@ In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren k
   - `ng generate @ihk-gfi/lux-components-update:update-11.10.0`
 - Fertig!
 
-## Version 11.9.0
+### Version 11.9.0
 
 In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren kann. Alle Updates sind inkrementelle Updates. D.h. alle Updates müssen in der korrekten Reihenfolge ausgeführt werden und **es darf kein Update übersprungen werden**, da jedes Update, neben der Versionsaktualisierung in der `package.json`, auch potenziell weitere wichtige Änderungen enthalten kann, die sonst fehlen würden.
 
@@ -88,7 +91,7 @@ In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren k
   - `ng generate @ihk-gfi/lux-components-update:update-11.9.0`
 - Fertig!
 
-## Version 11.8.0
+### Version 11.8.0
 
 In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren kann. Alle Updates sind inkrementelle Updates. D.h. alle Updates müssen in der korrekten Reihenfolge ausgeführt werden und **es darf kein Update übersprungen werden**, da jedes Update, neben der Versionsaktualisierung in der `package.json`, auch potenziell weitere wichtige Änderungen enthalten kann, die sonst fehlen würden.
 
@@ -98,7 +101,7 @@ In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren k
   - `ng generate @ihk-gfi/lux-components-update:update-11.8.0`
 - Fertig!
 
-## Version 11.7.0
+### Version 11.7.0
 
 In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren kann. Alle Updates sind inkrementelle Updates. D.h. alle Updates müssen in der korrekten Reihenfolge ausgeführt werden und **es darf kein Update übersprungen werden**, da jedes Update, neben der Versionsaktualisierung in der `package.json`, auch potenziell weitere wichtige Änderungen enthalten kann, die sonst fehlen würden.
 
@@ -108,7 +111,7 @@ In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren k
   - `ng generate @ihk-gfi/lux-components-update:update-11.7.0`
 - Fertig!
 
-## Version 11.6.0
+### Version 11.6.0
 
 In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren kann. Alle Updates sind inkrementelle Updates. D.h. alle Updates müssen in der korrekten Reihenfolge ausgeführt werden und **es darf kein Update übersprungen werden**, da jedes Update, neben der Versionsaktualisierung in der `package.json`, auch potenziell weitere wichtige Änderungen enthalten kann, die sonst fehlen würden.
 
@@ -118,7 +121,7 @@ In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren k
   - `ng generate @ihk-gfi/lux-components-update:update-11.6.0`
 - Fertig!
 
-## Version 11.5.0
+### Version 11.5.0
 
 In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren kann. Alle Updates sind inkrementelle Updates. D.h. alle Updates müssen in der korrekten Reihenfolge ausgeführt werden und **es darf kein Update übersprungen werden**, da jedes Update, neben der Versionsaktualisierung in der `package.json`, auch potenziell weitere wichtige Änderungen enthalten kann, die sonst fehlen würden.
 
@@ -128,7 +131,7 @@ In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren k
   - `ng generate @ihk-gfi/lux-components-update:update-11.5.0`
 - Fertig!
 
-## Version 11.4.0
+### Version 11.4.0
 
 In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren kann. Alle Updates sind inkrementelle Updates. D.h. alle Updates müssen in der korrekten Reihenfolge ausgeführt werden und **es darf kein Update übersprungen werden**, da jedes Update, neben der Versionsaktualisierung in der `package.json`, auch potenziell weitere wichtige Änderungen enthalten kann, die sonst fehlen würden.
 
@@ -138,7 +141,7 @@ In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren k
   - `ng generate @ihk-gfi/lux-components-update:update-11.4.0`
 - Fertig!
 
-## Version 11.3.0
+### Version 11.3.0
 
 In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren kann. Alle Updates sind inkrementelle Updates. D.h. alle Updates müssen in der korrekten Reihenfolge ausgeführt werden und **es darf kein Update übersprungen werden**, da jedes Update, neben der Versionsaktualisierung in der `package.json`, auch potenziell weitere wichtige Änderungen enthalten kann, die sonst fehlen würden.
 
@@ -148,7 +151,7 @@ In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren k
   - `ng generate @ihk-gfi/lux-components-update:update-11.3.0`
 - Fertig!
 
-## Version 11.2.0
+### Version 11.2.0
 
 In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren kann. Alle Updates sind inkrementelle Updates. D.h. alle Updates müssen in der korrekten Reihenfolge ausgeführt werden und **es darf kein Update übersprungen werden**, da jedes Update, neben der Versionsaktualisierung in der `package.json`, auch potenziell weitere wichtige Änderungen enthalten kann, die sonst fehlen würden.
 
@@ -158,7 +161,7 @@ In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren k
   - `ng generate @ihk-gfi/lux-components-update:update-11.2.0`
 - Fertig!
 
-## Version 11.1.1
+### Version 11.1.1
 
 In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren kann. Alle Updates sind inkrementelle Updates. D.h. alle Updates müssen in der korrekten Reihenfolge ausgeführt werden und **es darf kein Update übersprungen werden**, da jedes Update, neben der Versionsaktualisierung in der `package.json`, auch potenziell weitere wichtige Änderungen enthalten kann, die sonst fehlen würden.
 
@@ -168,7 +171,7 @@ In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren k
   - `ng generate @ihk-gfi/lux-components-update:update-11.1.1`
 - Fertig!
 
-## Version 11.1.0
+### Version 11.1.0
 
 In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren kann. Alle Updates sind inkrementelle Updates. D.h. alle Updates müssen in der korrekten Reihenfolge ausgeführt werden und **es darf kein Update übersprungen werden**, da jedes Update, neben der Versionsaktualisierung in der `package.json`, auch potenziell weitere wichtige Änderungen enthalten kann, die sonst fehlen würden.
 
@@ -178,7 +181,7 @@ In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren k
   - `ng generate @ihk-gfi/lux-components-update:update-11.1.0`
 - Fertig!
 
-## Version 11.0.1
+### Version 11.0.1
 
 In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren kann. Alle Updates sind inkrementelle Updates. D.h. alle Updates müssen in der korrekten Reihenfolge ausgeführt werden und **es darf kein Update übersprungen werden**, da jedes Update, neben der Versionsaktualisierung in der `package.json`, auch potenziell weitere wichtige Änderungen enthalten kann, die sonst fehlen würden.
 
@@ -188,14 +191,14 @@ In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren k
   - `ng generate @ihk-gfi/lux-components-update:update-11.0.1`
 - Fertig!
 
-## Version 11.0.0
+### Version 11.0.0
 
-### Allgemein
+#### Allgemein
 
 - [Changelog 11.0.0](https://github.com/IHK-GfI/lux-components/releases/tag/11.0.0)
 - Bitten zuerst die vollständige Anleitung lesen und erst danach mit dem Update beginnen.
 
-### Vor dem Update
+#### Vor dem Update
 
 - Node.js auf 12.x.x aktualisieren. Bitte ausschließlich LTS-Version verwenden.
 - Das Update sollte auf einem Update-Branch durchgeführt werden und nicht direkt auf dem Develop-Branch.

@@ -1,39 +1,55 @@
+# LUX-Progress
+
 [[/lux-common/lux-progress/assets/lux-progress.png]]
 
-- [Overview / API](#overview--api)
-- [Beispiele](#beispiele)
+- [LUX-Progress](#lux-progress)
+  - [Overview / API](#overview--api)
+    - [Allgemein](#allgemein)
+    - [@Input](#input)
+    - [Werte - luxSize](#werte---luxsize)
+  - [Beispiele](#beispiele)
+    - [1. Progressbar](#1-progressbar)
+    - [2. Progressbar (bunt / groß)](#2-progressbar-bunt--groß)
+    - [3. Spinner](#3-spinner)
+    - [4. Spinner (bunt / groß)](#4-spinner-bunt--groß)
 
 ## Overview / API
+
 ### Allgemein
-| Name          | Version | Beschreibung     |
-| ------------- | ------- | ---------------- |
-| import        |         | LuxCommonModule  |
-| selector      | 1 .5.6  | lux-progress     |
+
+| Name     | Beschreibung    |
+| -------- | --------------- |
+| import   | LuxCommonModule |
+| selector | lux-progress    |
 
 ### @Input
-| Name | Typ | Version | Beschreibung | Standard-Wert |  
-| ---- | --- | ------- | ------------ | ------------- |
-| luxMode | 'determinate', 'indeterminate' | 1.5.6 | Bestimmt in welchem Modus diese Komponente läuft. Mögliche Werte: 'determinate' = Zeigt den luxValue-Wert als Fortschritt an bis dieser 100 erreicht hat 'indeterminate' = Läuft endlos weiter | 'indeterminate' | 
-| luxType | 'Progressbar', 'Spinner' | 1.5.6 | Bestimmt den Typ dieser Komponente. Mögliche Werte: 'Progressbar' 'Spinner' | 'Progressbar' | 
-| luxValue | number | 1.5.6 | Bestimmt den aktuellen Wert und somit den Fortschritt der Progress-Komponente (nur bei Mode = 'determinate' oder 'buffer'). | 0 |  
-| luxSize | 'small', 'medium', 'large' | 1.7.4 | Bestimmt die Größe des ProgressBars/-Spinners (siehe Werte - luxSize). | 
-| luxColor | [LuxBackgroundColorsEnum](util#luxcolorsenum) | 1.7.4 | Bestimmt die Farbe des ProgressBars/-Spinners. Die möglichen Farbwerte stehen in der _luxstyles.scss; eine Auflistung ist ebenfalls in LuxBackgroundColorsEnum und LuxFontColorsEnum zu finden. | blue | 
-| luxTagId | string | 1.5.6 | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests. | undefined |
+
+| Name     | Typ                 | Beschreibung                                                                                                                                                                                   |
+| -------- | ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| luxMode  | LuxProgressModeType | Bestimmt in welchem Modus diese Komponente läuft. Mögliche Werte: 'determinate' = Zeigt den luxValue-Wert als Fortschritt an bis dieser 100 erreicht hat 'indeterminate' = Läuft endlos weiter |
+| luxType  | LuxProgressType     | Bestimmt den Typ dieser Komponente. Mögliche Werte: 'Progressbar' 'Spinner'                                                                                                                    |
+| luxValue | number              | Bestimmt den aktuellen Wert und somit den Fortschritt der Progress-Komponente (nur bei Mode = 'determinate' oder 'buffer').                                                                    |
+| luxSize  | LuxProgressSizeType | Bestimmt die Größe des ProgressBars/-Spinners (siehe Werte - luxSize).                                                                                                                         |
+| luxColor | LuxProgressColor    | Bestimmt die Farbe des ProgressBars/-Spinners.                                                                                                                                                 |
+| luxTagId | string              | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests.                                                                                                                      |
 
 ### Werte - luxSize
-| Werte | Höhe in ProgressBar | Durchmesser in Spinner | 
-| ----- | ------------------- | ---------------------- |
-| small | 6px | 24px |
-| medium | 12px | 48px |
-| large | 24px | 96px |
+
+| Werte  | Höhe in ProgressBar | Durchmesser in Spinner |
+| ------ | ------------------- | ---------------------- |
+| small  | 6px                 | 24px                   |
+| medium | 12px                | 48px                   |
+| large  | 24px                | 96px                   |
 
 ## Beispiele
 
 ### 1. Progressbar
+
 [[/lux-common/lux-progress/assets/example1.png]]
 
 Ts
-```
+
+```typescript
 barValue: number     = 0;
  
 addBarProgress() {
@@ -46,7 +62,8 @@ subtractBarProgress() {
 ```
 
 Html
-```
+
+```html
 <lux-card luxTitle="Progressbar" [luxTitleLineBreak]="true">
   <lux-card-content>
     <h2>Progressbar: indeterminate</h2>
@@ -55,22 +72,22 @@ Html
     <lux-progress luxType="Progressbar" luxMode="determinate" [luxValue]="barValue"></lux-progress><br/>
   </lux-card-content>
   <lux-card-actions>
-    <lux-button luxLabel="+10" (luxClicked)="addBarProgress()" luxRaised="true"></lux-button>
-    <lux-button luxLabel="-10" (luxClicked)="subtractBarProgress()" luxRaised="true"></lux-button>
+    <lux-button luxLabel="+10" (luxClicked)="addBarProgress()" [luxRaised]="true"></lux-button>
+    <lux-button luxLabel="-10" (luxClicked)="subtractBarProgress()" [luxRaised]="true"></lux-button>
   </lux-card-actions>
 </lux-card>
 ```
 
 ### 2. Progressbar (bunt / groß)
+
 [[/lux-common/lux-progress/assets/example2_1.png]]
 
 Html
-```
+
+```html
 <lux-progress luxType="Progressbar" luxColor="red"></lux-progress>
 <p></p>
 <lux-progress luxType="Progressbar" luxColor="green"></lux-progress>
-<p></p>
-<lux-progress luxType="Progressbar" luxColor="yellow"></lux-progress>
 <p></p>
 <lux-progress luxType="Progressbar" luxColor="blue"></lux-progress>
 <p></p>
@@ -84,7 +101,8 @@ Html
 [[/lux-common/lux-progress/assets/example2_2.png]]
 
 Html
-```
+
+```html
 <lux-progress luxType="Progressbar" luxSize="small"></lux-progress>
 <p></p>
 <lux-progress luxType="Progressbar" luxSize="medium"></lux-progress>
@@ -93,10 +111,12 @@ Html
 ```
 
 ### 3. Spinner
+
 [[/lux-common/lux-progress/assets/example3.png]]
 
 Ts
-```
+
+```typescript
 spinnerValue: number     = 0;
  
 addSpinnerProgress() {
@@ -109,7 +129,8 @@ subtractSpinnerProgress() {
 ```
 
 Html
-```
+
+```html
 <lux-card luxTitle="Spinner" [luxTitleLineBreak]="true">
   <lux-card-content>
     <h2>Spinner: indeterminate</h2>
@@ -118,22 +139,22 @@ Html
     <lux-progress luxType="Spinner" luxMode="determinate" [luxValue]="spinnerValue"></lux-progress><br/>
   </lux-card-content>
   <lux-card-actions>
-    <lux-button luxLabel="+25" (luxClicked)="addSpinnerProgress()" luxRaised="true"></lux-button>
-    <lux-button luxLabel="-25" (luxClicked)="subtractSpinnerProgress()" luxRaised="true"></lux-button>
+    <lux-button luxLabel="+25" (luxClicked)="addSpinnerProgress()" [luxRaised]="true"></lux-button>
+    <lux-button luxLabel="-25" (luxClicked)="subtractSpinnerProgress()" [luxRaised]="true"></lux-button>
   </lux-card-actions>
 </lux-card>
 ```
 
 ### 4. Spinner (bunt / groß)
+
 [[/lux-common/lux-progress/assets/example4_1.png]]
 
 Html
-```
+
+```html
 <lux-progress luxType="Spinner" luxColor="red"></lux-progress>
 <p></p>
 <lux-progress luxType="Spinner" luxColor="green"></lux-progress>
-<p></p>
-<lux-progress luxType="Spinner" luxColor="yellow"></lux-progress>
 <p></p>
 <lux-progress luxType="Spinner" luxColor="blue"></lux-progress>
 <p></p>
@@ -147,7 +168,8 @@ Html
 [[/lux-common/lux-progress/assets/example4_2.png]]
 
 Html
-```
+
+```html
 <lux-progress luxType="Spinner" luxSize="small"></lux-progress>
 <p></p>
 <lux-progress luxType="Spinner" luxSize="medium"></lux-progress>
