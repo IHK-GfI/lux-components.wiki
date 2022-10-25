@@ -37,7 +37,7 @@
 | luxAlwaysVisible | boolean | 1.5.9 | Bestimmt dass das Element unabhängig von Weight-Wert, maximal-erlaubten Elementen und Screen-Size in der horizontalen Navigation dargestellt werden soll. | false |
 | luxHideLabelIfExtended | boolean | 1.7.17 | Über dieses Flag ist es möglich das Label des MenuItems im "ausgeklappten" Zustand zu verstecken. | false |
 | luxLabel | string | 1.7.11 | Bestimmt das Label, welches in dieser Component angezeigt werden soll. | undefined |
-| luxColor | 'primary', 'accent', 'warn', '' | 1.7.11 | Diese Property definiert die Farben der Component.  | '' |
+| luxColor | 'primary', 'accent', 'warn', '' | 1.7.11 | Diese Property definiert die Farbe des Buttons, wenn dieser außerhalb des Menüs angezeigt (siehe luxDisplayExtended) wird.  | '' |
 | luxRaised | boolean | 1.7.11 | Gibt an, ob der Button hervorgehoben wird. | undefined |
 | luxIconName | string | 1.7.11 | Name des Font-Awesome oder Material Icons. | undefined |
 | luxTagId | string | 1.7.11 | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests. | undefined |
