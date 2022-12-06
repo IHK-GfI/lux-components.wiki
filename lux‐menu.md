@@ -62,6 +62,7 @@
 | luxRounded             | boolean         | Gibt an, ob ein runder Button verwendet werden soll.                                                                                                      |
 | luxIconAlignWithLabel  | boolean         | Entfernt die vertikale Zentrierung des Icons, so dass es mit dem Label ausgerichtet ist.                                                                  |
 | luxButtonTooltip       | string          | Tooltip für das Element. Der Tooltip wird aber nur angezeigt, wenn das Element als Button außerhalb des Menüs dargestellt wird.                           |
+| luxMenuTooltip         | string          | Tooltip für das Element. Der Tooltip wird aber nur angezeigt, wenn das Element als Button innerhalb des Menüs dargestellt wird.                           |
 | luxPrio                | number          | Über die Priorität kann die Anzeigereihenfolge beeinflusst werden.                                                                                        |
 
 #### @Output

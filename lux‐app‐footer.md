@@ -98,6 +98,7 @@ Die Klasse bietet über die statische `generateInfo`-Methode eine Factory-Method
 | alwaysVisible | boolean                                 | Diesen Button bevorzugt anzeigen (siehe auch `prio`).                                                          |
 | onClick       | (that: ILuxAppFooterButtonInfo) => void | Die Funktion wird aufgerufen, wenn der Button betätigt wurde.                                                  |
 | tooltip       | string                                  | Tooltip für das Element. Der Tooltip wird nur angezeigt, wenn der Button außerhalb des Menüs dargestellt wird. |
+| tooltipMenu   | string                                  | Tooltip für das Element. Der Tooltip wird nur angezeigt, wenn der Button innerhalb des Menüs dargestellt wird. |
 | prio          | number                                  | Eine Priorität, welche die Anzeigereihenfolge festlegt.                                                        |
 
 ### LuxAppFooterLinkInfo
