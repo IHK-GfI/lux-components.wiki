@@ -1,51 +1,66 @@
+# LUX-Html
+
 [[/lux-html/lux-html/assets/lux-html.png]]
 
-- [Overview / API](#overview--api)
-- [Beispiel](#beispiel)
+- [LUX-Html](#lux-html)
+  - [Overview / API](#overview--api)
+    - [Allgemein](#allgemein)
+    - [@Input](#input)
+    - [@ViewChild](#viewchild)
+  - [Classes / Interfaces](#classes--interfaces)
+    - [LuxSanitizeConfig](#luxsanitizeconfig)
+  - [Beispiel](#beispiel)
 
 ## Overview / API
+
 ### Allgemein
-Wichtig! Bevor die Komponente verwendet werden kann, muss die Dependency "dompurify" in der package.json hinzugefügt 
+
+Wichtig! Bevor die Komponente verwendet werden kann, muss die Dependency "dompurify" in der package.json hinzugefügt
 werden.
 
-| Name          | Version | Beschreibung  |
-| ------------- | ------- | ------------- |
-| import        |         | LuxHtmlModule |
-| selector      | 1.9.1   | lux-html      |
+| Name     | Beschreibung  |
+| -------- | ------------- |
+| import   | LuxHtmlModule |
+| selector | lux-html      |
 
 ### @Input
-| Name | Typ | Version | Beschreibung | Standard-Wert | 
-| ---- | --- | ------- | ------------ | ------------- |
-| luxData | string | 1.9.1 | Daten im Html-Format | '' |
-| luxSanitizeConfig | LuxSanitizeConfig | 1.9.1 | Über dieses Property kann das Sanitizing beeinflusst werden. | undefined |
-| luxFlex | string | 1.9.1 | Über dieses Property kann das FlexLayout-Verhalten beeinflusst werden.  | 'flex' |
-| luxStyle | string | 1.9.1 | Über dieses Property können CSS-Styles gesetzt werden. | '' |
-| luxClass | string | 1.9.1 | Über dieses Property können CSS-Klassen gesetzt werden. | '' |
+
+| Name              | Typ               | Beschreibung                                                           |
+| ----------------- | ----------------- | ---------------------------------------------------------------------- |
+| luxData           | string            | Daten im Html-Format                                                   |
+| luxSanitizeConfig | LuxSanitizeConfig | Über dieses Property kann das Sanitizing beeinflusst werden.           |
+| luxFlex           | string            | Über dieses Property kann das FlexLayout-Verhalten beeinflusst werden. |
+| luxStyle          | string            | Über dieses Property können CSS-Styles gesetzt werden.                 |
+| luxClass          | string            | Über dieses Property können CSS-Klassen gesetzt werden.                |
 
 ### @ViewChild
-| Name | Typ | Version | Beschreibung | Standard-Wert | 
-| ---- | --- | ------- | ------------ | ------------- |
-| contentRef | ElementRef | 1.9.1 | Referenz auf das Div mit dem Html-Inhalt. | ElementRef |
+
+| Name       | Typ        | Beschreibung                              |
+| ---------- | ---------- | ----------------------------------------- |
+| contentRef | ElementRef | Referenz auf das Div mit dem Html-Inhalt. |
 
 ## Classes / Interfaces
+
 ### LuxSanitizeConfig
+
 Diese Klasse ermöglicht die Konfiguration beim Sanitizing.
 
-| Name | Typ | Version | Beschreibung | Standard-Wert | Optional | 
-| ---- | --- | ------- | ------------ | ------------- | -------- |
-| allowedTags | string[] | 1.9.1 |  | undefined | ja |
-| allowedAttrs | string[] | 1.9.1 |  | undefined | ja |
-| addAllowedTags | string[] | 1.9.1 |  | undefined | ja |
-| addAllowedAttrs | string[] | 1.9.1 |  | undefined | ja |
-| forbiddenTags | string[] | 1.9.1 |  | undefined | ja |
-| forbiddenAttrs | string[] | 1.9.1 |  | undefined | ja |
+| Name            | Typ      | Beschreibung                                                                                  |
+| --------------- | -------- | --------------------------------------------------------------------------------------------- |
+| allowedTags     | string[] | Ein Array mit erlaubten Tags.                                                                 |
+| allowedAttrs    | string[] | Ein Array mit erlaubten Attributen                                                            |
+| addAllowedTags  | string[] | Ein Array mit zusätzlich erlaubten Tags. D.h. Default-Tags plus die aus dem Array.            |
+| addAllowedAttrs | string[] | Ein Array mit zusätzlich erlaubten Attributen. D.h. Default-Attribute plus die aus dem Array. |
+| forbiddenTags   | string[] | Ein Array mit den verbotenen Tags.                                                            |
+| forbiddenAttrs  | string[] | Ein Array mit den Verbotenden Attributen.                                                     |
 
 ## Beispiel
 
 [[/lux-html/lux-html/assets/example1.png]]
 
 Ts
-```
+
+```typescript
   htmlData = `<h1>Lorem ipsum</h1>
 <p><b>Lorem ipsum</b> dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et
    dolore magna aliquyam erat, sed diam voluptua.
@@ -60,7 +75,8 @@ Ts
 ```
 
 Html
-```
+
+```html
 <lux-card luxTitle="HTML">
   <lux-icon luxIconName="fab fa-html5"></lux-icon>
   <lux-card-content>

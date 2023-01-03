@@ -1,31 +1,39 @@
-- [Overview / API](#overview--api)
-- [Beispiel](#beispiel)
+# luxRenderProperty
+
+- [luxRenderProperty](#luxrenderproperty)
+  - [Overview / API](#overview--api)
+    - [Allgemein](#allgemein)
+    - [@Input](#input)
+  - [Beispiel](#beispiel)
 
 ## Overview / API
+
 ### Allgemein
-| Name          | Version | Beschreibung        |
-| ------------- | ------- | ------------------- |
-| import        |         | LuxPipesModule      |
-| selector      | 1.5.16  | luxRenderProperty   |
+
+| Name     | Beschreibung      |
+| -------- | ----------------- |
+| import   | LuxPipesModule    |
+| selector | luxRenderProperty |
 
 ### @Input
-| Name | Typ | Version | Beschreibung | Standard-Wert | 
-| ---- | --- | ------- | ------------ | ------------- |
-| luxRenderProperty | any | 1.5.16 | Input-Wert der Pipe (muss nicht explizit ausgefüllt werden) | undefined |
-| renderPropertyName | string | 1.5.16 | Name der Property, die aus dem Objekt gelesen werden soll. | undefined |
+
+| Name               | Typ    | Beschreibung                                                |
+| ------------------ | ------ | ----------------------------------------------------------- |
+| luxRenderProperty  | any    | Input-Wert der Pipe (muss nicht explizit ausgefüllt werden) |
+| renderPropertyName | string | Name der Property, die aus dem Objekt gelesen werden soll.  |
 
 ## Beispiel
 
 Ts
-```
+
+```typescript
 exampleObject = { propertyXY: 'Maxi Musterline' }
 ```
 
 Html
-```
+
+```html
 <div>
     {{ exampleObject | luxRenderProperty:'propertyXY' }}
 </div>
 ```
-
-

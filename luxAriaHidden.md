@@ -1,29 +1,36 @@
-- [Overview / API](#overview--api)
-- [Beispiel](#beispiel)
+# luxAriaHidden
+
+- [luxAriaHidden](#luxariahidden)
+  - [Overview / API](#overview--api)
+    - [Allgemein](#allgemein)
+    - [@Input](#input)
+  - [Beispiel](#beispiel)
 
 ## Overview / API
+
 ### Allgemein
+
 ARIA steht für Accessible Rich Internet Applications.
 
 Über die LUX-ARIA-XXX-Direktiven können die LUX-Components mit ARIA-Tags versehen werden,
 um möglichst barrierefreie Anwendungen zu erstellen.
 
-| Name          | Version | Beschreibung        |
-| ------------- | ------- | ------------------- |
-| import        |         | LuxDirectivesModule |
-| selector      | 1.7.15  | luxAriaHidden       |
+| Name     | Beschreibung        |
+| -------- | ------------------- |
+| import   | LuxDirectivesModule |
+| selector | luxAriaHidden       |
 
 ### @Input
-| Name | Typ | Version | Beschreibung | Standard-Wert | 
-| ---- | --- | ------- | ------------ | ------------- |
-| luxAriaHidden | boolean | 1.7.15 | Gibt an, ob das Element (z.B. Divider) von Screenreadern berücksichtigt werden soll. | undefined |
-| luxAriaHiddenSelector | string | 1.7.15 | Über den CSS-Selector (z.B. hr) kann das Element beeinflusst werden, an dem das Aria-Attribut gehängt wird.  | undefined |
+
+| Name                  | Typ     | Beschreibung                                                                                                |
+| --------------------- | ------- | ----------------------------------------------------------------------------------------------------------- |
+| luxAriaHidden         | boolean | Gibt an, ob das Element (z.B. Divider) von Screenreadern berücksichtigt werden soll.                        |
+| luxAriaHiddenSelector | string  | Über den CSS-Selector (z.B. hr) kann das Element beeinflusst werden, an dem das Aria-Attribut gehängt wird. |
 
 ## Beispiel
 
 Html
-```
-<lux-divider luxAriaHidden="true"></lux-divider>
-```
 
-
+```html
+<lux-divider [luxAriaHidden]="true"></lux-divider>
+```

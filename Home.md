@@ -1,7 +1,7 @@
 # LUX-Components
 
 - [LUX-Components](#lux-components)
-  - [Demo](#demo)
+  - [Demos](#demos)
   - [Update Guide](#update-guide)
   - [Theme](#theme)
   - [Config](#config)
@@ -23,22 +23,17 @@
     - [Popup-Module](#popup-module)
   - [Util](#util)
 
-## Demo
+## Demos
 
-Live-Demo vom Zweig (develop):
-
-- <https://lux-components-develop.gfi.ihk.de>
-
-Live-Demo vom Zweig (master):
-
-- <https://lux-components-master.gfi.ihk.de>
+- [Develop](https://lux-components-develop.gfi.ihk.de)
+- [Master](https://lux-components-master.gfi.ihk.de)
 
 Die Demo kann auch lokal ausgeführt werden:
 
 - LUX-Components via Git herunterladen.
 - In das entsprechende Verzeichnis wechseln.
-- npm install ausführen.
-- ng serve ausführen.
+- `npm install` ausführen.
+- `ng serve` ausführen.
 - <http://localhost:4200/> öffnen.
 - Ausprobieren!
 

@@ -1,23 +1,32 @@
-- [Overview / API](#overview--api)
-- [Beispiel](#beispiel)
-- [Zusatzinformationen](#zusatzinformationen)
+# LUX-App-Content
+
+- [LUX-App-Content](#lux-app-content)
+  - [Overview / API](#overview--api)
+    - [Allgemein](#allgemein)
+    - [@Input](#input)
+  - [Beispiel](#beispiel)
+  - [Zusatzinformationen](#zusatzinformationen)
 
 ## Overview / API
+
 ### Allgemein
-| Name          | Version | Beschreibung     |
-| ------------- | ------- | ---------------- |
-| import        |         | LuxLayoutModule  |
-| selector      | 1.7.5   | lux-app-content  |
+
+| Name     | Beschreibung    |
+| -------- | --------------- |
+| import   | LuxLayoutModule |
+| selector | lux-app-content |
 
 ### @Input
-| Name | Typ | Version | Beschreibung | Standard-Wert | 
-| ---- | --- | ------- | ------------ | ------------- |
-| luxAriaRoleMainLabel | string | 10.4.0 | Aria-Label (z.B. für Screenreader) für das Attribute "role" mit dem Wert "main". Wenn man den Wert auf '' setzt, wird kein Attribute "role" gesetzt. | 'Inhaltsbereich' |
+
+| Name                 | Typ    | Beschreibung                                                                                                                                        |
+| -------------------- | ------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| luxAriaRoleMainLabel | string | Aria-Label (z.B. für Screenreader) für das `role`-Attribut mit dem Wert `main`. Wird der Wert geleert (''), dann wird kein `role`-Attribut gesetzt. |
 
 ## Beispiel
 
 Html
-```
+
+```html
 <div class="lux-app-container">
     <lux-app-header>
         <!-- Hier Header-Elemente, wie z.B. SideNav oder RightNav -->
@@ -34,9 +43,8 @@ Html
 ```
 
 ## Zusatzinformationen
-Diese Component beinhaltet das Tag router-outlet und spannt sich mithilfe von eigenen CSS-Styles zwischen 
-LuxAppHeader und LuxAppFooter. Dadurch müssen die Entwickler kein eigenes Styling mehr für das 
-Grundgerüst der Applikation vornehmen.
 
-Optional ist es möglich direkt Inhalte via Content-Projection in die LuxAppContentComponent hereinzureichen.
+Diese Komponente beinhaltet das `router-outlet`-Tag und füllt mithilfe von eigenen CSS-Styles den Bereich zwischen
+`LuxAppHeader` und `LuxAppFooter` auf.
 
+Optional ist es möglich, direkt Inhalte via Content-Projection in die `LuxAppContentComponent` hereinzureichen.

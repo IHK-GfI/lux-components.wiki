@@ -1,29 +1,36 @@
-- [Overview / API](#overview--api)
-- [Beispiel](#beispiel)
+# luxAriaLabel
+
+- [luxAriaLabel](#luxarialabel)
+  - [Overview / API](#overview--api)
+    - [Allgemein](#allgemein)
+    - [@Input](#input)
+  - [Beispiel](#beispiel)
 
 ## Overview / API
+
 ### Allgemein
+
 ARIA steht für Accessible Rich Internet Applications.
 
 Über die LUX-ARIA-XXX-Direktiven können die LUX-Components mit ARIA-Tags versehen werden,
 um möglichst barrierefreie Anwendungen zu erstellen.
 
-| Name          | Version | Beschreibung        |
-| ------------- | ------- | ------------------- |
-| import        |         | LuxDirectivesModule |
-| selector      | 1.7.15  | luxAriaLabel        |
+| Name     | Beschreibung        |
+| -------- | ------------------- |
+| import   | LuxDirectivesModule |
+| selector | luxAriaLabel        |
 
 ### @Input
-| Name | Typ | Version | Beschreibung | Standard-Wert | 
-| ---- | --- | ------- | ------------ | ------------- |
-| luxAriaLabel | string | 1.7.15 | Die Bezeichnung für Screenreader. | undefined |
-| luxAriaLabelSelector | string | 1.7.15 | Über den CSS-Selector (z.B. button) kann das Element beeinflusst werden, an dem das Aria-Attribut gehängt wird.  | undefined |
+
+| Name                 | Typ    | Beschreibung                                                                                                    |
+| -------------------- | ------ | --------------------------------------------------------------------------------------------------------------- |
+| luxAriaLabel         | string | Die Bezeichnung für Screenreader.                                                                               |
+| luxAriaLabelSelector | string | Über den CSS-Selector (z.B. button) kann das Element beeinflusst werden, an dem das Aria-Attribut gehängt wird. |
 
 ## Beispiel
 
 Html
-```
+
+```html
 <lux-button luxIconName="fas fa-times" luxAriaLabel="Nachricht schließen"></lux-button>
 ```
-
-
