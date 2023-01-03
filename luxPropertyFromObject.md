@@ -1,23 +1,32 @@
-- [Overview / API](#overview--api)
-- [Beispiel](#beispiel)
+# luxPropertyFromObject
+
+- [luxPropertyFromObject](#luxpropertyfromobject)
+  - [Overview / API](#overview--api)
+    - [Allgemein](#allgemein)
+    - [@Input](#input)
+  - [Beispiel](#beispiel)
 
 ## Overview / API
+
 ### Allgemein
-| Name          | Version | Beschreibung          |
-| ------------- | ------- | --------------------- |
-| import        |         | LuxPipesModule        |
-| selector      | 1.5.16  | luxPropertyFromObject |
+
+| Name     | Beschreibung          |
+| -------- | --------------------- |
+| import   | LuxPipesModule        |
+| selector | luxPropertyFromObject |
 
 ### @Input
-| Name | Typ | Version | Beschreibung | Standard-Wert | 
-| ---- | --- | ------- | ------------ | ------------- |
-| luxPropertyFromObject | any | 1.5.16 | Input-Wert der Pipe (muss nicht explizit ausgefüllt werden) | undefined |
-| propertyNamePath | string | 1.5.16 | Enthält den "Pfad" zur gesuchten Property. Das kann direkt der Name der Property, aber auch über mehrere Unterobjekte verzweigt sein (siehe Beispiel). | undefined |
+
+| Name                  | Typ    | Beschreibung                                                                                                                                           |
+| --------------------- | ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| luxPropertyFromObject | any    | Input-Wert der Pipe (muss nicht explizit ausgefüllt werden)                                                                                            |
+| propertyNamePath      | string | Enthält den "Pfad" zur gesuchten Property. Das kann direkt der Name der Property, aber auch über mehrere Unterobjekte verzweigt sein (siehe Beispiel). |
 
 ## Beispiel
 
 Ts
-```
+
+```typescript
 exampleObject = {
     subObject: {
         propertyXY: 'Maxi Musterline'
@@ -26,10 +35,9 @@ exampleObject = {
 ```
 
 Html
-```
+
+```html
 <div>
     {{ exampleObject | luxPropertyFromObject:'subObject.propertyXY' }}
 </div>
 ```
-
-

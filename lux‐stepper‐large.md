@@ -1,3 +1,5 @@
+# LUX-Stepper-Large
+
 Desktop:
 
 [[/lux-layout/lux-stepper-large/assets/lux-stepper-large.png]]
@@ -7,10 +9,24 @@ Mobile:
 [[/lux-layout/lux-stepper-large/assets/lux-stepper-large-mobile1.png]]
 [[/lux-layout/lux-stepper-large/assets/lux-stepper-large-mobile2.png]]
 
-- [Overview / API](#overview--api)
-- [Components](#components)
-- [Classes / Interfaces](#classes--interfaces)
-- [Beispiele](#beispiele)
+- [LUX-Stepper-Large](#lux-stepper-large)
+  - [Overview / API](#overview--api)
+    - [Allgemein](#allgemein)
+    - [@Input](#input)
+    - [@Output](#output)
+  - [Components](#components)
+    - [LuxStepperLargeStepComponent](#luxstepperlargestepcomponent)
+      - [Allgemein](#allgemein-1)
+      - [@Input](#input-1)
+    - [@ViewChild](#viewchild)
+  - [Classes / Interfaces](#classes--interfaces)
+    - [LuxVetoState (enum)](#luxvetostate-enum)
+    - [ILuxStepperLargeStep](#iluxstepperlargestep)
+    - [LuxStepperLargeButtonInfo](#luxstepperlargebuttoninfo)
+    - [LuxStepperLargeClickEvent](#luxstepperlargeclickevent)
+    - [LuxStepperLargeSelectionEvent](#luxstepperlargeselectionevent)
+  - [Beispiele](#beispiele)
+    - [1. Stepper mit einem Step als ausgelagerte Komponente](#1-stepper-mit-einem-step-als-ausgelagerte-komponente)
 
 ## Overview / API
 
@@ -18,28 +34,28 @@ Dieser Stepper ist auch für viele Schritte geeignet.
 
 ### Allgemein
 
-| Name          | Version | Beschreibung      |
-| ------------- | ------- | ----------------- |
-| import        |         | LuxLayoutModule   |
-| selector      | 11.8.0  | lux-stepper-large |
+| Name     | Beschreibung      |
+| -------- | ----------------- |
+| import   | LuxLayoutModule   |
+| selector | lux-stepper-large |
 
 ### @Input
 
-| Name                    | Typ                       | Version  | Beschreibung | Standard-Wert |
-| ----------------------- | ------------------------- | -------- | ------------ | ------------- |
-| luxPrevButtonConfig     | LuxStepperLargeButtonInfo | 11.8.0   | Konfigurationsobjekt des Zurück-Buttons.                                                                                                                                                                                                     | LUX_STEPPER_LARGE_DEFAULT_PREV_BTN_CONF |
-| luxNextButtonConfig     | LuxStepperLargeButtonInfo | 11.8.0   | Konfigurationsobjekt des Weiter-Buttons.                                                                                                                                                                                                     | LUX_STEPPER_LARGE_DEFAULT_NEXT_BTN_CONF |
-| luxFinButtonConfig      | LuxStepperLargeButtonInfo | 11.8.0   | Konfigurationsobjekt des Abschließen-Buttons.                                                                                                                                                                                                | LUX_STEPPER_LARGE_DEFAULT_FIN_BTN_CONF  |
-| luxCurrentStepNumber    | number                    | 11.8.0   | Der Index des aktuellen Schritts (0..n). (Two-Way-Binding möglich)                                                                                                                                                                           | 0                                       |
-| luxStepValidationActive | boolean                   | 11.12.0  | Über diese Property kann die Validierung der Schritte (de-)aktiviert werden. Wenn die Validierung deaktiviert wird, dann ist er Weiter-Button immer aktiv und nur die Veto-Funktionen können das Navigieren zum nächsten Schritt verhindern. | true                                    |
+| Name                    | Typ                       | Beschreibung                                                                                                                                                                                                                                 |
+| ----------------------- | ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| luxPrevButtonConfig     | LuxStepperLargeButtonInfo | Konfigurationsobjekt des Zurück-Buttons.                                                                                                                                                                                                     |
+| luxNextButtonConfig     | LuxStepperLargeButtonInfo | Konfigurationsobjekt des Weiter-Buttons.                                                                                                                                                                                                     |
+| luxFinButtonConfig      | LuxStepperLargeButtonInfo | Konfigurationsobjekt des Abschließen-Buttons.                                                                                                                                                                                                |
+| luxCurrentStepNumber    | number                    | Der Index des aktuellen Schritts (0..n). (Two-Way-Binding möglich)                                                                                                                                                                           |
+| luxStepValidationActive | boolean                   | Über diese Property kann die Validierung der Schritte (de-)aktiviert werden. Wenn die Validierung deaktiviert wird, dann ist er Weiter-Button immer aktiv und nur die Veto-Funktionen können das Navigieren zum nächsten Schritt verhindern. |
 
 ### @Output
 
-| Name                       | Typ                                           | Version | Beschreibung                                                                                  |
-| -------------------------- | --------------------------------------------- | ------- | --------------------------------------------------------------------------------------------- |
-| luxStepperFinished         | EventEmitter \<void>                           | 11.8.0  | Das Event wird gefeuert, wenn der Stepper erfolgreich abgeschlossen wurde.                    |
-| luxStepChanged             | EventEmitter \<LuxStepperLargeSelectionEvent\> | 11.8.0  | Das Event wird gefeuert, wenn der Schritt gewechselt wird.                                    |
-| luxCurrentStepNumberChange | EventEmitter \<number\>                        | 11.8.0  | Das Event wird gefeuert, wenn der Schritt gewechselt wird und ermöglicht das Two-Way-Binding. |
+| Name                       | Typ                                           | Beschreibung                                                                                  |
+| -------------------------- | --------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| luxStepperFinished         | EventEmitter \<void>                          | Das Event wird gefeuert, wenn der Stepper erfolgreich abgeschlossen wurde.                    |
+| luxStepChanged             | EventEmitter \<LuxStepperLargeSelectionEvent> | Das Event wird gefeuert, wenn der Schritt gewechselt wird.                                    |
+| luxCurrentStepNumberChange | EventEmitter \<number\>                       | Das Event wird gefeuert, wenn der Schritt gewechselt wird und ermöglicht das Two-Way-Binding. |
 
 ## Components
 
@@ -49,54 +65,54 @@ Diese Component entspricht einem einzelnen Step im Stepper.
 
 #### Allgemein
 
-| Name          | Version | Beschreibung           |
-| ------------- | ------- | ---------------------- |
-| selector      | 11.8.0  | lux-stepper-large-step |
+| Name     | Beschreibung           |
+| -------- | ---------------------- |
+| selector | lux-stepper-large-step |
 
 #### @Input
 
-| Name         | Typ                                                                | Version | Beschreibung                                                             | Standard-Wert |
-| ------------ | ------------------------------------------------------------------ | ------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
-| luxTitle     | string                                                             | 11.8.0  | Der Titel des Schritts, wird z.B. in der Navigationsleiste angezeigt.                                                                                                                                                                                                               | ''                                                     |
-| luxTouched   | boolean                                                            | 11.8.0  | Gibt an, ob der Schritt bereits besucht wurde.                                                                                                                                                                                                                                      | false                                                  |
-| luxCompleted | boolean                                                            | 11.8.0  | Gibt an, ob der Schritt erfolgreich abgeschlossen wurde.                                                                                                                                                                                                                            | false                                                  |
-| luxVetoFn    | (clickEvent: LuxStepperLargeClickEvent) => Promise\<LuxVetoState\> | 11.8.0  | Diese Funktion wird aufgerufen, wenn versucht wird, den Schritt zu wechseln. D.h. hier kann zusätzliche Logik (Validierung im Backend,...) ausgeführt werden. Als Rückgabewert liefert das Promise `LuxVetoState.navigationAccepted` oder `LuxVetoState.navigationRejected` zurück. | () => Promise.resolve(LuxVetoState.navigationAccepted) |
+| Name         | Typ                                                                | Beschreibung                                                                                                                                                                                                                                                                        |
+| ------------ | ------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| luxTitle     | string                                                             | Der Titel des Schritts, wird z.B. in der Navigationsleiste angezeigt.                                                                                                                                                                                                               |
+| luxTouched   | boolean                                                            | Gibt an, ob der Schritt bereits besucht wurde.                                                                                                                                                                                                                                      |
+| luxCompleted | boolean                                                            | Gibt an, ob der Schritt erfolgreich abgeschlossen wurde.                                                                                                                                                                                                                            |
+| luxVetoFn    | (clickEvent: LuxStepperLargeClickEvent) => Promise\<LuxVetoState\> | Diese Funktion wird aufgerufen, wenn versucht wird, den Schritt zu wechseln. D.h. hier kann zusätzliche Logik (Validierung im Backend,...) ausgeführt werden. Als Rückgabewert liefert das Promise `LuxVetoState.navigationAccepted` oder `LuxVetoState.navigationRejected` zurück. |
 
 ### @ViewChild
 
-| Name            | ng-Template-Id | Version  | Typ                | Beschreibung               |
-| --------------- | -------------- | -------  | ------------------ | ---------------------------|
-| contentTemplate | #content       | 11.8.0   | TemplateRef\<any\> | Enthält den Schrittinhalt. |
+| Name            | ng-Template-Id | Typ                | Beschreibung               |
+| --------------- | -------------- | ------------------ | -------------------------- |
+| contentTemplate | #content       | TemplateRef\<any\> | Enthält den Schrittinhalt. |
 
 ## Classes / Interfaces
 
 ### LuxVetoState (enum)
 
-| Name               | Wert | Version | Typ         | Beschreibung                                                                                                 |
-| ------------------ | ---- |-------  | ----------- | ------------------------------------------------------------------------------------------------------------ |
-| navigationAccepted | 0    | 11.8.0  | enum-Wert   | Dieser Wert wird verwendet, wenn zum nächsten Schritt navigiert werden darf. (siehe `luxVetoFn`)             |
-| navigationRejected | 1    | 11.8.0  | enum-Wert   | Dieser Wert wird verwendet, wenn _**nicht**_ zum nächsten Schritt navigiert werden darf. (siehe `luxVetoFn`) |
+| Name               | Wert | Typ       | Beschreibung                                                                                                 |
+| ------------------ | ---- | --------- | ------------------------------------------------------------------------------------------------------------ |
+| navigationAccepted | 0    | enum-Wert | Dieser Wert wird verwendet, wenn zum nächsten Schritt navigiert werden darf. (siehe `luxVetoFn`)             |
+| navigationRejected | 1    | enum-Wert | Dieser Wert wird verwendet, wenn _**nicht**_ zum nächsten Schritt navigiert werden darf. (siehe `luxVetoFn`) |
 
 ### ILuxStepperLargeStep
 
-| Name            | Typ                                                                     | Version  | Beschreibung                                                             |
-| --------------- | ----------------------------------------------------------------------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| luxTitle        | string                                                                  | 11.8.0   | Der Titel des Schritts, wird z.B. in der Navigationsleiste angezeigt.                                                                                                                                                                                                               |
-| luxTouched      | boolean                                                                 | 11.8.0   | Gibt an, ob der Schritt bereits besucht wurde.                                                                                                                                                                                                                                      |
-| luxCompleted    | boolean                                                                 | 11.8.0   | Gibt an, ob der Schritt erfolgreich abgeschlossen wurde.                                                                                                                                                                                                                            |
-| luxDisabled     | boolean                                                                 | 11.10.0  | Gibt an, ob der Schritt erfolgreich abgeschlossen wurde.                                                                                                                                                                                                                            |
-| luxVetoFn       | (clickEvent:&nbsp;LuxStepperLargeClickEvent) => Promise\<LuxVetoState\> | 11.8.0   | Diese Funktion wird aufgerufen, wenn versucht wird, den Schritt zu wechseln. D.h. hier kann zusätzliche Logik (Validierung im Backend,...) ausgeführt werden. Als Rückgabewert liefert das Promise `LuxVetoState.navigationAccepted` oder `LuxVetoState.navigationRejected` zurück. |
-| contentTemplate | TemplateRef\<any\>                                                      | 11.8.0   | Enthält eine `TemplateRef` auf den Inhalt.                                                                                                                                                                                                                                          |
+| Name            | Typ                                                                     | Beschreibung                                                                                                                                                                                                                                                                        |
+| --------------- | ----------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| luxTitle        | string                                                                  | Der Titel des Schritts, wird z.B. in der Navigationsleiste angezeigt.                                                                                                                                                                                                               |
+| luxTouched      | boolean                                                                 | Gibt an, ob der Schritt bereits besucht wurde.                                                                                                                                                                                                                                      |
+| luxCompleted    | boolean                                                                 | Gibt an, ob der Schritt erfolgreich abgeschlossen wurde.                                                                                                                                                                                                                            |
+| luxDisabled     | boolean                                                                 | Gibt an, ob der Schritt erfolgreich abgeschlossen wurde.                                                                                                                                                                                                                            |
+| luxVetoFn       | (clickEvent:&nbsp;LuxStepperLargeClickEvent) => Promise\<LuxVetoState\> | Diese Funktion wird aufgerufen, wenn versucht wird, den Schritt zu wechseln. D.h. hier kann zusätzliche Logik (Validierung im Backend,...) ausgeführt werden. Als Rückgabewert liefert das Promise `LuxVetoState.navigationAccepted` oder `LuxVetoState.navigationRejected` zurück. |
+| contentTemplate | TemplateRef\<any\>                                                      | Enthält eine `TemplateRef` auf den Inhalt.                                                                                                                                                                                                                                          |
 
 ### LuxStepperLargeButtonInfo
 
-| Name               | Version | Typ                             | Optional | Beschreibung                                                    |
-| ------------------ | ------- | ------------------------------- | -------- | --------------------------------------------------------------- |
-| label              | 11.8.0  | string                          | ja       | Die Bezeichnung des Buttons.                                    |
-| color              | 11.8.0  | Siehe [lux-button](lux‐button). | ja       | Siehe [lux-button](lux‐button).                                 |
-| iconName           | 11.8.0  | string                          | ja       | Der Iconname.                                                   |
-| iconShowRight      | 11.8.0  | boolean                         | ja       | Gibt an, ob das Icon rechts von der Bezeichnung angezeigt wird. |
-| alignIconWithLabel | 11.8.0  | boolean                         | ja       | Gibt an, ob das Icon anhand der Bezeichnung ausgerichtet wird.  |
+| Name               | Typ                             | Beschreibung                                                    |
+| ------------------ | ------------------------------- | --------------------------------------------------------------- |
+| label              | string                          | Die Bezeichnung des Buttons.                                    |
+| color              | Siehe [lux-button](lux‐button). | Siehe [lux-button](lux‐button).                                 |
+| iconName           | string                          | Der Iconname.                                                   |
+| iconShowRight      | boolean                         | Gibt an, ob das Icon rechts von der Bezeichnung angezeigt wird. |
+| alignIconWithLabel | boolean                         | Gibt an, ob das Icon anhand der Bezeichnung ausgerichtet wird.  |
 
 Es gibt die folgenden Konstanten für die Standardkonfigurationen:
 
@@ -106,22 +122,22 @@ Es gibt die folgenden Konstanten für die Standardkonfigurationen:
 
 ### LuxStepperLargeClickEvent
 
-| Name               | Version  | Typ                                 | Optional | Beschreibung                                                                                |
-| ------------------ | -------- | ----------------------------------- | -------- | ------------------------------------------------------------------------------------------- |
-| stepper            | 11.8.0   | LuxStepperLargeComponent            | nein     | Die Stepperkomponente.                                                                      |
-| newIndex           | 11.8.0   | number                              | nein     | Der neue Index zu dem navigiert wird, wenn kein Veto eingelegt wird. (Siehe `luxVetoFn`).   |
-| newStep            | 11.8.0   | ILuxStepperLargeStep                | nein     | Der neue Schritt zu dem navigiert wird, wenn kein Veto eingelegt wird. (Siehe `luxVetoFn`). |
-| newStep            | 11.12.0  | LuxStepperLargeClickEventSourceType | nein     | Gibt die Quelle des Events an.                                                              |
+| Name     | Typ                                 | Beschreibung                                                                                |
+| -------- | ----------------------------------- | ------------------------------------------------------------------------------------------- |
+| stepper  | LuxStepperLargeComponent            | Die Stepperkomponente.                                                                      |
+| newIndex | number                              | Der neue Index zu dem navigiert wird, wenn kein Veto eingelegt wird. (Siehe `luxVetoFn`).   |
+| newStep  | ILuxStepperLargeStep                | Der neue Schritt zu dem navigiert wird, wenn kein Veto eingelegt wird. (Siehe `luxVetoFn`). |
+| newStep  | LuxStepperLargeClickEventSourceType | Gibt die Quelle des Events an.                                                              |
 
 ### LuxStepperLargeSelectionEvent
 
-| Name               | Version | Typ                             | Optional | Beschreibung                       |
-| ------------------ | ------- | ------------------------------- | -------- | -----------------------------------|
-| stepper            | 11.8.0  | LuxStepperLargeComponent        | nein     | Die Stepperkomponente.             |
-| currentIndex       | 11.8.0  | number                          | nein     | Der Index des aktuellen Schritts.  |
-| currentStep        | 11.8.0  | ILuxStepperLargeStep            | nein     | Der aktuelle Schritt.              |
-| prevIndex          | 11.8.0  | number                          | nein     | Der Index des vorherigen Schritts. |
-| prevStep           | 11.8.0  | ILuxStepperLargeStep            | nein     | Der vorherige Schritt.             |
+| Name         | Typ                      | Beschreibung                       |
+| ------------ | ------------------------ | ---------------------------------- |
+| stepper      | LuxStepperLargeComponent | Die Stepperkomponente.             |
+| currentIndex | number                   | Der Index des aktuellen Schritts.  |
+| currentStep  | ILuxStepperLargeStep     | Der aktuelle Schritt.              |
+| prevIndex    | number                   | Der Index des vorherigen Schritts. |
+| prevStep     | ILuxStepperLargeStep     | Der vorherige Schritt.             |
 
 ## Beispiele
 
@@ -131,9 +147,9 @@ Es gibt die folgenden Konstanten für die Standardkonfigurationen:
 
 Ts: ExampleComponent
 
-```Typescript
+```typescript
 export class ExampleComponent implements OnInit, OnDestroy {
-  infoCompleted = false;
+    infoCompleted = false;
 
   personForm: FormGroup;
   personCompleted = false;
@@ -145,10 +161,28 @@ export class ExampleComponent implements OnInit, OnDestroy {
 
   constructor(
     private snackbar: LuxSnackbarService,
-    private fb: FormBuilder,
     public dataService: ExampleDataService,
     private router: Router
-  ) {}
+  ) {
+    this.personForm = new FormGroup({
+      givenName: new FormControl<string>('', Validators.required),
+      familyName: new FormControl<string>('', Validators.required)
+    });
+
+    this.subscriptions.push(
+      this.personForm.statusChanges.subscribe(() => {
+        this.personCompleted = this.personForm.valid;
+
+        if (this.personCompleted) {
+          this.dataService.data.person = this.personForm.value;
+        }
+      })
+    );
+
+    this.consentForm = new FormGroup({
+      consent: new FormControl<string>('', Validators.required)
+    });
+  }
 
   onFinish() {
     // In dieser Demo gibt es kein Backend und deshalb wird eine
@@ -172,25 +206,6 @@ export class ExampleComponent implements OnInit, OnDestroy {
   }
 
   ngOnInit() {
-    this.personForm = this.fb.group({
-      givenName: ['', Validators.required],
-      familyName: ['', Validators.required]
-    });
-
-    this.subscriptions.push(
-      this.personForm.statusChanges.subscribe(() => {
-        this.personCompleted = this.personForm.valid;
-
-        if (this.personCompleted) {
-          this.dataService.data.person = this.personForm.value;
-        }
-      })
-    );
-
-    this.consentForm = this.fb.group({
-      consent: ['', Validators.required]
-    });
-
     this.subscriptions.push(
       this.consentForm.statusChanges.subscribe(() => {
         this.consentCompleted = this.consentForm.valid;
@@ -216,7 +231,7 @@ export class ExampleComponent implements OnInit, OnDestroy {
 
 Html: ExampleComponent
 
-```Html
+```html
 <div class="app-stepper-large-container">
   <lux-stepper-large (luxStepperFinished)="onFinish()">
     <lux-stepper-large-step luxTitle="Allgemeine Information" [luxCompleted]="infoCompleted">
@@ -295,7 +310,7 @@ Html: ExampleComponent
 
 Scss: ExampleComponent
 
-```Scss
+```scss
 .app-stepper-large-container {
   margin: 10px;
   overflow: hidden;
@@ -310,7 +325,7 @@ lux-stepper-large {
 
 TS: ExampleDataService
 
-```Typescript
+```typescript
 import { Injectable } from '@angular/core';
 
 @Injectable({
@@ -326,7 +341,7 @@ export class ExampleDataService {
 
 TS: ExampleStepComponent
 
-```Typescript
+```typescript
 @Component({
   selector: 'app-example-step',
   templateUrl: './example-step.component.html',
@@ -339,7 +354,7 @@ export class ExampleStepComponent extends LuxStepperLargeStepComponent implement
     {
       text: 'Beim ersten Klick auf den Weiter-Button wird in dieser Demo ein Veto simuliert.',
       iconName: 'fas fa-exclamation-circle',
-      color: LuxBackgroundColorsEnum.red
+      color: 'red'
     }
   ];
 
@@ -347,18 +362,13 @@ export class ExampleStepComponent extends LuxStepperLargeStepComponent implement
 
   subscriptions: Subscription[] = [];
 
-  constructor(private fb: FormBuilder, public dataService: ExampleDataService) {
+  constructor(public dataService: ExampleDataService) {
     super();
-  }
 
-  ngOnInit(): void {
-    this.luxTitle = 'Angaben zur Adresse';
-    this.luxVetoFn = this.createVetoPromise;
-
-    this.form = this.fb.group({
-      street: ['', Validators.required],
-      number: ['', Validators.required],
-      city: ['', Validators.required]
+    this.form = new FormGroup({
+      street: new FormControl<string>('', Validators.required),
+      number: new FormControl<string>('', Validators.required),
+      city: new FormControl<string>('', Validators.required)
     });
 
     this.luxCompleted = this.form.valid;
@@ -368,6 +378,11 @@ export class ExampleStepComponent extends LuxStepperLargeStepComponent implement
         this.luxCompleted = this.form.valid;
       })
     );
+  }
+
+  ngOnInit(): void {
+    this.luxTitle = 'Angaben zur Adresse';
+    this.luxVetoFn = this.createVetoPromise;
   }
 
   createVetoPromise(event: LuxStepperLargeClickEvent): Promise<LuxVetoState> {
@@ -419,7 +434,7 @@ export class ExampleStepComponent extends LuxStepperLargeStepComponent implement
 
 Html: ExampleStepComponent
 
-```Html
+```html
 <ng-template #content>
   <ng-container [formGroup]="form">
     <h2>Angaben zur Adresse</h2>

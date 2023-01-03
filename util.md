@@ -1,81 +1,50 @@
-- [LuxColorsEnum](#luxcolorsenum)
-- [LuxFontColorsEnum](#luxfontcolorsenum)
-- [LuxConsoleService](#luxconsoleservice)
-- [LuxMediaQueryObserverService](#luxmediaqueryobserverservice)
-- [LuxPaginatorIntl](#luxpaginatorintl)
-- [LuxStorageService](#luxstorageservice)
-- [LuxUtil](#luxutil)
+# Util
+
+- [Util](#util)
+  - [Classes / Interfaces](#classes--interfaces)
+    - [LuxConsoleService](#luxconsoleservice)
+      - [1. Beispiel: Nicht-statische Funktionen](#1-beispiel-nicht-statische-funktionen)
+      - [2. Beispiel: Statische Funktionen](#2-beispiel-statische-funktionen)
+    - [LuxMediaQueryObserverService](#luxmediaqueryobserverservice)
+      - [1. Beispiel: MediaQuery-Changes](#1-beispiel-mediaquery-changes)
+    - [LuxPaginatorIntl](#luxpaginatorintl)
+    - [LuxStorageService](#luxstorageservice)
+      - [1. Beispiel: Ohne Observer](#1-beispiel-ohne-observer)
+      - [2. Beispiel: Mit Observer](#2-beispiel-mit-observer)
+    - [LuxUtil](#luxutil)
+      - [Fehlertexte](#fehlertexte)
 
 ## Classes / Interfaces
-Unter LUX-UTIL sind alle Klassen, Services, Interfaces, etc. zusammengefasst, 
-die zu keiner Component/Directive/Pipe zugewiesen werden können und allgemein 
+
+Unter LUX-UTIL sind alle Klassen, Services, Interfaces, etc. zusammengefasst,
+die zu keiner Component/Directive/Pipe zugewiesen werden können und allgemein
 nützlich für andere Applikationen sein können.
 
-### LuxColorsEnum
-Diese enthalten lediglich die Bezeichner für die Namen der entsprechenden Werte 
-aus unserer _luxstyles.scss-Datei, in der die tatsächlichen Farb-Codes für die 
-Farben stehen.
-
-Die LuxComponents nutzen an verschiedenen Stellen die Farben aus diesen Enums 
-und nutzen die Funktion [getColorsByBgColorsEnum](#luxutil) aus der LuxUtil 
-um die passenden Font-Farben anhand der Background-Farben zu erhalten.
-
-Für jede Farbe gibt es ebenfalls eine entsprechende CSS-Klasse:
-- lux-bg-color-{bgColorName}
-- lux-color-{bgColorName}
-- lux-font-color-{fontColorName}
-
-| Farbe  | 
-| ------ | 
-| red    | 
-| green  | 
-| purple | 
-| blue   | 
-| gray   | 
-| orange | 
-| brown  | 
-| white  | 
-| black  | 
-
-### LuxMessageBoxColor
-Alle Farben stehen im Abschnitt [LuxColorsEnum](#luxcolorsenum).
-
-Für die Messageboxen können die folgenden Farben verwendet werden: 
-
-| Farbe  | 
-| ------ | 
-| red    | 
-| green  | 
-| purple | 
-| blue   | 
-| gray   | 
-| orange | 
-| brown  | 
-| white  |
-
 ### LuxConsoleService
+
 Angular-Service, welcher Log-, Warn- und Error-Funktionen zum Anzeigen von Konsolen-Logs anbietet. Die Ausgaben werden nur dann dargestellt, wenn sich die Applikation nicht im Produktiv-Modus befindet.
-Die nicht-statischen Funktionen unterscheiden sich in der Funktionalität nur dahingehend von den Statischen, dass sie die Datei inklusive Zeile des Log-Aufrufes mit ausgeben. 
+Die nicht-statischen Funktionen unterscheiden sich in der Funktionalität nur dahingehend von den Statischen, dass sie die Datei inklusive Zeile des Log-Aufrufes mit ausgeben.
 Die jeweiligen Einträge werden mit Datum + Zeitangabe angezeigt.
 
 Der Service sollte im Root-Module der Applikation in den Providern eingetragen werden.
 
-| Name | Beschreibung | 
-| ---- | ------------ |
-| log | Nicht-statische Funktion, welche einen einfachen Log-Eintrag darstellt. |
-| warn | Nicht-statische Funktion, welche eine Log-Warnung darstellt. |
-| error | Nicht-statische Funktion, welche einen Log-Fehler darstellt. |
+| Name  | Beschreibung                                                            |
+| ----- | ----------------------------------------------------------------------- |
+| log   | Nicht-statische Funktion, welche einen einfachen Log-Eintrag darstellt. |
+| warn  | Nicht-statische Funktion, welche eine Log-Warnung darstellt.            |
+| error | Nicht-statische Funktion, welche einen Log-Fehler darstellt.            |
 
-| Name | Beschreibung | 
-| ---- | ------------ |
-| LOG | Statische Funktion, welche einen einfachen Log-Eintrag darstellt. |
-| WARN | Statische Funktion, welche eine Log-Warnung darstellt. |
-| ERROR | Statische Funktion, welche einen Log-Fehler darstellt. |
+| Name  | Beschreibung                                                      |
+| ----- | ----------------------------------------------------------------- |
+| LOG   | Statische Funktion, welche einen einfachen Log-Eintrag darstellt. |
+| WARN  | Statische Funktion, welche eine Log-Warnung darstellt.            |
+| ERROR | Statische Funktion, welche einen Log-Fehler darstellt.            |
 
 #### 1. Beispiel: Nicht-statische Funktionen
 
 Ts
-```
+
+```typescript
 constructor(private logger: LuxConsoleService) {
     this.logger.log('Hallo Welt!');
 }
@@ -84,31 +53,34 @@ constructor(private logger: LuxConsoleService) {
 #### 2. Beispiel: Statische Funktionen
 
 Ts
-```
+
+```typescript
 constructor() {
     LuxConsoleService.LOG('Hallo Welt!');
 }
 ```
 
 ### LuxMediaQueryObserverService
+
 Der LuxMediaQueryObserverService bietet Funktionen an, um auf Änderungen der Bildschirmbreite zu reagieren.
 
-!!! Der LuxMediaQueryObserverService muss als Provider eingetragen werden. 
+> Der LuxMediaQueryObserverService muss als Provider eingetragen werden.
 
-| Funktion | Version | Beschreibung | Rückgabe-Wert | 
-| -------- | ------- | ------------ | ------------- |
-| activeMediaQuery | 1.5.11 | Diese Methode liefert den aktuellen Media-Query-Wert zurück (z.B. 'md'). | string |
-| getMediaQueryChangedAsObservable | 1.5.11 | Diese Methode liefert ein Observable zurück, welches über alle Änderungen an der aktuellen Media-Query informiert wird. | Observable<string> |
-| isXS | 1.5.11 | Diese Methode prüft ob aktuell der aktuelle Media-Query-Wert für XS (bis 599px) gültig ist. | boolean |
-| isSM | 1.5.11 | Diese Methode prüft ob aktuell der aktuelle Media-Query-Wert für SM (bis 959px) gültig ist. | boolean |
-| isMD | 1.5.11 | Diese Methode prüft ob aktuell der aktuelle Media-Query-Wert für MD (bis 1279px) gültig ist. | boolean |
-| isLG | 1.5.11 | Diese Methode prüft ob aktuell der aktuelle Media-Query-Wert für LG (bis 1919px) gültig ist. | boolean |
-| isXL | 1.5.11 | Diese Methode prüft ob aktuell der aktuelle Media-Query-Wert für XL (bis 5000px) gültig ist. | boolean |
+| Funktion / Property                                      | Beschreibung                                                                                                            |
+| -------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| activeMediaQuery: string                                 | Dieses Property liefert den aktuellen Media-Query-Wert zurück (z.B. 'md').                                              |
+| getMediaQueryChangedAsObservable(): Observable \<string> | Diese Methode liefert ein Observable zurück, welches über alle Änderungen an der aktuellen Media-Query informiert wird. |
+| isXS(): boolean                                          | Diese Methode prüft ob aktuell der aktuelle Media-Query-Wert für XS (bis 599px) gültig ist.                             |
+| isSM(): boolean                                          | Diese Methode prüft ob aktuell der aktuelle Media-Query-Wert für SM (bis 959px) gültig ist.                             |
+| isMD(): boolean                                          | Diese Methode prüft ob aktuell der aktuelle Media-Query-Wert für MD (bis 1279px) gültig ist.                            |
+| isLG(): boolean                                          | Diese Methode prüft ob aktuell der aktuelle Media-Query-Wert für LG (bis 1919px) gültig ist.                            |
+| isXL(): boolean                                          | Diese Methode prüft ob aktuell der aktuelle Media-Query-Wert für XL (bis 5000px) gültig ist.                            |
 
 #### 1. Beispiel: MediaQuery-Changes
 
 Ts
-```
+
+```typescript
 @Component({
   selector: 'app-beispiel',
   ...
@@ -136,24 +108,27 @@ export class BeispielComponent implements OnInit, OnDestroy {
 ```
 
 ### LuxPaginatorIntl
-Die Lux-Implementierung von MatPaginatorIntl, also der Sprachkonfiguration für die Paginations. 
+
+Die Lux-Implementierung von MatPaginatorIntl, also der Sprachkonfiguration für die Paginations.
 Die [lux-table](lux‐table) und [lux-message-box](lux‐message‐box) nutzen beide diese Konfiguration.
 
-| Name | Neuer Wert | 
-| ---- | ---------- |
-| itemsPerPageLabel | 'Elemente pro Seite' |
-| nextPageLabel | 'Nächste Seite' |
-| previousPageLabel | 'Vorherige Seite' |
-| lastPageLabel | 'Letzte Seite' |
-| firstPageLabel | 'Erste Seite' |
-| getRangeLabel | \<x\> + ' von ' + \<y\> |
+| Name              | Neuer Wert              |
+| ----------------- | ----------------------- |
+| itemsPerPageLabel | 'Elemente pro Seite'    |
+| nextPageLabel     | 'Nächste Seite'         |
+| previousPageLabel | 'Vorherige Seite'       |
+| lastPageLabel     | 'Letzte Seite'          |
+| firstPageLabel    | 'Erste Seite'           |
+| getRangeLabel     | \<x\> + ' von ' + \<y\> |
 
 ### LuxStorageService
+
 Der LuxStorageService speichert Daten im lokalen Browserstorage. Wenn man beim Speichern (Methode -> setItem) angibt, dass es sich um sensible Daten handelt, können diese einfach über die Methode 'clearSensitiveItems' gelöscht werden.
 
-!!! Der LuxStorageService muss als Provider in der Datei "app.module.ts" eingetragen werden. 
+> Der LuxStorageService muss als Provider in der Datei "app.module.ts" eingetragen werden.
 
 Im Chrome-Browser kann der Storage wie folgt angezeigt und geändert werden:
+
 - mit F12 die Developer Tools öffnen
 - auf den Reiter 'Application' wechseln
 - links den 'Local Storage' aufklappen
@@ -161,19 +136,20 @@ Im Chrome-Browser kann der Storage wie folgt angezeigt und geändert werden:
 - den Wert des Schlüsseln 'FilterDatum' ändern (Doppelklick auf den Wert)
 - mit Return den neuen Wert übernehmen
 
-| Funktion | Version | Beschreibung | Rückgabe-Wert | 
-| -------- | ------- | ------------ | ------------- |
-| getItem(key: string) | 1.5.7 | Diese Methode liefert den Wert für den übergebenen Schlüssel zurück. | string |
-| getItemAsObservable(key: string) | 1.5.7 | Diese Methode liefert ein Observable zurück, das über alle Änderungen an dem Schlüssel informiert wird. | Observable<string> |
-| setItem(key: string, value: string, sensitive: boolean) | 1.5.7 | Diese Methode setzt den übergebenen Wert für den Schlüssel. Zusätzlich muss angegeben werden, ob es sich um sensible oder personenbezogene Daten handelt. | void |
-| removeItem(key: string) | 1.5.7 | Diese Methode entfernt den übergebenen Schlüssel. | void |
-| clearSensitiveItems() | 1.5.7 | Diese Methode löscht alle sensiblen und personenbezogenen Einträge (d.h. alle Items bei denen das Flag 'sensitive' auf true gesetzt wurde). | void |
-| clearAll() | 1.5.7 | Diese Methode löscht alle Einträge aus dem Storage. | void |
+| Funktion                                                      | Beschreibung                                                                                                                                              |
+| ------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| getItem(key: string): string                                  | Diese Methode liefert den Wert für den übergebenen Schlüssel zurück.                                                                                      |
+| getItemAsObservable(key: string): Observable \<string>        | Diese Methode liefert ein Observable zurück, das über alle Änderungen an dem Schlüssel informiert wird.                                                   |
+| setItem(key: string, value: string, sensitive: boolean): void | Diese Methode setzt den übergebenen Wert für den Schlüssel. Zusätzlich muss angegeben werden, ob es sich um sensible oder personenbezogene Daten handelt. |
+| removeItem(key: string): void                                 | Diese Methode entfernt den übergebenen Schlüssel.                                                                                                         |
+| clearSensitiveItems(): void                                   | Diese Methode löscht alle sensiblen und personenbezogenen Einträge (d.h. alle Items bei denen das Flag 'sensitive' auf true gesetzt wurde).               |
+| clearAll(): void                                              | Diese Methode löscht alle Einträge aus dem Storage.                                                                                                       |
 
 #### 1. Beispiel: Ohne Observer
 
 Ts
-```
+
+```typescript
 value : string = this.luxStorageService.getItem('mustermann4711.filter.datum');
  
  
@@ -189,7 +165,8 @@ methode() {
 #### 2. Beispiel: Mit Observer
 
 Ts
-```
+
+```typescript
 ...
 value$: Observable<string>;
  
@@ -203,32 +180,35 @@ ngOnInit() {
 ```
 
 ### LuxUtil
+
 Die Klasse LuxUtil ist eine Utility-Klasse, welche eine Reihe von statischen Methoden anbietet, um Lösungen für immer wieder benötigte, allgemeine Aufgaben zu bündeln.
 
-Wichtig: 
-Um aus einem Angular-Template heraus eine dieser Methoden aufzurufen, muss diese innerhalb der dazugehörigen Typescript-Klasse gekapselt werden. 
+Wichtig:
+
+Um aus einem Angular-Template heraus eine dieser Methoden aufzurufen, muss diese innerhalb der dazugehörigen Typescript-Klasse gekapselt werden.
 Das liegt daran, dass die Templates in Angular immer nur auf Methoden und Attribute ihrer eigenen Typescript-Klassen zugreifen können.
 
-| Funktion | Version | Beschreibung | Rückgabe-Wert | Fehler | Fehlertext | 
-| -------- | ------- | ------------ | ------------- | ------ | ---------- |
-| isEmpty(str: string) | 1.2.5 | Prüft ob ein String undefiniert oder eine Länge von 0 hat. | boolean | 
-| readPropertyValueFromObject(el: any, propertyNamePath: string) | 1.2.6 | Liest aus dem Objekt "el" ein bestimmtes Feld "propertyNamePath" aus. Dieses lässt sich auch über mehrere Unterobjekte verschachteln. | any | 
-| getErrorMessage(formControl: FormControl) | 1.3.9 | Gibt eine von verschiedenen vordefinierten Fehlernachrichten passend zu den vorhandenen Fehlern der übergebenen FormControl zurück. Siehe [Fehlertexte](#fehlertexte). | string | 
-| isDate(value: any) | 1.4.22 | Prüft ob das mitgegebene Objekt ein Javascript-Date ist. | boolean |
-| isIE() | 1.4.22 | Prüft ob die Applikation von einem Internet Explorer bis Version 11 aufgerufen worden ist. | boolean | 
-| isEdge() | 1.5.14 | Prüft, ob die Applikation von einem Edge-Browser aufgerufen worden ist. | boolean | isIEorEdge() | 1.5.14 | Oderverknüpfung von isIE() und isEdge() | boolean |
-| showValidationErrors(formGroup: FormGroup) | 1.5.4 | Iteriert durch alle Controls der FormGroup und markiert diese als "touched", so dass evtl. aufgetretene Validierungsfehler direkt ersichtlich sind. Nützlich um schnell alle Fehler in einem Formular anzuzeigen. | void | 
-| goTo(id: string) | 1.5.7 | Diese Methode scollt zu dem HTML-Element mit der übergebenen Id. | void | 
-| stopEventPropagation(event: any) | 1.5.15 | Diese Methode nimmt ein Event entgegen und verhindert, dass das Event weiter verarbeitet wird. Z.B. ein Klick auf einen Button im Accordionheader sollte nicht zusätzlich das Accordion auf-/zuklappen. | void |
-| getColorsByBgColorsEnum(color: LuxBackgroundColorsEnum) | 1.7.4 | Gibt anhand der übergebenen BackgroundColor ein Objekt mit einem CSS-String für die Font- und Background-Color wieder. Der String enthält den Namen der passenden CSS-Klasse, der Farbwert kommt dann aus der _luxstyles.scss. | {backgroundCSSClass: string, fontCSSClass: string} |
+| Funktion                                                                                                         | Beschreibung                                                                                                                                                                                                                   |
+| ---------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| isEmpty(str: string): boolean                                                                                    | Prüft ob ein String undefiniert oder eine Länge von 0 hat.                                                                                                                                                                     |
+| readPropertyValueFromObject(el: any, propertyNamePath: string): any                                              | Liest aus dem Objekt "el" ein bestimmtes Feld "propertyNamePath" aus. Dieses lässt sich auch über mehrere Unterobjekte verschachteln.                                                                                          |
+| getErrorMessage(formControl: FormControl): string                                                                | Gibt eine von verschiedenen vordefinierten Fehlernachrichten passend zu den vorhandenen Fehlern der übergebenen FormControl zurück. Siehe [Fehlertexte](#fehlertexte).                                                         |
+| isDate(value: any): boolean                                                                                      | Prüft ob das mitgegebene Objekt ein Javascript-Date ist.                                                                                                                                                                       |
+| isIE(): boolean                                                                                                  | Prüft ob die Applikation von einem Internet Explorer bis Version 11 aufgerufen worden ist.                                                                                                                                     |
+| isEdge(): boolean                                                                                                | Prüft, ob die Applikation von einem Edge-Browser aufgerufen worden ist.                                                                                                                                                        |
+| showValidationErrors(formGroup: FormGroup): void                                                                 | Iteriert durch alle Controls der FormGroup und markiert diese als "touched", so dass evtl. aufgetretene Validierungsfehler direkt ersichtlich sind. Nützlich um schnell alle Fehler in einem Formular anzuzeigen.              |
+| goTo(id: string): void                                                                                           | Diese Methode scollt zu dem HTML-Element mit der übergebenen Id.                                                                                                                                                               |
+| stopEventPropagation(event: any): void                                                                           | Diese Methode nimmt ein Event entgegen und verhindert, dass das Event weiter verarbeitet wird. Z.B. ein Klick auf einen Button im Accordionheader sollte nicht zusätzlich das Accordion auf-/zuklappen.                        |
+| getColorsByBgColorsEnum(color: LuxBgAllColor \| undefined): { backgroundCSSClass: string, fontCSSClass: string } | Gibt anhand der übergebenen BackgroundColor ein Objekt mit einem CSS-String für die Font- und Background-Color wieder. Der String enthält den Namen der passenden CSS-Klasse, der Farbwert kommt dann aus der _luxstyles.scss. |
 
 #### Fehlertexte
-| Fehler | Fehlertext | 
-| ------ | ---------- |
-| required | Darf nicht leer sein |
-| minlength | Die Mindestlänge ist [n] |
-| maxlength | Die Maximallänge ist [n] |
-| email | Dies ist keine gültige E-Mailadresse |
-| min | Der Minimalwert ist [n] |
-| max | Der Maximalwert ist [n] |
-| pattern | Entspricht nicht dem Muster <xy> |
+
+| Fehler    | Fehlertext                           |
+| --------- | ------------------------------------ |
+| required  | Darf nicht leer sein                 |
+| minlength | Die Mindestlänge ist [n]             |
+| maxlength | Die Maximallänge ist [n]             |
+| email     | Dies ist keine gültige E-Mailadresse |
+| min       | Der Minimalwert ist [n]              |
+| max       | Der Maximalwert ist [n]              |
+| pattern   | Entspricht nicht dem Muster \<xy>    |
