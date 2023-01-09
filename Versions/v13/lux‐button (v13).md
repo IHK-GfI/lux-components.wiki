@@ -21,11 +21,11 @@
 | luxRaised | boolean | 1.7.11 | Gibt an, ob der Button hervorgehoben wird. | undefined |
 | luxIconName | string | 1.7.11 | Name des Font-Awesome oder Material Icons. | undefined |
 | luxIconShowRight | boolean | 11.8.0 | Gibt an, ob das Icon rechts angezeigt wird. | false |
-| luxTagId | string | 1.7.11 | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests. | undefined |
+| luxTagId | string | 1.7.11 | [LUX-Tag-Id](luxTagId-(v13)#direkte-konfiguration) für die automatischen Tests. | undefined |
 | luxDisabled | boolean | 1.7.11 | Gibt an, ob das Element deaktiviert ist. | undefined |
 | luxRounded | boolean | 1.7.11 | Gibt an, ob ein runder Button verwendet werden soll. | undefined |
 | luxIconAlignWithLabel | boolean | 1.7.11 | Entfernt die vertikale Zentrierung des Icons, so dass es mit dem Label ausgerichtet ist. | undefined |
-| luxThrottleTime | number | 11.0.0 | Verhindert, dass ein Button mehrfach hinter einander ausgelöst wird. Über diese Property kann mann den Standardwert aus der [Config - buttonConfiguration](config#buttonConfiguration) überschreiben. | 600 |
+| luxThrottleTime | number | 11.0.0 | Verhindert, dass ein Button mehrfach hinter einander ausgelöst wird. Über diese Property kann mann den Standardwert aus der [Config - buttonConfiguration](config-(v13)#buttonConfiguration) überschreiben. | 600 |
 
 ### @Output
 | Name | Typ | Version | Beschreibung | Standard-Wert | 
@@ -122,7 +122,7 @@ Html
 ## Zusatzinformationen
 
 ### Konfigurationsoptionen
-Durch Nutzung der [LUX-Components-Config](config) kann für diese Component bestimmt werden, dass der Text immer in Großbuchstaben ausgegeben wird. 
+Durch Nutzung der [LUX-Components-Config](config-(v13)) kann für diese Component bestimmt werden, dass der Text immer in Großbuchstaben ausgegeben wird. 
 Will man die LuxButtons als Ausnahmen für die Ausgabe in Großbuchstaben hinzufügen, muss der Selektor "lux-button" dem Config-Module übergeben werden.
 
 Standardmäßig werden die Texte der Buttons immer in Großbuchstaben angezeigt.
