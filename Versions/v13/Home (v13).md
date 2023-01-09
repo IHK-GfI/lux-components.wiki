@@ -1,10 +1,11 @@
 ## LUX-Components
 
+- [LUX-Components](#lux-components)
 - [Demo](#demo)
-- [Update Guide](update-guide)
+- [Update Guide](#update-guide)
 - [Theme](#theme)
 - [Config](#config)
-- [Layout](#Layout)
+- [Layout](#layout)
 - [Modules](#modules)
   - [Action-Module](#action-module)
   - [Common-Module](#common-module)
@@ -18,11 +19,13 @@
   - [Layout-Module](#layout-module)
   - [Lookup-Module](#lookup-module)
   - [Markdown-Module](#markdown-module)
-  - [Pipes-Module](#pipes-module)
+- [Pipes-Module](#pipes-module)
   - [Popup-Module](#popup-module)
-- [Util](util)
+- [Util](#util)
 
 ## Demo
+
+[config](config%20(v13))
 
 Live-Demo vom Zweig (develop):
 

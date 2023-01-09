@@ -83,4 +83,7 @@
   - [lux-dialog](lux‐dialog)
   - [lux-snackbar](lux‐snackbar)
 - Versionen
-  - [v13](Versions/v13/home)
+  - [v13 (kurz)](Home%20(v13).md)
+  - [v13 (lang)](Versions/v13/Home%20(v13))
+  - [v13 lux-button (kurz)](lux-button%20(v13))
+  - [v13 lux-button (lang)](Versions/v13/lux-button%20(v13))
