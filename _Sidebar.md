@@ -1,5 +1,7 @@
 # Sidebar
 
+Die Links in dieser Sidebar verweisen immer auf die aktuelle Dokumentation, auch wenn ein Link aus dem Bereich "Ältere Versionen" verwendet wird. Über die Pages-Suche (siehe oben) kann direkt zur Dokumentation einer Komponente in einer bestimmten Version gesprungen werden. Sucht man z.B. nach "button", dann werden die verfügbaren Dokumentationen (z.B. die Seiten "lux-button", "lux-button (v13)",...) angeboten.
+
 - [Home](home)
 - [Update Guide](update-guide)
 - [Config](config)
@@ -82,5 +84,5 @@
 - Popup-Module
   - [lux-dialog](lux‐dialog)
   - [lux-snackbar](lux‐snackbar)
-- Versionen
+- Ältere Versionen
   - [v13](Home-(v13))
