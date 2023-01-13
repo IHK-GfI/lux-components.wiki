@@ -3,6 +3,47 @@
 
 In diesem Update Guide wird beschrieben, wie man die LUX-Components aktualisieren kann. Es handelt sich um inkrementelle Updates. D.h. alle Updates müssen in der korrekten Reihenfolge (Beispiel: 14.0.0 -> 14.0.1 -> 14.1.0 -> 14.1.1 ->...) ausgeführt werden und es darf kein Update übersprungen werden, da jedes Update neben der Versionsaktualisierung in der `package.json` auch potenziell weitere wichtige Änderungen enthalten kann, die sonst fehlen würden.
 
+## Wichtige Ankündigungen
+
+### Theme `blue` wird durch `authentic` ersetzt
+
+Aktuell gibt es die folgenden drei Themes:
+
+- `blue` (entfällt ab v15.0.0 zugunsten von `authentic`)
+- `green` (bleibt bestehen)
+- `authentic` (neu)
+
+Ab der Version 15.0.0 wird das `blue`-Theme durch das `authentic`-Theme ersetzt. D.h. im Rahmen der 14er-Version muss die eigene Anwendung auf das neue `authentic`-Theme umgestellt werden, es sei denn, die eigene Anwendung nutzt das `green`-Theme. Das `green`-Theme bleibt bestehen.
+
+Alle die das `blue`-Theme verwenden, sollten den Umstieg aktiv planen. Die 15er-Version wird im Laufe dieses Jahres veröffentlicht.
+
+Für den Umstieg ist das Schematic `change-theme-to-authentic` erstellt worden. Das Schematic kann wie folgt ausgeführt werden:
+
+```bash
+ng g @ihk-gfi/lux-components-update:change-theme-to-authentic
+```
+
+Bitte den Umstieg auf einem eigenen Branch ausführen. Die Anwendung muss vollständig getestet werden. Im neuen Theme bekommen einige Komponenten den neuen Namenszusatz `ac` (z.B. `lux-input` wird zu `lux-input-ac`). Die Umbenennung wird von dem oben erwähnten Schematic ausgeführt. Achtung, sollten individuelle Styles existieren, welche die LUX-Components anderes stylen sollten (nicht empfohlen), dann müssen diese entsprechend manuell angepasst werden.
+
+### Font-Awesome- und Material-Icons werden durch LUX-Icons ersetzt
+
+Aktuell werden die Icons von Font-Awesome und Material eingesetzt. Ab der Version 15.0.0 werden nur noch die LUX-Icons verwendet. Die LUX-Icons basieren auf den frei verfügbaren [Streamline Icons](https://www.streamlinehq.com/icons/streamline-mini-line). Zusätzlich wurden individuelle Icons erstellt, die das Iconset erweitern.
+
+Für den Umstieg ist das Schematic `change-to-lux-icons` erstellt worden. Dieses Schematic wird automatisch ausgeführt, wenn man auf das neue `authentic`-Theme wechselt. Dieses Schematic kann von den Anwendungen verwendet werden, die auf dem `green`-Theme basieren.
+
+Das Schematic kann wie folgt ausgeführt werden:
+
+```bash
+ng g @ihk-gfi/lux-components-update:change-to-lux-icons
+```
+
+Das Schematic enthält eine Liste mit FA- und Material-Icons und mappt diese automatisch auf die neuen LUX-Icons. Das Schematic sollte die meisten Icons automatisch ersetzen, erhebt aber keinen Anspruch auf Vollständigkeit. Die verbleiben Icons müssen manuell ersetzt werden. Die neue [Icon-Suche](https://lux-components-develop.gfi.ihk.de/components-overview/example/icon-overview) in der LUX-Components-Demo könnte dabei eine Hilfe sein.
+
+Bitte den Umstieg auf einem eigenen Branch ausführen. Die Anwendung muss vollständig getestet werden. Bei den neuen Icons handelt es sich um SVG-Icons und nicht länger um Font-Icons. D.h. in den SCSS-Styles müssen die individuellen Font-Size-Angaben durch Width-Angaben angepasst werden.
+
+Durch die Verwendung der Streamline-Icons muss jede darauf basierende Anwendung einen entsprechenden Lizenzhinweis einbauen (siehe README.md).
+In der Demo ist der Lizenzhinweis im Footer untergebracht. Aber jede Anwenung ist selbst zuständig und kann den Ort individuell festlegen, solange er den Regeln (siehe README.md) genügt.
+
 ## Versionen
 
 - [Version 14.0.0](#version-1400)
@@ -33,6 +74,7 @@ Bitte zuerst die vollständige Anleitung lesen und danach mit dem Update beginne
 
 ## Vor dem Update
 
+1. **Den Abschnitt [Wichtige Ankündigungen](#wichtige-ankündigungen) lesen!**
 1. LUX-Components auf die letzte Version `13.x.x` (siehe [Version 13.x.x](update-guide-13)) aktualisieren.
 1. Node.js auf 16.x.x (bitte ausschließlich LTS-Versionen verwenden) aktualisieren und ab sofort verwenden.
 
