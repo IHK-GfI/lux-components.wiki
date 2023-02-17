@@ -266,6 +266,27 @@ Html
 
 [[/lux-common/lux-table/assets/example4.png]]
 
+**Anmerkung**: Damit die Sortierung funktioniert, muss der Wert aus der `luxColumnDef`-Property mit dem Propertynamen des Elements übereinstimmen.
+Z.B. `luxColumnDef="position"` und `{{element.position}}`. Wenn das keine Option ist, kann auch ein individueller Accessor angegeben werden.
+
+Beispiel:
+
+```typescript
+  @ViewChild(LuxTableComponent) tableComponent!: LuxTableComponent;
+
+  ngAfterViewInit() {
+    (this.tableComponent.dataSource as LuxTableDataSource<MyRowElementType>).sortingDataAccessor =
+      (element, luxColumnDef) => {
+        switch (luxColumnDef) {
+          case 'name':
+            return element.fullname;
+          default:
+            return element[luxColumnDef];
+        }
+      };
+  }
+```
+
 Ts
 
 ```typescript
