@@ -57,7 +57,7 @@ In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren k
 - LUX-Components-Updater aktualisieren:
   - `npm update @ihk-gfi/lux-components-update`
 - LUX-Components-Updater ausführen:
-  - `ng generate @ihk-gfi/lux-components-update:update-14.1.0`
+  - `ng generate @ihk-gfi/lux-components-update:update-14.2.0`
 - Wenn Probleme beim Ausführen von `npm install` mit den Abhängigkeiten (z.B. `ng-build-plus`, `@angular-devkit/build-angular`,...) auftreten sollten, bitte einmal den `node_modules`-Ordner und die `package-lock.json`-Datei löschen und noch einmal `npm install` ausführen.
 - Fertig!
 
