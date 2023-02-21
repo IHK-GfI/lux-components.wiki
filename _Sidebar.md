@@ -60,6 +60,7 @@ Die Links in dieser Sidebar verweisen immer auf die aktuelle Dokumentation, auch
   - [lux-app-content](lux‐app‐content)
   - [lux-app-footer](lux‐app‐footer)
   - [lux-app-header](lux‐app‐header)
+  - [lux-app-header-ac](lux‐app‐header-c)
   - [lux-card](lux‐card)
   - [lux-divider](lux‐divider)
   - [lux-layout-card-row](lux‐layout‐card‐row)

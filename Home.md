@@ -130,6 +130,7 @@ Für Formularelemente (z.B. [lux-input](lux‐input)) gibt es die [lux-layout-fo
 - [lux-app-content](lux‐app‐content)
 - [lux-app-footer](lux‐app‐footer)
 - [lux-app-header](lux‐app‐header)
+- [lux-app-header-ac](lux‐app‐header-ac)
 - [lux-card](lux‐card)
 - [lux-divider](lux‐divider)
 - [lux-layout-card-row](lux‐layout‐card‐row)
