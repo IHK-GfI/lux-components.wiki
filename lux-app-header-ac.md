@@ -1,8 +1,8 @@
-# LUX-App-Header-ac
+# LUX-App-Header-Ac
 
 [[/lux-layout/lux-app-header-ac/assets/lux-app-header-ac.png]]
 
-- [LUX-App-Header-ac](#lux-app-header-ac)
+- [LUX-App-Header-Ac](#lux-app-header-ac)
   - [Overview / API](#overview--api)
     - [Allgemein](#allgemein)
     - [@Input](#input)
@@ -12,6 +12,10 @@
       - [Allgemein](#allgemein-1)
       - [@Input](#input-1)
     - [LuxAppHeaderAcUserMenu](#luxappheaderacusermenu)
+    - [LuxAppHeaderAcNavMenu](#luxappheaderacnavmenu)
+      - [@Input](#input-2)
+    - [LuxAppHeaderAcNavMenuItem](#luxappheaderacnavmenuitem)
+      - [@Input](#input-3)
     - [LuxAppHeaderAcActionNavComponent](#luxappheaderacactionnavcomponent)
   - [Beispiele](#beispiele)
     - [1. Header mit User-Menu, Sprachwechsler und Navigations-Menu](#1-header-mit-user-menu-sprachwechsler-und-navigations-menu)
@@ -43,8 +47,8 @@ Darunter befindet sich Zeile in der die Nav-Bar angezeigt wird.
 | luxHideNavBar              | boolean  | Flag zum Ausblenden der Navbar des Headers, default = false                                                                                                                                               |
 | luxAriaUserMenuButtonLabel | string   | Aria-Label (z.B. für Screenreader) für den Benutzermenübutton.                                                                                                                                            |
 | luxAriaRoleHeaderLabel     | string   | Aria-Label (z.B. für Screenreader) für das Attribute "role" mit dem Wert "banner". Wenn man den Wert auf '' setzt, wird kein Attribute "role" gesetzt.                                                    |
-| luxAriaTitleIconLabel      | string   | Aria-Label (z.B. für Screenreader) für das Titelicon (nur wenn ein Link hinterlegt ist). Wenn der Link zur Hauptseite führt, könnte man den Wert auch auf 'Titelicon / Zur Hauptseite wechseln' ändern.   |
-| luxAriaTitleImageLabel     | string   | Aria-Label (z.B. für Screenreader) für das Titelimage (nur wenn ein Link hinterlegt ist). Wenn der Link zur Hauptseite führt, könnte man den Wert auch auf 'Titelimage / Zur Hauptseite wechseln' ändern. |
+| luxAriaTitleIconLabel      | string   | Aria-Label (z.B. für Screenreader) für das Appicon in der Mitte der Topbar. Wenn der Link zur Startseite führt, könnte man den Wert auch auf 'Appicon / Zur Hauptseite wechseln' ändern.   |
+| luxAriaTitleImageLabel     | string   | Aria-Label (z.B. für Screenreader) für das Titelimage. Wenn der Link zur Hauptseite führt, könnte man den Wert auch auf 'Brandlogo / Zur Hauptseite wechseln' ändern. |
 | luxLocaleSupported         | string[] | Array mit den unterstützten Sprachen. Die Sprachauswahl wird erst im App-Header angezeigt, wenn mindestens 2 Sprachen angegeben wurden.                                                                   |
 | luxLocaleBaseHref          | string   | Der BaseHref, wie z.B. '/subdomain/'                                                                                                                                                                      |
 
@@ -82,6 +86,36 @@ Dafür einfach die Component in den LuxAppHeaderComponent einbauen und die gewü
 | Name     | Beschreibung             |
 | -------- | ------------------------ |
 | selector | lux-app-header-ac-user-menu |
+
+### LuxAppHeaderAcNavMenu
+
+Das LuxAppHeaderAcNavMenu ermöglicht es ein Navigations-Menu in der unteren Nav-Bar einzufügen.
+Dafür einfach die Component in den LuxAppHeaderComponent einbauen und die gewünschte Anzahl an Menüeinträgen über LuxAppHeaderAcNavMenuItemComponents einsetzen (vergleiche auch [lux-menu](lux‐menu)).
+
+| Name     | Beschreibung             |
+| -------- | ------------------------ |
+| selector | lux-app-header-ac-nav-menu |
+
+#### @Input
+
+| Name               | Typ      | Beschreibung                          |
+| ------------------ | -------- | ------------------------------------- |
+| luxNavMenuMaximumExtended | number | Anzahl der immer sichtbaren NavMenuItems, default ist 5 |
+
+### LuxAppHeaderAcNavMenuItem
+
+Das Menu-Item für das LuxAppHeaderAcNavMenu.
+
+| Name     | Beschreibung             |
+| -------- | ------------------------ |
+| selector | lux-app-header-ac-nav-menu-item |
+
+#### @Input
+
+| Name               | Typ      | Beschreibung                          |
+| ------------------ | -------- | ------------------------------------- |
+| luxTagId           | number   | Anzahl der immer sichtbaren NavMenuItems, default ist 5 |
+| luxSelected | boolean | über dieses Flag können ausgewählte Menüeinträge markiert werden, default ist false |
 
 ### LuxAppHeaderAcActionNavComponent
 
