@@ -62,6 +62,7 @@ Für Formularelemente (z.B. [lux-input](lux‐input)) gibt es die [lux-layout-fo
 
 - [lux-button](lux‐button)
 - [lux-link](lux‐link)
+- [lux-link-plain](lux‐link‐plain)
 - [lux-menu](lux‐menu)
 
 ### Common-Module

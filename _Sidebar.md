@@ -9,6 +9,7 @@ Die Links in dieser Sidebar verweisen immer auf die aktuelle Dokumentation, auch
 - Action-Module
   - [lux-button](lux‐button)
   - [lux-link](lux‐link)
+  - [lux-link-plain](lux‐link‐plain)
   - [lux-menu](lux‐menu)
 
 - Common-Module
