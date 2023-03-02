@@ -100,10 +100,12 @@ onClick(label: string) {
 Html
 
 ```html
+<div fxLayout="row" fxLayoutGap="10px">
 <lux-button [luxRaised]="true" luxLabel="Lorem ohne" (luxClicked)="onClick('Lorem ohne')"></lux-button>
 <lux-button [luxRaised]="true" luxLabel="Lorem primary" (luxClicked)="onClick('Lorem primary')" luxColor="primary"></lux-button>
 <lux-button [luxRaised]="true" luxLabel="Lorem warn" (luxClicked)="onClick('Lorem warn')" luxColor="warn"></lux-button>
 <lux-button [luxRaised]="true" luxLabel="Lorem accent" (luxClicked)="onClick('Lorem accent')" luxColor="accent"></lux-button>
+</div>
 ```
 
 ### 3. Buttons mit Icons
@@ -121,10 +123,12 @@ onClick(label: string) {
 Html
 
 ```html
-<lux-button luxIconName="fas fa-save" [luxRaised]="true" luxLabel="Lorem ohne" (luxClicked)="onClick('Lorem ohne')"></lux-button>
-<lux-button luxIconName="fas fa-save" [luxRaised]="true" luxLabel="Lorem primary" luxColor="primary" (luxClicked)="onClick('Lorem primary')"></lux-button>
-<lux-button luxIconName="fas fa-save" [luxRaised]="true" luxLabel="Lorem warn" luxColor="warn" (luxClicked)="onClick('Lorem warn')"></lux-button>
-<lux-button luxIconName="fas fa-save" [luxRaised]="true" luxLabel="Lorem accent" luxColor="accent"> (luxClicked)="onClick('Lorem accent')"</lux-button>
+<div fxLayout="row" fxLayoutGap="10px">
+<lux-button luxIconName="lux-save" [luxRaised]="true" luxLabel="Lorem ohne" (luxClicked)="onClick('Lorem ohne')"></lux-button>
+<lux-button luxIconName="lux-save" [luxRaised]="true" luxLabel="Lorem primary" luxColor="primary" (luxClicked)="onClick('Lorem primary')"></lux-button>
+<lux-button luxIconName="lux-save" [luxRaised]="true" luxLabel="Lorem warn" luxColor="warn" (luxClicked)="onClick('Lorem warn')"></lux-button>
+<lux-button luxIconName="lux-save" [luxRaised]="true" luxLabel="Lorem accent" luxColor="accent"> (luxClicked)="onClick('Lorem accent')"</lux-button>
+</div>
 ```
 
 ### 4. Runde Buttons
@@ -143,10 +147,10 @@ Html
 
 ```html
 <div fxLayout="row" fxLayoutGap="10px">
-  <lux-button luxIconName="fas fa-user" [luxRounded]="true" (luxClicked)="onClick('1')"></lux-button>
-  <lux-button luxIconName="fas fa-user" luxColor="primary" [luxRounded]="true" (luxClicked)="onClick('2')"></lux-button>
-  <lux-button luxIconName="fas fa-user" luxColor="warn" [luxRounded]="true" (luxClicked)="onClick('3')"></lux-button>
-  <lux-button luxIconName="fas fa-user" luxColor="accent" [luxRounded]="true" (luxClicked)="onClick('3')"></lux-button>
+  <lux-button luxIconName="lux-interface-user-single" [luxRounded]="true" (luxClicked)="onClick('1')"></lux-button>
+  <lux-button luxIconName="lux-interface-user-single" luxColor="primary" [luxRounded]="true" (luxClicked)="onClick('2')"></lux-button>
+  <lux-button luxIconName="lux-interface-user-single" luxColor="warn" [luxRounded]="true" (luxClicked)="onClick('3')"></lux-button>
+  <lux-button luxIconName="lux-interface-user-single" luxColor="accent" [luxRounded]="true" (luxClicked)="onClick('3')"></lux-button>
 </div>
 ```
 
