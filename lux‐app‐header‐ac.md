@@ -29,35 +29,37 @@
 App-Header für das Theme Authentic. Der Header wird in zwei Zeilen aufgeteilt. In der oberen "Top-Bar" werden ein Icon für die jeweilige IHK und ein individuelles App-Icon angezeigt. Diese sollen mit den Links zur Hompage oder Start-Seite der App veknüpft werden. Weiterhin können hier optional eigene Action-Menüs und ein User-Menu eingefügt werden.
 Darunter befindet sich Zeile in der die Nav-Bar angezeigt wird.
 
-| Name     | Beschreibung    |
-| -------- | --------------- |
-| import   | LuxLayoutModule |
+| Name     | Beschreibung      |
+| -------- | ----------------- |
+| import   | LuxLayoutModule   |
 | selector | lux-app-header-ac |
 
 ### @Input
 
-| Name                       | Typ      | Beschreibung                                                                                                                                                                                              |
-| -------------------------- | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| luxAppTitle                | string   | Applikationstitel (z.B. LUX Components)                                                                                                                                                                   |
-| luxAppTitleShort           | string   | Applikationstitel in kurz (wird für Mobilansichten verwendet)                                                                                                                                             |
-| luxUserName                | string   | Benutzername (z.B. Max Mustermann)                                                                                                                                                                        |
-| luxBrandLogoSrc            | string   | Relative Pfadangabe zur Logodatei z.B. "assets/logos/brandlogo.svg"                                                                                                                                       |
-| luxAppLogoSrc              | string   | Relative Pfadangabe zum Appicon, dieses Icon soll gleichzeitig als favicon verwendet werden z.B. "assets/favicons/favicon.svg"                                                                            |
-| luxHideTopBar              | boolean  | Flag zum Ausblenden der Topbar des Headers, default = false                                                                                                                                               |
-| luxHideNavBar              | boolean  | Flag zum Ausblenden der Navbar des Headers, default = false                                                                                                                                               |
-| luxAriaUserMenuButtonLabel | string   | Aria-Label (z.B. für Screenreader) für den Benutzermenübutton.                                                                                                                                            |
-| luxAriaRoleHeaderLabel     | string   | Aria-Label (z.B. für Screenreader) für das Attribute "role" mit dem Wert "banner". Wenn man den Wert auf '' setzt, wird kein Attribute "role" gesetzt.                                                    |
-| luxAriaTitleIconLabel      | string   | Aria-Label (z.B. für Screenreader) für das Appicon in der Mitte der Topbar. Wenn der Link zur Startseite führt, könnte man den Wert auch auf 'Appicon / Zur Hauptseite wechseln' ändern.   |
-| luxAriaTitleImageLabel     | string   | Aria-Label (z.B. für Screenreader) für das Titelimage. Wenn der Link zur Hauptseite führt, könnte man den Wert auch auf 'Brandlogo / Zur Hauptseite wechseln' ändern. |
-| luxLocaleSupported         | string[] | Array mit den unterstützten Sprachen. Die Sprachauswahl wird erst im App-Header angezeigt, wenn mindestens 2 Sprachen angegeben wurden.                                                                   |
-| luxLocaleBaseHref          | string   | Der BaseHref, wie z.B. '/subdomain/'                                                                                                                                                                      |
+| Name                       | Typ      | Beschreibung                                                                                                                                                                             |
+| -------------------------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| luxAppTitle                | string   | Applikationstitel (z.B. LUX Components)                                                                                                                                                  |
+| luxAppTitleShort           | string   | Applikationstitel in kurz (wird für Mobilansichten verwendet)                                                                                                                            |
+| luxUserName                | string   | Benutzername (z.B. Max Mustermann)                                                                                                                                                       |
+| luxBrandLogoSrc            | string   | Relative Pfadangabe zur Logodatei z.B. "assets/logos/brandlogo.svg"                                                                                                                      |
+| luxHideBrandLogo           | boolean  | Flag zum Ausblenden des Brandlogos des Headers, default = false                                                                                                                          |
+| luxAppLogoSrc              | string   | Relative Pfadangabe zum Appicon, dieses Icon soll gleichzeitig als favicon verwendet werden z.B. "assets/favicons/favicon.svg"                                                           |
+| luxHideAppLogo             | boolean  | Flag zum Ausblenden der Applogos des Headers, default = false                                                                                                                            |
+| luxHideTopBar              | boolean  | Flag zum Ausblenden der Topbar des Headers, default = false                                                                                                                              |
+| luxHideNavBar              | boolean  | Flag zum Ausblenden der Navbar des Headers, default = false                                                                                                                              |
+| luxAriaUserMenuButtonLabel | string   | Aria-Label (z.B. für Screenreader) für den Benutzermenübutton.                                                                                                                           |
+| luxAriaRoleHeaderLabel     | string   | Aria-Label (z.B. für Screenreader) für das Attribute "role" mit dem Wert "banner". Wenn man den Wert auf '' setzt, wird kein Attribute "role" gesetzt.                                   |
+| luxAriaTitleIconLabel      | string   | Aria-Label (z.B. für Screenreader) für das Appicon in der Mitte der Topbar. Wenn der Link zur Startseite führt, könnte man den Wert auch auf 'Appicon / Zur Hauptseite wechseln' ändern. |
+| luxAriaTitleImageLabel     | string   | Aria-Label (z.B. für Screenreader) für das Titelimage. Wenn der Link zur Hauptseite führt, könnte man den Wert auch auf 'Brandlogo / Zur Hauptseite wechseln' ändern.                    |
+| luxLocaleSupported         | string[] | Array mit den unterstützten Sprachen. Die Sprachauswahl wird erst im App-Header angezeigt, wenn mindestens 2 Sprachen angegeben wurden.                                                  |
+| luxLocaleBaseHref          | string   | Der BaseHref, wie z.B. '/subdomain/'                                                                                                                                                     |
 
 ### @Output
 
-| Name       | Typ                    | Beschreibung                                                                                                                     |
-| ---------- | ---------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| luxAppLogoClicked   | EventEmitter \<Event\> | Event, welches beim Klick auf den App-Logo |
-| luxBrandLogoClicked | EventEmitter \<Event\> | Event, welches beim Klick auf den Brand-Logo|
+| Name                | Typ                    | Beschreibung                                 |
+| ------------------- | ---------------------- | -------------------------------------------- |
+| luxAppLogoClicked   | EventEmitter \<Event\> | Event, welches beim Klick auf den App-Logo   |
+| luxBrandLogoClicked | EventEmitter \<Event\> | Event, welches beim Klick auf den Brand-Logo |
 
 ## Components
 
@@ -67,8 +69,8 @@ Die Sprachauswahl aus dem LUX-App-Header kann auch als eigenständige Komponente
 
 #### Allgemein
 
-| Name     | Beschreibung    |
-| -------- | --------------- |
+| Name     | Beschreibung       |
+| -------- | ------------------ |
 | selector | lux-lang-select-ac |
 
 #### @Input
@@ -83,8 +85,8 @@ Die Sprachauswahl aus dem LUX-App-Header kann auch als eigenständige Komponente
 Die LuxAppHeaderAcUserMenu ermöglicht es ein User-Menu rechts in der Top-Bar einzufügen. Das Menü zeigt ein anderes Icon an, wenn eine Userin eingeloggt ist. Gleichzeitig wird der UserName oben im geöffneten Menu-Panel angezeigt.
 Dafür einfach die Component in den LuxAppHeaderComponent einbauen und die gewünschte Anzahl an Menüeinträgen über LuxMenuItemComponents (siehe [lux-menu](lux‐menu)) einsetzen.
 
-| Name     | Beschreibung             |
-| -------- | ------------------------ |
+| Name     | Beschreibung                |
+| -------- | --------------------------- |
 | selector | lux-app-header-ac-user-menu |
 
 ### LuxAppHeaderAcNavMenu
@@ -92,29 +94,29 @@ Dafür einfach die Component in den LuxAppHeaderComponent einbauen und die gewü
 Das LuxAppHeaderAcNavMenu ermöglicht es ein Navigations-Menu in der unteren Nav-Bar einzufügen.
 Dafür einfach die Component in den LuxAppHeaderComponent einbauen und die gewünschte Anzahl an Menüeinträgen über LuxAppHeaderAcNavMenuItemComponents einsetzen (vergleiche auch [lux-menu](lux‐menu)).
 
-| Name     | Beschreibung             |
-| -------- | ------------------------ |
+| Name     | Beschreibung               |
+| -------- | -------------------------- |
 | selector | lux-app-header-ac-nav-menu |
 
 #### @Input
 
-| Name               | Typ      | Beschreibung                          |
-| ------------------ | -------- | ------------------------------------- |
+| Name                      | Typ    | Beschreibung                                            |
+| ------------------------- | ------ | ------------------------------------------------------- |
 | luxNavMenuMaximumExtended | number | Anzahl der immer sichtbaren NavMenuItems, default ist 5 |
 
 ### LuxAppHeaderAcNavMenuItem
 
 Das Menu-Item für das LuxAppHeaderAcNavMenu.
 
-| Name     | Beschreibung             |
-| -------- | ------------------------ |
+| Name     | Beschreibung                    |
+| -------- | ------------------------------- |
 | selector | lux-app-header-ac-nav-menu-item |
 
 #### @Input
 
-| Name               | Typ      | Beschreibung                          |
-| ------------------ | -------- | ------------------------------------- |
-| luxTagId           | number   | Anzahl der immer sichtbaren NavMenuItems, default ist 5 |
+| Name        | Typ     | Beschreibung                                                                        |
+| ----------- | ------- | ----------------------------------------------------------------------------------- |
+| luxTagId    | number  | Anzahl der immer sichtbaren NavMenuItems, default ist 5                             |
 | luxSelected | boolean | über dieses Flag können ausgewählte Menüeinträge markiert werden, default ist false |
 
 ### LuxAppHeaderAcActionNavComponent
@@ -123,8 +125,8 @@ DieLuxAppHeaderAcActionNavComponent ermöglicht es zusätzliche Menu-Einträge i
 
 Dafür einfach die Component in den LuxAppHeaderAcComponent einbauen und die gewünschte Anzahl an Menüeinträgen über LuxMenuItemComponents (siehe [lux-menu](lux‐menu)) einsetzen.
 
-| Name     | Beschreibung              |
-| -------- | ------------------------- |
+| Name     | Beschreibung                 |
+| -------- | ---------------------------- |
 | selector | lux-app-header-ac-action-nav |
 
 ## Beispiele
