@@ -10,6 +10,7 @@
   - [Beispiele](#beispiele)
     - [1. Normale Links](#1-normale-links)
     - [2. Links mit Icons](#2-links-mit-icons)
+    - [3. Links mit Custom-Class](#3-links-mit-custom-class)
 
 ## Overview / API
 
@@ -31,6 +32,7 @@
 | luxIconShowRight | boolean | Gibt an, ob das Icon rechts angezeigt wird.                                                                                                                             |
 | luxTagId         | string  | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests.                                                                                               |
 | luxDisabled      | boolean | Gibt an, ob das Element deaktiviert ist.                                                                                                                                |
+| luxCustomClass | string | Mit dieser Property kann ein individueller Klassename der Komponente mitgegeben werden. |
 
 ### @Output
 
@@ -65,4 +67,31 @@ Html
   Lorem ipsum dolor sit amet, <lux-link-plain luxLabel="consetetur" luxHref="http://www.ihk-gfi.de" luxIconName="lux-interface-link" [luxIconShowRight]="true"></lux-link-plain> sadipscing
   elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.
 </p>
+```
+
+### 3. Links mit Custom-Class
+
+[[/lux-action/lux-link-plain/assets/example3.png]]
+
+Html
+
+```html
+<lux-link-plain
+  luxLabel="Beispiel-Link"
+  luxHref="http://www.ihk-gfi.de" 
+  luxCustomClass="my-custom-class"
+></lux-link-plain>
+```
+
+scss
+
+```scss
+.my-custom-class {
+  color: var(--lux-theme-accent-color);
+  font-weight: 600;
+  font-size: larger;
+  font-style: italic;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  margin: 0 0.5em;
+}
 ```
