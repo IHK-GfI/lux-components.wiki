@@ -11,6 +11,7 @@
     - [1. Ohne Formular](#1-ohne-formular)
     - [2. Mit Formular](#2-mit-formular)
     - [3. Mit Suffix und Präfix](#3-mit-suffix-und-präfix)
+    - [4. Einfaches String-Array als Optionen](#4-einfaches-string-array-als-optionen)
 
 ## Overview / API
 
@@ -143,5 +144,32 @@ Html
                   [luxOptions]="options" luxControlBinding="autocomplete">
     <lux-input-prefix>ABC</lux-input-prefix>
     <lux-input-suffix><lux-icon [luxIconName]="'fas fa-tasks'"></lux-icon></lux-input-suffix>
+</lux-autocomplete>
+```
+
+### 4. Einfaches String-Array als Optionen
+
+[[/lux-form/lux-autocomplete/assets/example4.png]]
+
+Ts
+
+```typescript
+options = [
+   'Meine Aufgaben',
+   'Gruppenaufgaben',
+   'Zurückgestellte Aufgaben',
+   'Vertretungsaufgaben'
+];
+    
+myGroup = new FormGroup({
+    autocomplete: new FormControl('')
+});
+```
+
+Html
+
+```html
+<lux-autocomplete luxLabel="Mein Autocomplete" luxPlaceholder="Mein Placeholder" luxOptionLabelProp="label"
+                  [luxOptions]="options" luxControlBinding="autocomplete">
 </lux-autocomplete>
 ```
