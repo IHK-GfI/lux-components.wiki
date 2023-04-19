@@ -218,11 +218,13 @@ const myConfiguration: LuxComponentsConfigParameters = {
 
 ### LuxLayoutRowItemConfig
 
-| Name    | Typ     | Beschreibung                                       |
-| ------- | ------- | -------------------------------------------------- |
-| colSpan | number  | Gibt an, wie viel Platz ein Element einnimmt.      |
-| empty   | boolean | Gibt an, ob es sich um ein leeres Element handelt. |
-| flex    | string  | Inhalt des fxFlex-Attributes (z.B. 'none').        |
+| Name              | Typ     | Beschreibung                                                                             |
+| ----------------- | ------- | ---------------------------------------------------------------------------------------- |
+| colSpan           | number  | Gibt an, wie viel Platz ein Element einnimmt.                                            |
+| empty             | boolean | Gibt an, ob es sich um ein leeres Element handelt.                                       |
+| flex              | string  | Inhalt des fxFlex-Attributes (z.B. 'none').                                              |
+| formNoTopLabel    | boolean | Steuert die vertikale Ausrichtung eines Buttons neben einem Formcontrol ohne Toplabel    |
+| formNoBottomLabel | boolean | Steuert die vertikale Ausrichtung eines Buttons neben einem Formcontrol ohne Bottomlabel |
 
 ## Directiven
 
