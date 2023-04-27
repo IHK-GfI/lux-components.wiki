@@ -72,6 +72,7 @@ Für Formularelemente (z.B. [lux-input](lux‐input)) gibt es die [lux-layout-fo
 - [lux-message-box](lux‐message‐box)
 - [lux-progress](lux‐progress)
 - [lux-table](lux‐table)
+- [lux-textbox](lux‐textbox)
 
 ### Directives-Module
 

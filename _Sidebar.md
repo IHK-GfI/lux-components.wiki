@@ -18,6 +18,7 @@ Die Links in dieser Sidebar verweisen immer auf die aktuelle Dokumentation, auch
   - [lux-message-box](lux‐message‐box)
   - [lux-progress](lux‐progress)
   - [lux-table](lux‐table)
+  - [lux-textbox](lux‐textbox)
 - Directives-Module
   - [luxAriaDescribedby](luxariadescribedby)
   - [luxAriaExpanded](luxariaexpanded)
