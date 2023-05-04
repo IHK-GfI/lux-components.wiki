@@ -48,7 +48,7 @@ In der Demo ist der Lizenzhinweis im Footer untergebracht. Aber jede Anwenung is
 
 - [Version 14.5.0](#version-1450)
 - [Version 14.4.0](#version-1440)
-  - [Version 14.3.0](#version-1430)
+- [Version 14.3.0](#version-1430)
 - [Version 14.2.0](#version-1420)
 - [Version 14.1.0](#version-1410)
 - [Version 14.0.0](#version-1400)
