@@ -78,9 +78,13 @@ Das Update sollte auf einem eigenen Branch durchgeführt werden und nicht direkt
 1. Angular auf 12 aktualisieren:
 
    `npx @angular/cli@12 update @angular/core@12 @angular/cli@12 @angular-eslint/schematics@12 @angular/material@12 ngx-build-plus@12 --allow-dirty --force`
+
+   _Der obige Befehl führt am Ende automatisiert ein  `npm install` aus. Dabei können Abhängigkeitsfehler in die Console geloggt werden. Diese können aber ignoriert werden. Details siehe [Erklärung](#erklärung). Dies gilt bis Schritt 7. Ab Schritt 7 dürfen keine Abhängigkeitsfehler mehr auftreten._
+
 1. Angular auf 13 aktualisieren:
 
    `npx @angular/cli@13 update @angular/core@13 @angular/cli@13 @angular-eslint/schematics@13 @angular/material@13 ngx-build-plus@13 --allow-dirty --force`
+
 1. LUX-Components-Updater aktualisieren:
 
    `npm install @ihk-gfi/lux-components-update@13 --save-dev --force`
@@ -92,16 +96,40 @@ Das Update sollte auf einem eigenen Branch durchgeführt werden und nicht direkt
 
    `npm install --force`
 
-   Erklärung: Die Angular-Updater installieren immer die aktuellsten Versionen. D.h. wenn eine neue Angular-Version erscheint und der LUX-Components-Updater noch nicht angepasst wurde, dann kommt es dazu, dass der LUX-Components-Updater eine ältere Version installieren möchte. Das scheitert an der `package-lock.json`, weil dort die neueren Versionen bereits festgelegt sind. Aus diesem Grund wird hier die Option `--force` angegeben.
 1. Noch einmal die Abhängigkeiten ohne die Option `--force` aktualisieren, um auszuschließen, dass echte Probleme dadurch die unterdrückt wurden:
 
    `npm install`
+
+   Jetzt dürfen keine Abhängigkeitsfehler mehr in der Console geloggt werden!
+
 1. Die deutschen Übersetzungen der LUX-Components im Projekt aktualisieren:
 
    `npm run xi18n`
 1. Die englischen Übersetzungen der LUX-Components im Projekt aktualisieren:
 
    `ng g @ihk-gfi/lux-components-update:update-en-messages`
+
+1. In den HTML-Templates nach dem Wert `@20c44b9d-45e1-447a-a141-1de0695c9c35@` suchen und diesen ersatzlos löschen.  
+   Beispiel:
+
+   ```html
+   <lux-input luxLabel="@20c44b9d-45e1-447a-a141-1de0695c9c35@" ...></lux-input>
+   ```
+
+   Ersetzen durch:
+
+   ```html
+   <lux-input luxLabel="" ...></lux-input>
+   ```
+
+   oder
+
+   ```html
+   <lux-input ...></lux-input>
+   ```
+
+  Hierbei handelt es sich um einen Fehler im Updater, der in gewissen Konstellationen auftritt.
+
 1. Fertig!
 
 #### Nach dem Update
@@ -117,6 +145,19 @@ Das Update sollte auf einem eigenen Branch durchgeführt werden und nicht direkt
 
 - Die Meldung `Could not find Angular Material core theme. Most Material...` in der Browser-Console kann ignoriert werden. Das Theme ist ausgelagert, funktioniert aber tadellos. Nur der Checker erkennt das leider nicht und schreibt diese Warnung in die Browser-Console raus.
 - Sollte die Fehlermeldung `Error: PostCSS received undefined instead of CSS string` auftreten, dann gibt es einen leeren Styles-Eintrag (styles: ['']) in einer Komponente (@Component in einer TypeScript-Datei). Einfach danach suchen und löschen.
+- Die Klasse `LuxBackgroundColorsEnum` wird nicht gefunden. Die Klasse wurde zugunsten der folgenden [Typen](https://github.com/IHK-GfI/lux-components/blob/13.0.0/src/app/modules/lux-util/lux-colors.enum.ts) aufgegeben.
+  
+  Beispiel:
+
+  ```typescript
+  color: LuxBackgroundColorsEnum.red
+  ```
+
+  Wird zu:
+
+  ```typescript
+  color: 'red'
+  ```
 
 #### Ergänzung für JAST-Projekte
 
@@ -125,3 +166,7 @@ Das Update sollte auf einem eigenen Branch durchgeführt werden und nicht direkt
 #### Weiterführende Verweise bei Interesse oder Problemen
 
 - [Angular Update Guide](https://update.angular.io/?l=2&v=11.0-13.0)
+
+#### Erklärung
+
+Die Angular-Updater installieren immer die aktuellsten Versionen. D.h. wenn eine neue Angular-Version erscheint und der LUX-Components-Updater noch nicht angepasst wurde, dann kommt es dazu, dass der LUX-Components-Updater eine ältere Version installieren möchte. Das scheitert an der `package-lock.json`, weil dort die neueren Versionen bereits festgelegt sind. Aus diesem Grund wird hier die Option `--force` angegeben.
