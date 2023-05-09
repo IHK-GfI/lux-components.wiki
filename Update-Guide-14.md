@@ -145,6 +145,8 @@ Bitte zuerst die vollständige Anleitung lesen und danach mit dem Update beginne
 2. Angular auf 13 aktualisieren:
    `npx @angular/cli@13 update @angular/core@13 @angular/cli@13 @angular/cdk@13 @angular/material@13 @angular-eslint/schematics@13 ngx-build-plus@13 --allow-dirty --force`
 
+   _Der obige Befehl führt am Ende automatisiert ein  `npm install` aus. Dabei können Abhängigkeitsfehler in die Console geloggt werden. Diese können aber ignoriert werden. Details siehe [Erklärung](#erklärung). Dies gilt bis Schritt 7. Ab Schritt 7 dürfen keine Abhängigkeitsfehler mehr auftreten._
+
 3. Angular auf 14 aktualisieren:
    `npx @angular/cli@14 update @angular/core@14 @angular/cli@14 @angular/cdk@14 @angular/material@14 @angular-eslint/schematics@14 ngx-build-plus@14 --allow-dirty --force`
 
@@ -190,3 +192,7 @@ Bitte zuerst die vollständige Anleitung lesen und danach mit dem Update beginne
 ## Weiterführende Verweise bei Interesse oder Problemen
 
 - [Angular Update Guide](https://update.angular.io/?l=2&v=13.0-14.0)
+
+## Erklärung
+
+Die Angular-Updater installieren immer die aktuellsten Versionen. D.h. wenn eine neue Angular-Version erscheint und der LUX-Components-Updater noch nicht angepasst wurde, dann kommt es dazu, dass der LUX-Components-Updater eine ältere Version installieren möchte. Das scheitert an der `package-lock.json`, weil dort die neueren Versionen bereits festgelegt sind. Aus diesem Grund wird hier die Option `--force` angegeben.
