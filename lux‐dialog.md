@@ -17,7 +17,7 @@
     - [ILuxDialogPresetConfig](#iluxdialogpresetconfig)
     - [LuxDialogRef](#luxdialogref)
   - [Beispiele](#beispiele)
-    - [1. Confirm Dialog](#1-confirm-dialog)
+    - [1. Confirm Dialog mit Defaultbutton](#1-confirm-dialog-mit-defaultbutton)
     - [2. Dialog mit eigener Komponente](#2-dialog-mit-eigener-komponente)
   - [Zusatzinformationen](#zusatzinformationen)
 
@@ -113,13 +113,15 @@ ILuxDialogPresetConfig erbt von ILuxDialogConfig.
 
 Es existiert ein zusätzliches Objekt DEFAULT_DIALOG_PRESET_CONF mit zuvor festgelegten Standardwerten die hier ebenfalls angegeben sind.
 
-| Name            | Typ                | Beschreibung                                                                                                                            |
-| --------------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| confirmAction   | ILuxDialogAction   | Über diese Property lässt sich der "Bestätigen"-Button konfigurieren.                                                                   |
-| declineAction   | ILuxDialogAction   | Über diese Property lässt sich der "Ablehnen"-Button konfigurieren.                                                                     |
-| title           | string             | Diese Eigenschaft bestimmt den Titel des Dialogs.                                                                                       |
-| content         | string             | Diese Eigenschaft legt den Inhalt des Dialogs fest.                                                                                     |
-| contentTemplate | TemplateRef \<any> | Alternativ lässt sich zum content auch ein TemplateRef übergeben, welches kompliziertere HTML-Strukturen als einen Text enthalten kann. |
+| Name            | Typ                             | Beschreibung                                                                                                                                                                                                                                            |
+| --------------- | ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| confirmAction   | ILuxDialogAction                | Über diese Property lässt sich der "Bestätigen"-Button konfigurieren.                                                                                                                                                                                   |
+| declineAction   | ILuxDialogAction                | Über diese Property lässt sich der "Ablehnen"-Button konfigurieren.                                                                                                                                                                                     |
+| defaultButton   | 'confirm', 'decline', undefined | Über diese Property kann der Standardbutton festgelegt werden. Der Standardbutton kann direkt nach dem Öffnen des Dialogs über die Enter-Taste ausgeöst werden. `undefined` bedeutet, dass kein Button ausgelöst wird, wenn man die Enter-Taste drückt. |
+| iconName        | string                          | Ein Iconname.                                                                                                                                                                                                                                           |
+| title           | string                          | Diese Eigenschaft bestimmt den Titel des Dialogs.                                                                                                                                                                                                       |
+| content         | string                          | Diese Eigenschaft legt den Inhalt des Dialogs fest.                                                                                                                                                                                                     |
+| contentTemplate | TemplateRef \<any>              | Alternativ lässt sich zum content auch ein TemplateRef übergeben, welches kompliziertere HTML-Strukturen als einen Text enthalten kann.                                                                                                                 |
 
 ### LuxDialogRef
 
@@ -138,7 +140,7 @@ Eigene Dialog-Component müssen diese Klasse via Dependency-Injection besitzen, 
 
 ## Beispiele
 
-### 1. Confirm Dialog
+### 1. Confirm Dialog mit Defaultbutton
 
 [[/lux-popup/lux-dialog/assets/example1.png]]
 
@@ -154,14 +156,15 @@ dialogConfig: ILuxDialogPresetConfig = {
     panelClass: [],
     confirmAction: {
       label: 'Löschen',
-      raised: true,
+      outlined: true,
       color: 'warn'
     },
     declineAction: {
       label: 'Abbrechen',
-      raised: true,
-      color: undefined
-    }
+      flat: true,
+      color: 'primary'
+    },
+    defaultButton: 'decline'
 };
  
 constructor(private dialogService: LuxDialogService) {
@@ -229,28 +232,30 @@ Html - Dialog
 
 ```html
 <lux-dialog-structure>
-  <lux-dialog-title>
-    <div fxLayout="row" fxLayoutAlign="space-between center">
-      <span fxFlex="0 0 auto">Speichern</span>
-      <span fxFlex="0 0 auto"><i>Sichern Sie Ihre Daten</i></span>
-    </div>
-  </lux-dialog-title>
+  <lux-dialog-title>Speichern <i>(Sichern Sie Ihre Daten)</i></lux-dialog-title>
   <lux-dialog-content>
-    <div fxLayout="column" fxLayoutGap="8px">
-      <span>Ihre Daten werden im Anschluss an diesen Dialog gespeichert.</span>
-      <span>{{ luxDialogRef.data }}</span>
-      <b>Zusatzinformationen</b>
-      <lux-textarea luxLabel="Anmerkung" luxPlaceholder="Tragen Sie hier Ihre Anmerkungen ein">
-      </lux-textarea>
-      <lux-toggle luxLabel="AGB gelesen"
-                  luxHint="Ich habe die AGB und Datenschutzvereinbarungen gelesen und akzeptiere diese."
-                  [luxRequired]="true" #agbAcceptedToggle>
-      </lux-toggle>
+    <div class="content">
+      <lux-file-upload></lux-file-upload>
+      <div fxLayout="row" fxLayoutAlign="start center" class="toggle-agb-container">
+        <lux-toggle
+          luxLabel="AGB gelesen"
+          luxHint="Ich habe die AGB und Datenschutzvereinbarungen gelesen und akzeptiere diese."
+          [luxRequired]="true"
+          [luxNoTopLabel]="true"
+          #agbAcceptedToggle
+        >
+        </lux-toggle>
+      </div>
     </div>
   </lux-dialog-content>
   <lux-dialog-actions>
-    <lux-button luxLabel="OK" luxColor="primary" [luxDisabled]="!agbAcceptedToggle.luxChecked" [luxRaised]="true"
-                (luxClicked)="luxDialogRef.closeDialog(true)"></lux-button>
+    <lux-button
+      luxLabel="OK"
+      luxColor="primary"
+      [luxDisabled]="!agbAcceptedToggle.luxChecked"
+      [luxFlat]="true"
+      (luxClicked)="luxDialogRef.closeDialog(true)"
+    ></lux-button>
   </lux-dialog-actions>
 </lux-dialog-structure>
 ```
