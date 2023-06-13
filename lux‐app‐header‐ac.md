@@ -114,10 +114,12 @@ Das Menu-Item für das LuxAppHeaderAcNavMenu.
 
 #### @Input
 
-| Name        | Typ     | Beschreibung                                                                        |
-| ----------- | ------- | ----------------------------------------------------------------------------------- |
-| luxTagId    | number  | Anzahl der immer sichtbaren NavMenuItems, default ist 5                             |
-| luxSelected | boolean | über dieses Flag können ausgewählte Menüeinträge markiert werden, default ist false |
+| Name                | Typ             | Beschreibung                                                                                                                                                                                     |
+| ------------------- | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| luxTagId            | number          | Anzahl der immer sichtbaren NavMenuItems, default ist 5                                                                                                                                          |
+| luxSelected         | boolean         | über dieses Flag können ausgewählte Menüeinträge markiert werden, default ist false                                                                                                              |
+| luxButtonBadge      | string          | Text der in einer Badge hinter dem Label in einem Lux-Button angezeigt werden kann. Die maximale Länge beträgt vier Zeichen und wird bei Überlänge automatisch mit Ellipsis '...' abgeschnitten. |
+| luxButtonBadgeColor | LuxThemePalette | Farbe der ButtonBadge, die analog zur Button-Farbe gewählt werden kann. Mögliche Werte: "primary", "accent", "warn".                                                                             |
 
 ### LuxAppHeaderAcActionNavComponent
 

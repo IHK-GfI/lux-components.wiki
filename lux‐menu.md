@@ -49,22 +49,24 @@
 
 #### @Input
 
-| Name                   | Typ             | Beschreibung                                                                                                                                              |
-| ---------------------- | --------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| lux-menu-item          | Selector        | Selector                                                                                                                                                  |
-| luxAlwaysVisible       | boolean         | Bestimmt dass das Element unabhängig von Weight-Wert, maximal-erlaubten Elementen und Screen-Size in der horizontalen Navigation dargestellt werden soll. |
-| luxHideLabelIfExtended | boolean         | Über dieses Flag ist es möglich das Label des MenuItems im "ausgeklappten" Zustand zu verstecken.                                                         |
-| luxLabel               | string          | Bestimmt das Label, welches in dieser Component angezeigt werden soll.                                                                                    |
-| luxColor               | LuxThemePalette | Diese Property definiert die Farben der Component.                                                                                                        |
-| luxRaised              | boolean         | Gibt an, ob der Button hervorgehoben wird.                                                                                                                |
-| luxIconName            | string          | Name des Font-Awesome oder Material Icons.                                                                                                                |
-| luxTagId               | string          | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests.                                                                                 |
-| luxDisabled            | boolean         | Gibt an, ob das Element deaktiviert ist.                                                                                                                  |
-| luxRounded             | boolean         | Gibt an, ob ein runder Button verwendet werden soll.                                                                                                      |
-| luxIconAlignWithLabel  | boolean         | Entfernt die vertikale Zentrierung des Icons, so dass es mit dem Label ausgerichtet ist.                                                                  |
-| luxButtonTooltip       | string          | Tooltip für das Element. Der Tooltip wird aber nur angezeigt, wenn das Element als Button außerhalb des Menüs dargestellt wird.                           |
-| luxMenuTooltip         | string          | Tooltip für das Element. Der Tooltip wird aber nur angezeigt, wenn das Element als Button innerhalb des Menüs dargestellt wird.                           |
-| luxPrio                | number          | Über die Priorität kann die Anzeigereihenfolge beeinflusst werden.                                                                                        |
+| Name                   | Typ             | Beschreibung                                                                                                                                                                                     |
+| ---------------------- | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| lux-menu-item          | Selector        | Selector                                                                                                                                                                                         |
+| luxAlwaysVisible       | boolean         | Bestimmt dass das Element unabhängig von Weight-Wert, maximal-erlaubten Elementen und Screen-Size in der horizontalen Navigation dargestellt werden soll.                                        |
+| luxHideLabelIfExtended | boolean         | Über dieses Flag ist es möglich das Label des MenuItems im "ausgeklappten" Zustand zu verstecken.                                                                                                |
+| luxLabel               | string          | Bestimmt das Label, welches in dieser Component angezeigt werden soll.                                                                                                                           |
+| luxColor               | LuxThemePalette | Diese Property definiert die Farben der Component.                                                                                                                                               |
+| luxRaised              | boolean         | Gibt an, ob der Button hervorgehoben wird.                                                                                                                                                       |
+| luxIconName            | string          | Name des Font-Awesome oder Material Icons.                                                                                                                                                       |
+| luxTagId               | string          | [LUX-Tag-Id](luxTagId#direkte-konfiguration) für die automatischen Tests.                                                                                                                        |
+| luxDisabled            | boolean         | Gibt an, ob das Element deaktiviert ist.                                                                                                                                                         |
+| luxRounded             | boolean         | Gibt an, ob ein runder Button verwendet werden soll.                                                                                                                                             |
+| luxIconAlignWithLabel  | boolean         | Entfernt die vertikale Zentrierung des Icons, so dass es mit dem Label ausgerichtet ist.                                                                                                         |
+| luxButtonTooltip       | string          | Tooltip für das Element. Der Tooltip wird aber nur angezeigt, wenn das Element als Button außerhalb des Menüs dargestellt wird.                                                                  |
+| luxMenuTooltip         | string          | Tooltip für das Element. Der Tooltip wird aber nur angezeigt, wenn das Element als Button innerhalb des Menüs dargestellt wird.                                                                  |
+| luxPrio                | number          | Über die Priorität kann die Anzeigereihenfolge beeinflusst werden.                                                                                                                               |
+| luxButtonBadge         | string          | Text der in einer Badge hinter dem Label in einem Lux-Button angezeigt werden kann. Die maximale Länge beträgt vier Zeichen und wird bei Überlänge automatisch mit Ellipsis '...' abgeschnitten. |
+| luxButtonBadgeColor    | LuxThemePalette | Farbe der ButtonBadge, die analog zur Button-Farbe gewählt werden kann. Mögliche Werte: "primary", "accent", "warn".                                                                             |
 
 #### @Output
 
