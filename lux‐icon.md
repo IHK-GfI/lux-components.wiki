@@ -9,23 +9,18 @@
   - [Styleguide](#styleguide)
   - [Beispiele](#beispiele)
     - [1. Simple Icons](#1-simple-icons)
-      - [Font-Awesome](#font-awesome)
-      - [Material-Icon](#material-icon)
-    - [2. Icons resized](#2-icons-resized)
-      - [Font-Awesome](#font-awesome-1)
-      - [Material-Icon](#material-icon-1)
+      - [Default-Icon ohne Hintergrund](#default-icon-ohne-hintergrund)
+      - [Default-Icon mit farbigen Hintergrund](#default-icon-mit-farbigen-hintergrund)
+    - [2. luxIconSize](#2-luxiconsize)
+      - [Vorbelegte IconSize 1x, 2x, ..., 5x](#vorbelegte-iconsize-1x-2x--5x)
     - [3. Icons colored](#3-icons-colored)
-      - [Font-Awesome](#font-awesome-2)
-      - [Material-Icon](#material-icon-2)
+      - [Anpassung der Linienfarbe](#anpassung-der-linienfarbe)
+      - [Anpassung der Hintergrundfarbe](#anpassung-der-hintergrundfarbe)
     - [4. Icons rounded](#4-icons-rounded)
-      - [Font-Awesome](#font-awesome-3)
-      - [Material-Icon](#material-icon-3)
+      - [Mit vorgegebener Iconsize 1x, 2x, ..., 5x](#mit-vorgegebener-iconsize-1x-2x--5x)
+      - [Mit individueller Größe und Padding](#mit-individueller-größe-und-padding)
     - [5. Icon Padding](#5-icon-padding)
-      - [Font-Awesome](#font-awesome-4)
-      - [Material-Icon](#material-icon-4)
     - [6. Icon Margin](#6-icon-margin)
-      - [Font-Awesome](#font-awesome-5)
-      - [Material-Icon](#material-icon-5)
 
 ## Overview / API
 
@@ -38,177 +33,147 @@
 
 ### @Input
 
-| Name        | Typ          | Beschreibung                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| ----------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| luxIconName | string       | Ein Iconname (z.B. "fas fa-user" - [fontawesome](https://fontawesome.com/icons?d=gallery&m=free) oder "android - [material](https://material.io/icons/). Für die Font-Awesome Icons gilt, das zwischen 4 verschiedenen Arten von Icons unterschieden wird. Diese sind wie folgt aufgebaut: fas/fa = Solid-Icons, kostenlos fab = Brand-Icons, kostenlos far = Regular-Icons, kostenpflichtig (Ausnahme: etwa 150 Icons, die in kostenfrei in dem Free-Package enthalten sind) fal = Light-Icons, kostenpflichtig Die LuxComponents nutzen aktuell nur die kostenlose Variante. Wenn kein spezieller Präfix (fas, fab, far oder fal) für ein Icon, das mit der Bezeichnung 'fa-' beginnt, gesetzt ist, wird automatisch 'fas' vorangestellt. |
-| luxIconSize | string       | Definiert die Größe des Icons und entspricht einem 'em'-Wert (z.B. '1x' = 'font-size: 1em'). Passt dann die Größe passend zu dem Icon (Font-Awesome oder Material) an. Default-Wert: '1x'. Mögliche Eingaben: '1x' bis '5x'.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| luxRounded  | boolean      | Definiert ob das Icon mit abgerundeten Ecken dargestellt werden soll. (Nur sichtbar wenn eine Farbe gesetzt ist).                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| luxColor    | LuxIconColor | Bestimmt die Hintergrundfarbe und davon abhängig die Schriftfarbe des Icons (analog zu den LuxBadges).                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| luxMargin   | string       | Ermöglicht das Einstellen von Margins nach Oben, Rechts, Unten und Links. Die Syntax entspricht genau der normalen CSS-Syntax. Beispiele: luxMargin='5px', luxMargin='5px 10px', luxMargin='5px 10px 15px 20px'                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| luxPadding  | string       | Ermöglicht das Einstellen von Paddings nach Oben, Rechts, Unten und Links. Die Syntax entspricht genau der normalen CSS-Syntax. Beispiele: luxPadding='5px', luxPadding='5px 10px', luxPadding='5px 10px 15px 20px'                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| Name        | Typ          | Beschreibung                                                                                                                                                                                                                                                                                                                                                      |
+| ----------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| luxIconName | string       | Ein Iconname, z.B. "lux-battery-full-1".                                                                                                                                                                                                                                                                                                                          |
+| luxIconSize | string       | Definiert die Größe des Icons und entspricht einem 'em'-Wert (z.B. '1x' = 'font-size: 1em'). Passt dann die Größe passend zu dem Icon an. Default-Wert: '1x'. Mögliche Eingaben: '1x' bis '5x'. Zusätzlich können auch individuelle Pixelwerte oder em-Werte mit einem Dezimalwert angeben werden, z.B. '42px' oder '1.25em'                                      |
+| luxRounded  | boolean      | Definiert ob das Icon mit abgerundeten Hintergrund dargestellt werden soll. (Nur sichtbar wenn eine Farbe gesetzt ist).                                                                                                                                                                                                                                           |
+| luxColor    | LuxIconColor | Bestimmt die Hintergrundfarbe und davon abhängig die Schriftfarbe des Icons (analog zu den LuxBadges).                                                                                                                                                                                                                                                            |
+| luxMargin   | string       | Ermöglicht das Einstellen von Margins nach Oben, Rechts, Unten und Links. Die Syntax entspricht genau der normalen CSS-Syntax. Beispiele: luxMargin='5px', luxMargin='5px 10px', luxMargin='5px 10px 15px 20px'                                                                                                                                                   |
+| luxPadding  | string       | Ermöglicht das Einstellen von Paddings nach Oben, Rechts, Unten und Links. Die Syntax entspricht genau der normalen CSS-Syntax. Beispiele: luxPadding='5px', luxPadding='5px 10px', luxPadding='5px 10px 15px 20px'. Wichtig: bei Runden Icons mit individueller Größe, muss das Padding selbständig angepasst werden, damit das Icon vollständig angezeigt wird. |
 
 ## Styleguide
 
-Grundlegende Regeln zum Umgang mit icons sind:
+Grundlegende Regeln zum Umgang mit Icons sind:
 
-- Als einheitliche app-übergreifende Darstellungsart der Icons sind die gerahmten icons vorgesehen.
 - Die Icons sollen innerhalb einer App einheitlich eingerückt sein.
 
 ## Beispiele
 
 ### 1. Simple Icons
 
-#### Font-Awesome
+#### Default-Icon ohne Hintergrund
 
 [[/lux-icon/lux-icon/assets/example1_1.png]]
 
 Html
 
 ```html
-<lux-icon luxIconName="fas fa-user"></lux-icon>
+<lux-icon luxIconName="lux-interface-favorite-like-1" class="lux-color-blue"></lux-icon>
 ```
 
-#### Material-Icon
+#### Default-Icon mit farbigen Hintergrund
 
 [[/lux-icon/lux-icon/assets/example1_2.png]]
 
 Html
 
 ```html
-<lux-icon luxIconName="android"></lux-icon>
+<lux-icon luxIconName="lux-interface-favorite-like-1" luxColor="blue"></lux-icon>
 ```
 
-### 2. Icons resized
+### 2. luxIconSize
 
-#### Font-Awesome
+#### Vorbelegte IconSize 1x, 2x, ..., 5x
 
-[[/lux-icon/lux-icon/assets/example2_1.png]]
+[[/lux-icon/lux-icon/assets/example2.png]]
 
 Html
 
 ```html
-<lux-icon luxIconName="fab fa-android" luxIconSize="1x"></lux-icon>
-<lux-icon luxIconName="fab fa-android" luxIconSize="2x"></lux-icon>
-<lux-icon luxIconName="fab fa-android" luxIconSize="3x"></lux-icon>
-<lux-icon luxIconName="fab fa-android" luxIconSize="4x"></lux-icon>
-<lux-icon luxIconName="fab fa-android" luxIconSize="5x"></lux-icon>
-```
-
-#### Material-Icon
-
-[[/lux-icon/lux-icon/assets/example2_2.png]]
-
-Html
-
-```html
-<lux-icon luxIconName="android" luxIconSize="1x"></lux-icon>
-<lux-icon luxIconName="android" luxIconSize="2x"></lux-icon>
-<lux-icon luxIconName="android" luxIconSize="3x"></lux-icon>
-<lux-icon luxIconName="android" luxIconSize="4x"></lux-icon>
-<lux-icon luxIconName="android" luxIconSize="5x"></lux-icon>
+<lux-icon luxIconName="lux-interface-edit-write-2" luxIconSize="1x"></lux-icon>
+<lux-icon luxIconName="lux-interface-edit-write-2" luxIconSize="2x"></lux-icon>
+<lux-icon luxIconName="lux-interface-edit-write-2" luxIconSize="3x"></lux-icon>
+<lux-icon luxIconName="lux-interface-edit-write-2" luxIconSize="4x"></lux-icon>
+<lux-icon luxIconName="lux-interface-edit-write-2" luxIconSize="5x"></lux-icon>
 ```
 
 ### 3. Icons colored
 
-#### Font-Awesome
+#### Anpassung der Linienfarbe
 
 [[/lux-icon/lux-icon/assets/example3_1.png]]
 
 Html
 
 ```html
-<lux-icon luxIconName="fab fa-android"></lux-icon>
-<lux-icon luxIconName="fab fa-android" luxColor="red"></lux-icon>
-<lux-icon luxIconName="fab fa-android" luxColor="green"></lux-icon>
-<lux-icon luxIconName="fab fa-android" luxColor="blue"></lux-icon>
-<lux-icon luxIconName="fab fa-android" luxColor="gray"></lux-icon>
-<lux-icon luxIconName="fab fa-android" luxColor="orange"></lux-icon>
-<lux-icon luxIconName="fab fa-android" luxColor="brown"></lux-icon>
+<lux-icon luxIconName="lux-interface-favorite-like-1" class="red"></lux-icon>
+<lux-icon luxIconName="lux-interface-favorite-like-1" class="green"></lux-icon>
+<lux-icon luxIconName="lux-interface-favorite-like-1" class="purple"></lux-icon>
+<lux-icon luxIconName="lux-interface-favorite-like-1" class="blue"></lux-icon>
+<lux-icon luxIconName="lux-interface-favorite-like-1" class="gray"></lux-icon>
+<lux-icon luxIconName="lux-interface-favorite-like-1" class="orange"></lux-icon>
+<lux-icon luxIconName="lux-interface-favorite-like-1" class="brown"></lux-icon>
+<lux-icon luxIconName="lux-interface-favorite-like-1" class="black"></lux-icon>
+<lux-icon luxIconName="lux-interface-favorite-like-1" class="yellow"></lux-icon>
+<lux-icon luxIconName="lux-interface-favorite-like-1" class="pink"></lux-icon>
+<lux-icon luxIconName="lux-interface-favorite-like-1" class="lightblue"></lux-icon>
 ```
 
-#### Material-Icon
+#### Anpassung der Hintergrundfarbe
 
 [[/lux-icon/lux-icon/assets/example3_2.png]]
 
 Html
 
 ```html
-<lux-icon luxIconName="android"></lux-icon>
-<lux-icon luxIconName="android" luxColor="red"></lux-icon>
-<lux-icon luxIconName="android" luxColor="green"></lux-icon>
-<lux-icon luxIconName="android" luxColor="blue"></lux-icon>
-<lux-icon luxIconName="android" luxColor="gray"></lux-icon>
-<lux-icon luxIconName="android" luxColor="orange"></lux-icon>
-<lux-icon luxIconName="android" luxColor="brown"></lux-icon>
+<lux-icon luxIconName="lux-interface-favorite-like-1" luxColor="red"></lux-icon>
+<lux-icon luxIconName="lux-interface-favorite-like-1" luxColor="green"></lux-icon>
+<lux-icon luxIconName="lux-interface-favorite-like-1" luxColor="purple"></lux-icon>
+<lux-icon luxIconName="lux-interface-favorite-like-1" luxColor="blue"></lux-icon>
+<lux-icon luxIconName="lux-interface-favorite-like-1" luxColor="gray"></lux-icon>
+<lux-icon luxIconName="lux-interface-favorite-like-1" luxColor="orange"></lux-icon>
+<lux-icon luxIconName="lux-interface-favorite-like-1" luxColor="brown"></lux-icon>
+<lux-icon luxIconName="lux-interface-favorite-like-1" luxColor="black"></lux-icon>
+<lux-icon luxIconName="lux-interface-favorite-like-1" luxColor="yellow"></lux-icon>
+<lux-icon luxIconName="lux-interface-favorite-like-1" luxColor="pink"></lux-icon>
+<lux-icon luxIconName="lux-interface-favorite-like-1" luxColor="lightblue"></lux-icon>
 ```
 
 ### 4. Icons rounded
 
-#### Font-Awesome
+#### Mit vorgegebener Iconsize 1x, 2x, ..., 5x
 
 [[/lux-icon/lux-icon/assets/example4_1.png]]
 
 Html
 
 ```html
-<lux-icon luxIconName="fas fa-user" luxColor="blue" [luxRounded]="true"></lux-icon>
+<lux-icon luxIconName="lux-interface-edit-write-2" luxIconSize="1x" [luxRounded]="true" luxColor="blue"> </lux-icon>
+<lux-icon luxIconName="lux-interface-edit-write-2" luxIconSize="2x" [luxRounded]="true" luxColor="blue"> </lux-icon>
+<lux-icon luxIconName="lux-interface-edit-write-2" luxIconSize="3x" [luxRounded]="true" luxColor="blue"> </lux-icon>
+<lux-icon luxIconName="lux-interface-edit-write-2" luxIconSize="4x" [luxRounded]="true" luxColor="blue"> </lux-icon>
+<lux-icon luxIconName="lux-interface-edit-write-2" luxIconSize="5x" [luxRounded]="true" luxColor="blue"> </lux-icon>
 ```
 
-#### Material-Icon
+#### Mit individueller Größe und Padding
 
 [[/lux-icon/lux-icon/assets/example4_2.png]]
 
 Html
 
 ```html
-<lux-icon luxIconName="android" luxColor="blue" [luxRounded]="true"></lux-icon>
-
+<lux-icon luxIconName="lux-food-burger" luxIconSize="42px" luxPadding="16px" [luxRounded]="true" luxColor="blue"></lux-icon>
 ```
 
 ### 5. Icon Padding
 
-#### Font-Awesome
-
-[[/lux-icon/lux-icon/assets/example5_1.png]]
+[[/lux-icon/lux-icon/assets/example5.png]]
 
 Html
 
 ```html
-<lux-icon luxIconName="fas fa-user" luxColor="green" luxPadding="0" luxIconSize="3x"></lux-icon>
-```
-
-#### Material-Icon
-
-[[/lux-icon/lux-icon/assets/example5_2.png]]
-
-Html
-
-```html
-<lux-icon luxIconName="fas fa-user" luxColor="green" luxPadding="15px 10px" luxIconSize="3x"></lux-icon>
+<lux-icon luxIconName="lux-food-burger" luxIconSize="2x" luxPadding="10px 20px" luxColor="blue"></lux-icon>
 ```
 
 ### 6. Icon Margin
 
-#### Font-Awesome
-
-[[/lux-icon/lux-icon/assets/example6_1.png]]
+[[/lux-icon/lux-icon/assets/example6.png]]
 
 Html
 
 ```html
-<div style="background: red">
-  <lux-icon luxIconName="fas fa-image" luxColor="green" luxMargin="0" luxIconSize="3x"></lux-icon>
-</div>
-```
-
-#### Material-Icon
-
-[[/lux-icon/lux-icon/assets/example6_2.png]]
-
-Html
-
-```html
-<div style="background: red">
-  <lux-icon luxIconName="fas fa-image" luxColor="green" luxMargin="5px" luxIconSize="3x"></lux-icon>
+<div style="border-radius: 4px; width: fit-content" class="lux-bg-color-primary-50">
+  <lux-icon luxIconName="lux-food-burger" luxIconSize="42px" luxMargin="10px" class="lux-color-blue"></lux-icon>
 </div>
 ```
