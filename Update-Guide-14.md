@@ -3,6 +3,30 @@
 
 In diesem Update Guide wird beschrieben, wie man die LUX-Components aktualisieren kann. Es handelt sich um inkrementelle Updates. D.h. alle Updates müssen in der korrekten Reihenfolge (Beispiel: 14.0.0 -> 14.0.1 -> 14.1.0 -> 14.1.1 ->...) ausgeführt werden und es darf kein Update übersprungen werden, da jedes Update neben der Versionsaktualisierung in der `package.json` auch potenziell weitere wichtige Änderungen enthalten kann, die sonst fehlen würden.
 
+- [Update Guide 14](#update-guide-14)
+  - [Wichtige Ankündigungen](#wichtige-ankündigungen)
+    - [Theme `blue` wird durch `authentic` ersetzt](#theme-blue-wird-durch-authentic-ersetzt)
+    - [Font-Awesome- und Material-Icons werden durch LUX-Icons ersetzt](#font-awesome--und-material-icons-werden-durch-lux-icons-ersetzt)
+  - [Versionen](#versionen)
+    - [Version 14.8.0](#version-1480)
+    - [Version 14.7.0](#version-1470)
+    - [Version 14.6.0](#version-1460)
+    - [Version 14.5.0](#version-1450)
+    - [Version 14.4.0](#version-1440)
+    - [Version 14.3.0](#version-1430)
+    - [Version 14.2.0](#version-1420)
+    - [Version 14.1.0](#version-1410)
+    - [Version 14.0.0](#version-1400)
+      - [Allgemein](#allgemein)
+      - [Schnittstellenbrechende Änderungen](#schnittstellenbrechende-änderungen)
+      - [Vor dem Update](#vor-dem-update)
+      - [Update](#update)
+      - [Nach dem Update](#nach-dem-update)
+      - [Troubleshooting](#troubleshooting)
+      - [Ergänzung für JAST-Projekte](#ergänzung-für-jast-projekte)
+      - [Weiterführende Verweise bei Interesse oder Problemen](#weiterführende-verweise-bei-interesse-oder-problemen)
+      - [Erklärung](#erklärung)
+
 ## Wichtige Ankündigungen
 
 ### Theme `blue` wird durch `authentic` ersetzt
@@ -42,9 +66,11 @@ Das Schematic enthält eine Liste mit FA- und Material-Icons und mappt diese aut
 Bitte den Umstieg auf einem eigenen Branch ausführen. Die Anwendung muss vollständig getestet werden. Bei den neuen Icons handelt es sich um SVG-Icons und nicht länger um Font-Icons. D.h. in den SCSS-Styles müssen die individuellen Font-Size-Angaben durch Width-Angaben angepasst werden.
 
 Durch die Verwendung der Streamline-Icons muss jede darauf basierende Anwendung einen entsprechenden Lizenzhinweis einbauen (siehe README.md).
-In der Demo ist der Lizenzhinweis im Footer untergebracht. Aber jede Anwenung ist selbst zuständig und kann den Ort individuell festlegen, solange er den Regeln (siehe README.md) genügt.
+In der Demo ist der Lizenzhinweis im Footer untergebracht. Aber jede Anwendung ist selbst zuständig und kann den Ort individuell festlegen, solange er den Regeln (siehe README.md) genügt.
 
 ## Versionen
+
+In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren kann. Alle Updates sind inkrementelle Updates. D.h. alle Updates müssen in der korrekten Reihenfolge ausgeführt werden und **_es darf kein Update übersprungen werden_**, da jedes Update, neben der Versionsaktualisierung in der `package.json`, auch potenziell weitere wichtige Änderungen enthalten kann, die sonst fehlen würden.
 
 - [Version 14.8.0](#version-1480)
 - [Version 14.7.0](#version-1470)
@@ -168,13 +194,13 @@ Bitte zuerst die vollständige Anleitung lesen und danach mit dem Update beginne
   | `luxDisabled` | `undefined` | `false`    |
   | `luxRounded`  | `undefined` | `false`    |
 
-## Vor dem Update
+#### Vor dem Update
 
 1. **Den Abschnitt [Wichtige Ankündigungen](#wichtige-ankündigungen) lesen!**
 1. LUX-Components auf die letzte Version `13.x.x` (siehe [Version 13.x.x](update-guide-13)) aktualisieren.
 1. Node.js auf 16.x.x (bitte ausschließlich LTS-Versionen verwenden) aktualisieren und ab sofort verwenden.
 
-## Update
+#### Update
 
 1. Die Datei `package-lock.json` löschen.
 
@@ -205,7 +231,7 @@ Bitte zuerst die vollständige Anleitung lesen und danach mit dem Update beginne
 
 10. Fertig!
 
-## Nach dem Update
+#### Nach dem Update
 
 - Falls es eigene Abhängigkeiten im Projekt gibt, die nicht über den LUX-Components-Updater aktualisiert wurden, sollten diese jetzt ebenfalls aktualisiert werden.
 - Einen Smoketest (build, lint und test) ausführen:
@@ -213,7 +239,7 @@ Bitte zuerst die vollständige Anleitung lesen und danach mit dem Update beginne
 - Anwendung vollständig testen.
 - Fertig!
 
-## Troubleshooting
+#### Troubleshooting
 
 - Die Meldung `Could not find Angular Material core theme. Most Material...` in der Browser-Console kann ignoriert werden. Das Theme ist ausgelagert, funktioniert aber tadellos. Nur der Checker erkennt das leider nicht und schreibt diese Warnung in die Browser-Console raus.
 - Sollte die Fehlermeldung `Error: PostCSS received undefined instead of CSS string` auftreten, dann gibt es einen leeren Styles-Eintrag (styles: [''] bzw. styles: [""]) in einer Komponente (im @Component-Block einer TypeScript-Datei). Einfach danach suchen und löschen.
@@ -221,14 +247,14 @@ Bitte zuerst die vollständige Anleitung lesen und danach mit dem Update beginne
 - Die Meldung `Error: Could not find HttpClient provider for use with Angular Material icons. Please include the HttpClientModule from @angular/common/http in your app imports.` kann behoben werden, in dem man entweder `HttpClientModule` oder `HttpClientTestingModule` (für Tests) importiert.
 - Authentic-Theme: Der Updater ersetzt ausschließlich die statischen Icons in den HTML-Templates. Sollten im Projekt dynamisch gebundene Icons verwendet werden, müssen diese manuell ersetzt werden. Der Updater loggt Warnungen in die Console, wenn Icons nicht ersetzt werden konnten. Tipp: In der LUX-Componentsdemo gibt es eine neue Iconsuche, die bei der Suche nach einem passenden Icon nützlich seien kann.
 
-## Ergänzung für JAST-Projekte
+#### Ergänzung für JAST-Projekte
 
 - Die neue Node-Version 16.x muss in die zentralen Jenkins-Builds eingetragen werden.
 
-## Weiterführende Verweise bei Interesse oder Problemen
+#### Weiterführende Verweise bei Interesse oder Problemen
 
 - [Angular Update Guide](https://update.angular.io/?l=2&v=13.0-14.0)
 
-## Erklärung
+#### Erklärung
 
 Die Angular-Updater installieren immer die aktuellsten Versionen. D.h. wenn eine neue Angular-Version erscheint und der LUX-Components-Updater noch nicht angepasst wurde, dann kommt es dazu, dass der LUX-Components-Updater eine ältere Version installieren möchte. Das scheitert an der `package-lock.json`, weil dort die neueren Versionen bereits festgelegt sind. Aus diesem Grund wird hier die Option `--force` angegeben.

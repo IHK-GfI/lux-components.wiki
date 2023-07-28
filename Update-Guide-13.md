@@ -5,6 +5,23 @@ In diesem Update Guide wird beschrieben, wie man die LUX-Components aktualisiere
 
 Die Major-Version einer LUX-Componentsversion (Beispiel: >13<.x.x) entspricht der verwendeten Angular-Version. D.h. die LUX-Components 11.x.x basieren auf Angular 11 und die LUX-Components 13.x.x basieren dementsprechend auf Angular 13. Aus Zeitgründen wurde Angular 12 übersprungen und deshalb gibt es auch keine LUX-Components 12.x.x.
 
+- [Update Guide 13](#update-guide-13)
+  - [Versionen](#versionen)
+    - [Version 13.3.0](#version-1330)
+    - [Version 13.2.0](#version-1320)
+    - [Version 13.1.0](#version-1310)
+    - [Version 13.0.0](#version-1300)
+      - [Allgemein](#allgemein)
+      - [Schnittstellenbrechende Änderungen](#schnittstellenbrechende-änderungen)
+      - [Vor dem Update](#vor-dem-update)
+      - [Update](#update)
+      - [Nach dem Update](#nach-dem-update)
+      - [Troubleshooting](#troubleshooting)
+      - [Ergänzung für JAST-Projekte](#ergänzung-für-jast-projekte)
+      - [Weiterführende Verweise bei Interesse oder Problemen](#weiterführende-verweise-bei-interesse-oder-problemen)
+      - [Erklärung](#erklärung)
+
+
 ## Versionen
 
 - [Version 13.3.0](#version-1330)

@@ -89,4 +89,5 @@ Die Links in dieser Sidebar verweisen immer auf die aktuelle Dokumentation, auch
   - [lux-dialog](lux‐dialog)
   - [lux-snackbar](lux‐snackbar)
 - Ältere Versionen
+  - [v14](Home-(v14))
   - [v13](Home-(v13))
