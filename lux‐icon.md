@@ -21,6 +21,7 @@
       - [Mit individueller Größe und Padding](#mit-individueller-größe-und-padding)
     - [5. Icon Padding](#5-icon-padding)
     - [6. Icon Margin](#6-icon-margin)
+    - [7. Custom-Icon verwenden](#7-custom-icon-verwenden)
 
 ## Overview / API
 
@@ -176,4 +177,21 @@ Html
 <div style="border-radius: 4px; width: fit-content" class="lux-bg-color-primary-50">
   <lux-icon luxIconName="lux-food-burger" luxIconSize="42px" luxMargin="10px" class="lux-color-blue"></lux-icon>
 </div>
+```
+
+### 7. Custom-Icon verwenden
+
+Das Custom-Icon wird im Asset-Ordner abgelegt. Aber bevor es verwendet werden kann, muss das Icon dem _LuxIconRegistryService_ bekannt gemacht werden.
+Es ist ausreichend, wenn das Custom-Icon einmal registriert wird, d.h. der Konstruktor der _app.component.ts_ würde sich anbieten.
+
+Bitte die LUX-Icons verwenden und ausschließlich in Ausnahmefällen individuelle Icons verwenden!
+
+```typescript
+  constructor(private iconService: LuxIconRegistryService) {
+    iconService.getSvgIconList().push({ iconName: 'app-icon-custom', iconPath: '/assets/svg/custom.svg'});
+  }
+```
+
+```html
+<lux-icon luxIconName="app-icon-custom" ></lux-icon>
 ```
