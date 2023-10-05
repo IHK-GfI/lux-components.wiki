@@ -1,6 +1,6 @@
 # LUX-Button
 
-[[/lux-action/lux-button/assets/lux-button.png]]
+![Button-Beispielbild](/lux-action/lux-button/assets/example3.png)
 
 - [LUX-Button](#lux-button)
   - [Overview / API](#overview--api)
@@ -13,6 +13,7 @@
     - [2. Raised Buttons](#2-raised-buttons)
     - [3. Buttons mit Icons](#3-buttons-mit-icons)
     - [4. Runde Buttons](#4-runde-buttons)
+    - [5. Stroked-Buttons](#5-stroked-buttons)
   - [Zusatzinformationen](#zusatzinformationen)
     - [Konfigurationsoptionen](#konfigurationsoptionen)
 
@@ -68,7 +69,7 @@ Grundlegende Regeln zum Umgang mit buttons sind:
 
 ### 1. Normale Buttons
 
-[[/lux-action/lux-button/assets/example1.png]]
+![Button-Beispielbild 1](/lux-action/lux-button/assets/example1.png)
 
 Ts
 
@@ -89,7 +90,7 @@ Html
 
 ### 2. Raised Buttons
 
-[[/lux-action/lux-button/assets/example2.png]]
+![Button-Beispielbild 2](/lux-action/lux-button/assets/example2.png)
 
 Ts
 
@@ -112,7 +113,7 @@ Html
 
 ### 3. Buttons mit Icons
 
-[[/lux-action/lux-button/assets/example3.png]]
+![Button-Beispielbild 3](/lux-action/lux-button/assets/example3.png)
 
 Ts
 
@@ -129,13 +130,13 @@ Html
 <lux-button luxIconName="lux-save" [luxRaised]="true" luxLabel="Lorem ohne" (luxClicked)="onClick('Lorem ohne')"></lux-button>
 <lux-button luxIconName="lux-save" [luxRaised]="true" luxLabel="Lorem primary" luxColor="primary" (luxClicked)="onClick('Lorem primary')"></lux-button>
 <lux-button luxIconName="lux-save" [luxRaised]="true" luxLabel="Lorem warn" luxColor="warn" (luxClicked)="onClick('Lorem warn')"></lux-button>
-<lux-button luxIconName="lux-save" [luxRaised]="true" luxLabel="Lorem accent" luxColor="accent"> (luxClicked)="onClick('Lorem accent')"</lux-button>
+<lux-button luxIconName="lux-save" [luxRaised]="true" luxLabel="Lorem accent" luxColor="accent" (luxClicked)="onClick('Lorem accent')"></lux-button>
 </div>
 ```
 
 ### 4. Runde Buttons
 
-[[/lux-action/lux-button/assets/example4.png]]
+![Button-Beispielbild 4](/lux-action/lux-button/assets/example4.png)
 
 Ts
 
@@ -153,6 +154,29 @@ Html
   <lux-button luxIconName="lux-interface-user-single" luxColor="primary" [luxRounded]="true" (luxClicked)="onClick('2')"></lux-button>
   <lux-button luxIconName="lux-interface-user-single" luxColor="warn" [luxRounded]="true" (luxClicked)="onClick('3')"></lux-button>
   <lux-button luxIconName="lux-interface-user-single" luxColor="accent" [luxRounded]="true" (luxClicked)="onClick('3')"></lux-button>
+</div>
+```
+
+### 5. Stroked-Buttons
+
+![Button-Beispielbild 5](/lux-action/lux-button/assets/example5.png)
+
+Ts
+
+```typescript
+onClick(label: string) {
+  console.log(label);
+}
+```
+
+Html
+
+```html
+<div fxLayout="row" fxLayoutGap="10px">
+<lux-button luxIconName="lux-save" [luxStroked]="true" luxLabel="Lorem ohne" (luxClicked)="onClick('Lorem ohne')"></lux-button>
+<lux-button luxIconName="lux-save" [luxStroked]="true" luxLabel="Lorem primary" luxColor="primary" (luxClicked)="onClick('Lorem primary')"></lux-button>
+<lux-button luxIconName="lux-save" [luxStroked]="true" luxLabel="Lorem warn" luxColor="warn" (luxClicked)="onClick('Lorem warn')"></lux-button>
+<lux-button luxIconName="lux-save" [luxStroked]="true" luxLabel="Lorem accent" luxColor="accent" (luxClicked)="onClick('Lorem accent')"></lux-button>
 </div>
 ```
 
