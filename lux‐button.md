@@ -1,6 +1,6 @@
 # LUX-Button
 
-![Button-Beispielbild](/lux-action/lux-button/assets/example3.png)
+[[/lux-action/lux-button/assets/example3.png]]
 
 - [LUX-Button](#lux-button)
   - [Overview / API](#overview--api)
@@ -69,7 +69,7 @@ Grundlegende Regeln zum Umgang mit buttons sind:
 
 ### 1. Normale Buttons
 
-![Button-Beispielbild 1](/lux-action/lux-button/assets/example1.png)
+[[/lux-action/lux-button/assets/example1.png]]
 
 Ts
 
@@ -90,7 +90,7 @@ Html
 
 ### 2. Raised Buttons
 
-![Button-Beispielbild 2](/lux-action/lux-button/assets/example2.png)
+[[/lux-action/lux-button/assets/example2.png]]
 
 Ts
 
@@ -113,7 +113,7 @@ Html
 
 ### 3. Buttons mit Icons
 
-![Button-Beispielbild 3](/lux-action/lux-button/assets/example3.png)
+[[/lux-action/lux-button/assets/example3.png]]
 
 Ts
 
@@ -136,7 +136,7 @@ Html
 
 ### 4. Runde Buttons
 
-![Button-Beispielbild 4](/lux-action/lux-button/assets/example4.png)
+[[/lux-action/lux-button/assets/example4.png]]
 
 Ts
 
@@ -159,7 +159,7 @@ Html
 
 ### 5. Stroked-Buttons
 
-![Button-Beispielbild 5](/lux-action/lux-button/assets/example5.png)
+[[/lux-action/lux-button/assets/example5.png]]
 
 Ts
 
