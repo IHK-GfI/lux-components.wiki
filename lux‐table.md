@@ -396,10 +396,10 @@ SCSS
 
 ```scss
 :host ::ng-deep .demo-pos-until-3 {
-  background: rgba(46, 84, 125, 0.5);
+  background: rgba(46, 84, 125, 0.5) !important;
 }
 :host ::ng-deep .demo-weight-above-5 {
-  background: rgba(209, 174, 194, 0.5);
+  background: rgba(209, 174, 194, 0.5) !important;
 }
 ```
 
