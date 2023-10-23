@@ -18,7 +18,7 @@
     - [LuxTableColumnContentComponent](#luxtablecolumncontentcomponent)
       - [Allgemein](#allgemein-3)
       - [ng-content](#ng-content-1)
-    - [LuxTableColumnContentComponent](#luxtablecolumncontentcomponent-1)
+    - [LuxTableColumnFooterComponent](#luxtablecolumnfootercomponent)
       - [Allgemein](#allgemein-4)
       - [ng-content](#ng-content-2)
   - [Beispiele](#beispiele)
@@ -70,10 +70,11 @@
 
 ### @Output
 
-| Name                     | Typ                           | Beschreibung                                                                                                                     |
-| ------------------------ | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| luxSelectedChange        | EventEmitter \<Set\<T = any>> | Wird von Multiselect-Tabellen emittet und enthält ein Set mit allen selektierten Einträgen, die diese Tabelle aktuell besitzt.   |
-| luxSelectedAsArrayChange | EventEmitter \<\<T = any>[]>  | Wird von Multiselect-Tabellen emittet und enthält ein Array mit allen selektierten Einträgen, die diese Tabelle aktuell besitzt. |
+| Name                     | Typ                                               | Beschreibung                                                                                                                                                                                         |
+| ------------------------ | ------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| luxSelectedChange        | EventEmitter \<Set\<T = any>>                     | Wird von Multiselect-Tabellen emittet und enthält ein Set mit allen selektierten Einträgen, die diese Tabelle aktuell besitzt.                                                                       |
+| luxSelectedAsArrayChange | EventEmitter \<\<T = any>[]>                      | Wird von Multiselect-Tabellen emittet und enthält ein Array mit allen selektierten Einträgen, die diese Tabelle aktuell besitzt.                                                                     |
+| luxDoubleClicked         | EventEmitter \<{ event: MouseEvent; rowItem: T }> | Wird emittet, wenn ein Doppelklick auf eine Tabellenzeile ausgeführt wird. Anmerkung: Dieser Emitter wird ausschließlich für normale Tabellen (d.h. `luxMultiSelect` muss `false` sein) unterstützt. |
 
 ### @ViewChild
 
@@ -129,7 +130,7 @@
 | ----------- | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | ng-template |     | Template für den Inhalt der einzelnen Zellen dieser Spalte. Es kann direkt an dem template auf die Referenz des jeweiligen Objekts dieser Zelle zugegriffen werden. |
 
-### LuxTableColumnContentComponent
+### LuxTableColumnFooterComponent
 
 #### Allgemein
 
