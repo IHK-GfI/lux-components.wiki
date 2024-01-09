@@ -8,6 +8,7 @@ In diesem Update Guide wird beschrieben, wie man die LUX-Components aktualisiere
     - [Das Theme `blue` wurde durch das Theme `authentic` ersetzt](#das-theme-blue-wurde-durch-das-theme-authentic-ersetzt)
     - [Font-Awesome- und Material-Icons werden durch LUX-Icons ersetzt](#font-awesome--und-material-icons-werden-durch-lux-icons-ersetzt)
   - [Versionen](#versionen)
+    - [Version 15.4.0](#version-1540)
     - [Version 15.3.0](#version-1530)
     - [Version 15.2.0](#version-1520)
     - [Version 15.1.0](#version-1510)
@@ -64,10 +65,22 @@ In der Demo ist der Lizenzhinweis im Footer untergebracht. Aber jede Anwendung i
 
 In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren kann. Alle Updates sind inkrementelle Updates. D.h. alle Updates müssen in der korrekten Reihenfolge ausgeführt werden und **_es darf kein Update übersprungen werden_**, da jedes Update, neben der Versionsaktualisierung in der `package.json`, auch potenziell weitere wichtige Änderungen enthalten kann, die sonst fehlen würden.
 
+- [Version 15.4.0](#version-1540)
 - [Version 15.3.0](#version-1530)
 - [Version 15.2.0](#version-1520)
 - [Version 15.1.0](#version-1510)
 - [Version 15.0.0](#version-1500)
+
+### Version 15.4.0
+
+In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren kann. Alle Updates sind inkrementelle Updates. D.h. alle Updates müssen in der korrekten Reihenfolge ausgeführt werden und **es darf kein Update übersprungen werden**, da jedes Update, neben der Versionsaktualisierung in der `package.json`, auch potenziell weitere wichtige Änderungen enthalten kann, die sonst fehlen würden.
+
+- LUX-Components-Updater aktualisieren:
+  - `npm update @ihk-gfi/lux-components-update`
+- LUX-Components-Updater ausführen:
+  - `ng generate @ihk-gfi/lux-components-update:update-15.4.0`
+- Wenn Probleme beim Ausführen von `npm install` mit den Abhängigkeiten (z.B. `ng-build-plus`, `@angular-devkit/build-angular`,...) auftreten sollten, bitte einmal den `node_modules`-Ordner und die `package-lock.json`-Datei löschen und noch einmal `npm install` ausführen.
+- Fertig!
 
 ### Version 15.3.0
 
