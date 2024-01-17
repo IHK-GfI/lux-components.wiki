@@ -27,11 +27,11 @@
 
 Live-Demo vom Zweig (develop):
 
-- <https://lux-components-develop.gfi.ihk.de>
+- <https://lux-demo-dev.applicationplatform.gfi.ihk.de>
 
 Live-Demo vom Zweig (master):
 
-- <https://lux-components-master.gfi.ihk.de>
+- <https://lux-demo.applicationplatform.gfi.ihk.de>
 
 Die Demo kann auch lokal ausgeführt werden:
 

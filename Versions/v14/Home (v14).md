@@ -25,8 +25,8 @@
 
 ## Demos
 
-- [Develop](https://lux-components-develop.gfi.ihk.de)
-- [Master](https://lux-components-master.gfi.ihk.de)
+- [Develop](https://lux-demo-dev.applicationplatform.gfi.ihk.de)
+- [Master](https://lux-demo.applicationplatform.gfi.ihk.de)
 
 Die Demo kann auch lokal ausgeführt werden:
 
