@@ -14,6 +14,7 @@
     - [3. Buttons mit Icons](#3-buttons-mit-icons)
     - [4. Runde Buttons](#4-runde-buttons)
     - [5. Stroked-Buttons](#5-stroked-buttons)
+    - [6. Rounded+Stroked-Buttons](#6-roundedstroked-buttons)
   - [Zusatzinformationen](#zusatzinformationen)
     - [Konfigurationsoptionen](#konfigurationsoptionen)
 
@@ -177,6 +178,29 @@ Html
 <lux-button luxIconName="lux-save" [luxStroked]="true" luxLabel="Lorem primary" luxColor="primary" (luxClicked)="onClick('Lorem primary')"></lux-button>
 <lux-button luxIconName="lux-save" [luxStroked]="true" luxLabel="Lorem warn" luxColor="warn" (luxClicked)="onClick('Lorem warn')"></lux-button>
 <lux-button luxIconName="lux-save" [luxStroked]="true" luxLabel="Lorem accent" luxColor="accent" (luxClicked)="onClick('Lorem accent')"></lux-button>
+</div>
+```
+
+### 6. Rounded+Stroked-Buttons
+
+[[/lux-action/lux-button/assets/example6.png]]
+
+Ts
+
+```typescript
+onClick(label: string) {
+  console.log(label);
+}
+```
+
+Html
+
+```html
+<div fxLayout="row" fxLayoutGap="10px">
+<lux-button luxIconName="lux-save" [luxStroked]="true" [luxRounded]="true" luxLabel="Lorem ohne" (luxClicked)="onClick('Lorem ohne')"></lux-button>
+<lux-button luxIconName="lux-save" [luxStroked]="true" [luxRounded]="true" luxLabel="Lorem primary" luxColor="primary" (luxClicked)="onClick('Lorem primary')"></lux-button>
+<lux-button luxIconName="lux-save" [luxStroked]="true" [luxRounded]="true" luxLabel="Lorem warn" luxColor="warn" (luxClicked)="onClick('Lorem warn')"></lux-button>
+<lux-button luxIconName="lux-save" [luxStroked]="true" [luxRounded]="true" luxLabel="Lorem accent" luxColor="accent" (luxClicked)="onClick('Lorem accent')"></lux-button>
 </div>
 ```
 
