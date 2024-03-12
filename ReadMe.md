@@ -1,5 +1,11 @@
 # ReadMe
 
+## Prettier
+
+```bash
+npx prettier --write "**/*.md"
+```
+
 ## Wiki lokal mit Docker ausführen
 
 ```bash

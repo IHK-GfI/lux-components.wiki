@@ -1,93 +1,14 @@
 # Sidebar
 
-Die Links in dieser Sidebar verweisen immer auf die aktuelle Dokumentation, auch wenn ein Link aus dem Bereich "Ältere Versionen" verwendet wird. Über die Pages-Suche (siehe oben) kann direkt zur Dokumentation einer Komponente in einer bestimmten Version gesprungen werden. Sucht man z.B. nach "button", dann werden die verfügbaren Dokumentationen (z.B. die Seiten "lux-button", "lux-button (v13)",...) angeboten.
-
 - [Home](home)
-- [Update Guide](update-guide)
-- [Config](config)
-- [Util](util)
-- Action-Module
-  - [lux-button](lux‐button)
-  - [lux-link](lux‐link)
-  - [lux-link-plain](lux‐link‐plain)
-  - [lux-menu](lux‐menu)
 
-- Common-Module
-  - [lux-badge](lux‐badge)
-  - [lux-label](lux‐label)
-  - [lux-message-box](lux‐message‐box)
-  - [lux-progress](lux‐progress)
-  - [lux-table](lux‐table)
-  - [lux-textbox](lux‐textbox)
-- Directives-Module
-  - [luxAriaDescribedby](luxariadescribedby)
-  - [luxAriaExpanded](luxariaexpanded)
-  - [luxAriaHasPopup](luxariahaspopup)
-  - [luxAriaHidden](luxariahidden)
-  - [luxAriaLabel](luxarialabel)
-  - [luxAriaRole](luxariarole)
-  - [luxBadgeNotification](luxbadgenotification)
-  - [luxInfiniteScroll](luxinfinitescroll)
-  - [luxRipple](luxripple)
-  - [luxTabIndex](luxtabindex)
-  - [luxTooltip](luxtooltip)
-- Error-Module
-  - [lux-error-page](lux‐error‐page)
-  - [lux-http-error](lux‐http‐error)
-- File-Preview-Module
-  - [lux-file-preview](lux‐file‐preview)
-- Filter-Module
-  - [lux-filter-form](lux‐filter‐form)
-- Form-Module
-  - [lux-autocomplete](lux‐autocomplete)
-  - [lux-checkbox](lux‐checkbox)
-  - [lux-chips](lux‐chips)
-  - [lux-datepicker](lux‐datepicker)
-  - [lux-file-input](lux‐file‐input)
-  - [lux-file-list](lux‐file‐list)
-  - [lux-file-upload](lux‐file‐upload)
-  - [lux-input](lux‐input)
-  - [lux-radio](lux‐radio)
-  - [lux-select](lux‐select)
-  - [lux-slider](lux‐slider)
-  - [lux-textarea](lux‐textarea)
-  - [lux-toggle](lux‐toggle)
-- Html-Module
-  - [lux-html](lux‐html)
-- Icon-Module
-  - [lux-icon](lux‐icon)
-  - [lux-image](lux‐image)
-- Layout-Module
-  - [lux-accordion](lux‐accordion)
-  - [lux-app-content](lux‐app‐content)
-  - [lux-app-footer](lux‐app‐footer)
-  - [lux-app-header](lux‐app‐header)
-  - [lux-app-header‐ac](lux‐app‐header‐ac)
-  - [lux-card](lux‐card)
-  - [lux-checkbox-container‐ac](lux‐checkbox‐container‐ac)
-  - [lux-divider](lux‐divider)
-  - [lux-layout-card-row](lux‐layout‐card‐row)
-  - [lux-layout-form-row](lux‐layout‐form‐row)
-  - [lux-list](lux‐list)
-  - [lux-master-detail](lux‐master‐detail)
-  - [lux-panel](lux‐panel)
-  - [lux-stepper](lux‐stepper)
-  - [lux-stepper-large](lux‐stepper‐large)
-  - [lux-tabs](lux‐tabs)
-  - [lux-tile](lux‐tile)
-- Lookup-Module
-  - [lux-lookup-autocomplete](lux‐lookup‐autocomplete)
-  - [lux-lookup-combobox](lux‐lookup‐combobox)
-  - [lux-lookup-label](lux‐lookup‐label)
-- Markdown-Module
-  - [lux-markdown](lux‐markdown)
-- Pipes-Module
-  - [luxPropertyFromObject](luxpropertyfromobject)
-  - [luxRelativeTimestamp](luxrelativetimestamp)
-  - [luxRenderProperty](luxrenderproperty)
-- Popup-Module
-  - [lux-dialog](lux‐dialog)
-  - [lux-snackbar](lux‐snackbar)
-- Ältere Versionen
-  - [v14](Home-(v14))
-  - [v13](Home-(v13))
+- Versionen
+  - v16
+    - [Dokumentation](Home-v16)
+    - [Update Guide](update-guide-v16)
+  - v15
+    - [Dokumentation](Home-v15)
+    - [Update Guide](update-guide-v15)
+  - v14
+    - [Dokumentation](Home-v14)
+    - [Update Guide](update-guide-v14)
