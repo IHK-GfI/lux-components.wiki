@@ -19,8 +19,9 @@
     - [Layout-Module](#layout-module)
     - [Lookup-Module](#lookup-module)
     - [Markdown-Module](#markdown-module)
-  - [Pipes-Module](#pipes-module)
+    - [Pipes-Module](#pipes-module)
     - [Popup-Module](#popup-module)
+    - [Tenant-Module](#tenant-module)
   - [Util](#util)
 
 ## Demos
@@ -156,7 +157,7 @@ Für Formularelemente (z.B. [lux-input](lux‐input)) gibt es die [lux-layout-fo
 
 - [lux-markdown](lux‐markdown)
 
-## Pipes-Module
+### Pipes-Module
 
 - [luxPropertyFromObject](luxpropertyfromobject)
 - [luxRelativeTimestamp](luxrelativetimestamp)
@@ -166,6 +167,10 @@ Für Formularelemente (z.B. [lux-input](lux‐input)) gibt es die [lux-layout-fo
 
 - [lux-dialog](lux‐dialog)
 - [lux-snackbar](lux‐snackbar)
+
+### Tenant-Module
+
+- [lux‐tenant-logo](lux‐tenant-logo)
 
 ## Util
 
