@@ -123,7 +123,7 @@ onClick(label: string) {
 Html
 
 ```html
-<div fxLayout="row" fxLayoutGap="10px">
+<div class="lux-flex lux-gap-4">
   <lux-button
     [luxRaised]="true"
     luxLabel="Lorem ohne"
@@ -165,7 +165,7 @@ onClick(label: string) {
 Html
 
 ```html
-<div fxLayout="row" fxLayoutGap="10px">
+<div class="lux-flex lux-gap-4">
   <lux-button
     luxIconName="lux-save"
     [luxRaised]="true"
@@ -211,7 +211,7 @@ onClick(label: string) {
 Html
 
 ```html
-<div fxLayout="row" fxLayoutGap="10px">
+<div class="lux-flex lux-gap-4">
   <lux-button
     luxIconName="lux-interface-user-single"
     [luxRounded]="true"
@@ -253,7 +253,7 @@ onClick(label: string) {
 Html
 
 ```html
-<div fxLayout="row" fxLayoutGap="10px">
+<div class="lux-flex lux-gap-4">
   <lux-button
     luxIconName="lux-save"
     [luxStroked]="true"
@@ -299,7 +299,7 @@ onClick(label: string) {
 Html
 
 ```html
-<div fxLayout="row" fxLayoutGap="10px">
+<div class="lux-flex lux-gap-4">
   <lux-button
     luxIconName="lux-save"
     [luxStroked]="true"

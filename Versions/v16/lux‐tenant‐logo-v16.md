@@ -43,30 +43,21 @@ Diese Komponente soll wie eine Lookup Komponente benutzt werden, die eine Lookup
 
 ### 1. Tenant Logo in lux-app-header-ac
 
-__Wichtig__:
+**Wichtig**:
 
-Es kann entweder das Attribut __luxBrandLogoSrc__ der lux-app-header-ac Komponente benutzt werden oder die __lux-tenant-logo__ Komponente!
+Es kann entweder das Attribut **luxBrandLogoSrc** der lux-app-header-ac Komponente benutzt werden oder die **lux-tenant-logo** Komponente!
 
-Um die lux-tenant-logo Komponente zu verwenden, muss das Attribut __luxHideBrandLogo__ auf __true__ gesetzt werden, ansonsten wird weiterhin das Attribut luxBrandLogoSrc verwendet.
+Um die lux-tenant-logo Komponente zu verwenden, muss das Attribut **luxHideBrandLogo** auf **true** gesetzt werden, ansonsten wird weiterhin das Attribut luxBrandLogoSrc verwendet.
 
 ![Beispielbild 01](lux‐tenant‐logo-v16-img-01.png)
 
 Html
 
 ```html
-<lux-app-header-ac
-  ...
-  [luxHideBrandLogo]="true"
-  ...
->
-  
-  <lux-tenant-logo
-    luxTenantKey="202"
-    luxTenantVariant="lang"
-  ></lux-tenant-logo>
+<lux-app-header-ac ... [luxHideBrandLogo]="true" ...>
+  <lux-tenant-logo luxTenantKey="202" luxTenantVariant="lang"></lux-tenant-logo>
 
   ...
-
 </lux-app-header-ac>
 ```
 
@@ -87,7 +78,5 @@ Ohne:
 Html
 
 ```html
-<lux-tenant-logo
-  luxTenantKey="100"
-></lux-tenant-logo>
+<lux-tenant-logo luxTenantKey="100"></lux-tenant-logo>
 ```

@@ -242,7 +242,6 @@ Html
 
 ```html
 <lux-filter-form
-  fxFlex="1 1 auto"
   (luxOnFilter)="onFilter($event)"
   [(luxFilterExpanded)]="expanded"
   [luxFilterValues]="initFilter"
@@ -254,18 +253,8 @@ Html
   [luxStoredFilters]="storedFilters"
   class="lux-ml-1 lux-mr-1 lux-mb-3"
 >
-  <div
-    fxLayout="row wrap"
-    fxLayoutGap="12px grid"
-    fxLayout.xs="column"
-    fxLayoutGap.xs="0px"
-    fxLayout.md="column"
-    fxLayoutGap.md="0px"
-  >
-    <lux-input
-      fxFlex="1 1 calc(33% - 12px)"
-      fxFlex.xs="1 1 auto"
-      fxFlex.md="1 1 auto"
+  <div class="lux-grid lux-grid-cols-3 lt-md:lux-grid-cols-1 lux-gap-4">
+    <lux-input-ac
       luxLabel="Input"
       luxName="filter_input"
       luxAutocomplete="off"
@@ -273,11 +262,8 @@ Html
       [luxFilterDisabled]="inputDisabled"
       [luxFilterHidden]="inputHidden"
       luxFilterItem
-    ></lux-input>
-    <lux-autocomplete
-      fxFlex="1 1 calc(33% - 12px)"
-      fxFlex.xs="1 1 auto"
-      fxFlex.md="1 1 auto"
+    ></lux-input-ac>
+    <lux-autocomplete-ac
       luxLabel="Autocomplete"
       luxName="filter_autocomplete"
       [luxOptions]="autoCompleteOptions"
@@ -285,22 +271,16 @@ Html
       [luxFilterDisabled]="autoCompleteDisabled"
       [luxFilterHidden]="autoCompleteHidden"
       luxFilterItem
-    ></lux-autocomplete>
-    <lux-datepicker
-      fxFlex="1 1 calc(33% - 12px)"
-      fxFlex.xs="1 1 auto"
-      fxFlex.md="1 1 auto"
+    ></lux-autocomplete-ac>
+    <lux-datepicker-ac
       luxLabel="Datepicker"
       luxName="filter_datepicker"
       luxControlBinding="datepicker"
       [luxFilterDisabled]="datepickerDisabled"
       [luxFilterHidden]="datepickerHidden"
       luxFilterItem
-    ></lux-datepicker>
-    <lux-select
-      fxFlex="1 1 calc(33% - 12px)"
-      fxFlex.xs="1 1 auto"
-      fxFlex.md="1 1 auto"
+    ></lux-datepicker-ac>
+    <lux-select-ac
       luxLabel="Single-Select"
       luxControlBinding="singleSelect"
       luxOptionLabelProp="label"
@@ -311,11 +291,8 @@ Html
       [luxFilterHidden]="singleSelectHidden"
       luxFilterColor="accent"
       luxFilterItem
-    ></lux-select>
-    <lux-select
-      fxFlex="1 1 calc(33% - 12px)"
-      fxFlex.xs="1 1 auto"
-      fxFlex.md="1 1 auto"
+    ></lux-select-ac>
+    <lux-select-ac
       luxLabel="Multi-Select"
       luxControlBinding="multiSelect"
       luxOptionLabelProp="label"
@@ -326,11 +303,8 @@ Html
       [luxFilterHidden]="multiSelectHidden"
       luxFilterColor="accent"
       luxFilterItem
-    ></lux-select>
-    <lux-toggle
-      fxFlex="1 1 calc(33% - 12px)"
-      fxFlex.xs="1 1 auto"
-      fxFlex.md="1 1 auto"
+    ></lux-select-ac>
+    <lux-toggle-ac
       luxLabel="Toggle"
       luxName="filter_toggle"
       luxControlBinding="toggle"
@@ -339,7 +313,7 @@ Html
       [luxFilterHidden]="toggleSelectHidden"
       luxFilterColor="warn"
       luxFilterItem
-    ></lux-toggle>
+    ></lux-toggle-ac>
   </div>
 </lux-filter-form>
 ```

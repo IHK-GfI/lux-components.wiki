@@ -230,10 +230,9 @@ Html
       luxIconName="fa-file-code-o"
     ></lux-side-nav-item>
     <lux-side-nav-footer>
-      <lux-divider></lux-divider>
-      <div fxLayout="row" fxLayoutAlign="end center">
-        <lux-button luxLabel="Datenschutz" [luxRaised]="true"></lux-button>
-        <lux-button luxLabel="Impressum" [luxRaised]="true"></lux-button>
+      <div class="lux-flex lux-flex-wrap lux-gap-4">
+        <lux-button luxLabel="Datenschutz" [luxFlat]="true"></lux-button>
+        <lux-button luxLabel="Impressum" [luxFlat]="true"></lux-button>
       </div>
     </lux-side-nav-footer>
   </lux-side-nav>

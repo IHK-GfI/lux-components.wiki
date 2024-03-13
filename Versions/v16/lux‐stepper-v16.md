@@ -431,19 +431,17 @@ Html - Stepper
   <lux-step [luxStepControl]="stepperForm">
     <lux-step-header> Adresse </lux-step-header>
     <lux-step-content [formGroup]="stepperForm">
-      <div fxFlex="50" fxFlex.lt-md="100">
-        <div class="lux-flex lux-gap-4">
-          <lux-input
-            luxLabel="Straße"
-            luxName="street"
-            luxControlBinding="street"
-          ></lux-input>
-          <lux-input
-            luxLabel="Nummer"
-            luxName="number"
-            luxControlBinding="number"
-          ></lux-input>
-        </div>
+      <div class="lux-flex lt-md:lux-flex-col lux-gap-4">
+        <lux-input
+          luxLabel="Straße"
+          luxName="street"
+          luxControlBinding="street"
+        ></lux-input>
+        <lux-input
+          luxLabel="Nummer"
+          luxName="number"
+          luxControlBinding="number"
+        ></lux-input>
       </div>
     </lux-step-content>
   </lux-step>
@@ -499,21 +497,19 @@ Html - lux-step-person
 <ng-template #header>Person</ng-template>
 
 <ng-template #content>
-  <div fxFlex="50" fxFlex.lt-md="100" [formGroup]="stepperForm">
-    <div class="lux-flex lux-gap-4">
-      <lux-input
-        luxLabel="Vorname"
-        luxName="firstname"
-        luxControlBinding="firstname"
-      ></lux-input>
-    </div>
-    <div class="lux-flex lux-gap-4">
-      <lux-input
-        luxLabel="Nachname"
-        luxName="lastname"
-        luxControlBinding="lastname"
-      ></lux-input>
-    </div>
+  <div class="lux-flex lt-md:lux-flex-col lux-gap-4" [formGroup]="stepperForm">
+    <lux-input
+      luxLabel="Vorname"
+      luxName="firstname"
+      luxControlBinding="firstname"
+    ></lux-input>
+  </div>
+  <div class="lux-flex lux-gap-4">
+    <lux-input
+      luxLabel="Nachname"
+      luxName="lastname"
+      luxControlBinding="lastname"
+    ></lux-input>
   </div>
 </ng-template>
 ```

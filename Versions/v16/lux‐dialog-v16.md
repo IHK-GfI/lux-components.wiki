@@ -237,8 +237,7 @@ Html - Dialog
     <div class="content">
       <lux-file-upload></lux-file-upload>
       <div
-        fxLayout="row"
-        fxLayoutAlign="start center"
+        class="lux-flex lux-content-start lux-items-center"
         class="toggle-agb-container"
       >
         <lux-toggle

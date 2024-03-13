@@ -35,7 +35,7 @@
 Html
 
 ```html
-<div fxLayout="column">
+<div class="lux-flex lux-flex-col">
   <p>Lorem ipsum</p>
   <lux-divider></lux-divider>
   <p>Dolor sit amet</p>
@@ -49,7 +49,7 @@ Html
 Html
 
 ```html
-<div fxLayout="row">
+<div class="lux-flex">
   <p>Lorem ipsum</p>
   <lux-divider [luxVertical]="true"></lux-divider>
   <p>Dolor sit amet</p>

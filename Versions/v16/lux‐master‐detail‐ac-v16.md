@@ -192,7 +192,7 @@ Html
 
 ```html
 <lux-master-detail-ac
-  fxFill
+  class="lux-flex-auto lux-min-height-full lux-min-width-full"
   [luxMasterSpinnerDelay]="500"
   luxEmptyIconDetail="lux-interface-edit-pencil"
   luxEmptyIconMaster="lux-interface-edit-pencil"
@@ -220,7 +220,7 @@ Html
   <lux-detail-view-ac>
     <!-- Zugriff auf das aktuell selektierte Element ueber "detail" -->
     <ng-template let-detail>
-      <lux-card [luxTitle]="detail.title" fxFill>
+      <lux-card [luxTitle]="detail.title" class="lux-flex lux-flex-auto">
         <lux-card-content> {{ detail.content }} </lux-card-content>
       </lux-card>
     </ng-template>

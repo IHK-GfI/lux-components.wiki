@@ -39,36 +39,36 @@
 Html
 
 ```html
-<div fxLayout="row" fxLayoutWrap>
+<div class="lux-flex lux-flex-wrap">
   <lux-image
     luxImageSrc="assets/svg/android.svg"
     luxImageWidth="10px"
     luxImageHeight="20px"
-    fxFlex="0 0 auto"
+    class="lux-flex-none"
   ></lux-image>
   <lux-image
     luxImageSrc="assets/svg/android.svg"
     luxImageWidth="40px"
     luxImageHeight="40px"
-    fxFlex="0 0 auto"
+    class="lux-flex-none"
   ></lux-image>
   <lux-image
     luxImageSrc="assets/svg/android.svg"
     luxImageWidth="80px"
     luxImageHeight="80px"
-    fxFlex="0 0 auto"
+    class="lux-flex-none"
   ></lux-image>
   <lux-image
     luxImageSrc="assets/svg/android.svg"
     luxImageWidth="100px"
     luxImageHeight="150px"
-    fxFlex="0 0 auto"
+    class="lux-flex-none"
   ></lux-image>
   <lux-image
     luxImageSrc="assets/svg/android.svg"
     luxImageWidth="200px"
     luxImageHeight="200px"
-    fxFlex="0 0 auto"
+    class="lux-flex-none"
   ></lux-image>
 </div>
 ```

@@ -301,18 +301,17 @@ readFile(file: File): Promise<string> {
 Html
 
 ```html
-<div fxLayout="column" fxFlex="1024px" style="margin: 20px">
-  <lux-file-input
-    luxLabel="Bitte Laden Sie eine Datei hoch"
-    luxHint="Klicken Sie auf den 'Upload'-Button oder ziehen Sie die Datei mit Drag-and-Drop auf die Fläche."
-    [luxViewActionConfig]="viewActionConfig"
-    [luxSelected]="selected"
-    #exampleFileInput
-  >
-  </lux-file-input>
-  <!-- Nachweis, dass der Inhalt vorhanden ist -->
-  {{ exampleFileInput.luxSelected?.content ? 'Not Empty' : 'Empty' }}
-</div>
+<lux-file-input
+  luxLabel="Bitte Laden Sie eine Datei hoch"
+  luxHint="Klicken Sie auf den 'Upload'-Button oder ziehen Sie die Datei mit Drag-and-Drop auf die Fläche."
+  [luxViewActionConfig]="viewActionConfig"
+  [luxSelected]="selected"
+  #exampleFileInput
+>
+</lux-file-input>
+
+<!-- Nachweis, dass der Inhalt vorhanden ist -->
+{{ exampleFileInput.luxSelected?.content ? 'Not Empty' : 'Empty' }}
 ```
 
 ### 5. Mit Download

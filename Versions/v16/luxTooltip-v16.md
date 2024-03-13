@@ -36,9 +36,7 @@ Html
 
 ```html
 <div
-  fxLayout="column"
-  fxLayoutAlign="center center"
-  fxLayoutGap="50px"
+  class="lux-flex lux-flex-col lux-gap-6 lux-items-center"
   style="margin: 50px"
 >
   <div luxTooltip="Tooltip" luxTooltipPosition="before">Tooltip before</div>
