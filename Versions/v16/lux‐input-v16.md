@@ -20,7 +20,7 @@
 | Name     | Beschreibung  |
 | -------- | ------------- |
 | import   | LuxFormModule |
-| selector | lux-input     |
+| selector | lux-input-ac  |
 
 ### @Input
 
@@ -77,11 +77,11 @@ firstname: string = "";
 Html
 
 ```html
-<lux-input
+<lux-input-ac
   luxLabel="Vorname"
   [(luxValue)]="firstname"
   luxHint="Bitte geben Sie Ihren Vornamen ein"
-></lux-input>
+></lux-input-ac>
 ```
 
 ### 2. Mit Suffix und Präfix
@@ -91,14 +91,14 @@ Html
 Html
 
 ```html
-<lux-input luxLabel="Vorname">
-  <lux-input-prefix
-    ><lux-icon [luxIconName]="'fas fa-cogs'"></lux-icon
-  ></lux-input-prefix>
-  <lux-input-suffix
-    ><lux-icon [luxIconName]="'fas fa-user'"></lux-icon
-  ></lux-input-suffix>
-</lux-input>
+<lux-input-ac luxLabel="Vorname">
+  <lux-input-ac-prefix
+    ><lux-icon [luxIconName]="'lux-cogs'"></lux-icon>&nbsp;</lux-input-ac-prefix
+  >
+  <lux-input-ac-suffix
+    >&nbsp;<lux-icon [luxIconName]="'lux-interface-user-single'"></lux-icon
+  ></lux-input-ac-suffix>
+</lux-input-ac>
 ```
 
 ### 3. Mit Formular
@@ -131,37 +131,43 @@ myGroup: FormGroup;
 Html
 
 ```html
-<form [formGroup]="myGroup" #myForm>
-  <div formGroupName="user">
+<form [formGroup]="myGroup" class="lux-flex lux-flex-col lux-gap-4" #myForm>
+  <div formGroupName="user" class="lux-flex lux-flex-col lux-gap-4">
     <h3>Benutzer</h3>
-    <lux-input luxLabel="Vorname" luxControlBinding="firstname"></lux-input>
-    <lux-input luxLabel="Nachname" luxControlBinding="lastname"></lux-input>
-    <lux-input luxLabel="E-Mail" luxControlBinding="email">
-      <lux-input-suffix>
-        <lux-icon luxIconName="fas fa-at"></lux-icon>
-      </lux-input-suffix>
-    </lux-input>
-    <lux-input
+    <lux-input-ac
+      luxLabel="Vorname"
+      luxControlBinding="firstname"
+    ></lux-input-ac>
+    <lux-input-ac
+      luxLabel="Nachname"
+      luxControlBinding="lastname"
+    ></lux-input-ac>
+    <lux-input-ac luxLabel="E-Mail" luxControlBinding="email">
+      <lux-input-ac-suffix>
+        &nbsp;<lux-icon luxIconName="lux-mail-send-envelope"></lux-icon>
+      </lux-input-ac-suffix>
+    </lux-input-ac>
+    <lux-input-ac
       luxLabel="Passwort"
       luxControlBinding="password"
       luxType="password"
     >
-      <lux-input-suffix>
-        <lux-icon luxIconName="fas fa-lock"></lux-icon>
-      </lux-input-suffix>
-    </lux-input>
+      <lux-input-ac-suffix>
+        <lux-icon luxIconName="lux-interface-lock"></lux-icon>
+      </lux-input-ac-suffix>
+    </lux-input-ac>
   </div>
-  <lux-input luxLabel="Spende" luxControlBinding="donation" luxType="number">
-    <lux-input-prefix>
-      <lux-icon luxIconName="fas fa-money-check-alt"></lux-icon>
-    </lux-input-prefix>
-    <lux-input-suffix> .00 EUR </lux-input-suffix>
-  </lux-input>
-  <lux-input
+  <lux-input-ac luxLabel="Spende" luxControlBinding="donation" luxType="number">
+    <lux-input-ac-prefix>
+      <lux-icon luxIconName="lux-money-currency-euro-circle"></lux-icon>&nbsp;
+    </lux-input-ac-prefix>
+    <lux-input-ac-suffix>.00 EUR</lux-input-ac-suffix>
+  </lux-input-ac>
+  <lux-input-ac
     luxLabel="Beschreibung"
     luxControlBinding="description"
     luxHint="Ich bin ein Hinweis!"
-  ></lux-input>
+  ></lux-input-ac>
 </form>
 ```
 
@@ -203,12 +209,12 @@ Html - Mit Formular
 
 ```html
 <form [formGroup]="myGroup">
-  <lux-input
+  <lux-input-ac
     luxLabel="Knr"
     luxControlBinding="knr"
     [luxErrorCallback]="errorCallback"
     [luxMaxLength]="3"
-  ></lux-input>
+  ></lux-input-ac>
 </form>
 ```
 
@@ -236,12 +242,12 @@ errorCallback = (value: any, errors: LuxValidationErrors) => {
 Html - Ohne Formular
 
 ```html
-<lux-input
+<lux-input-ac
   luxLabel="Knr"
   luxName="knr"
   [(luxValue)]="knr"
   [luxControlValidators]="validatorFnArr"
   [luxMaxLength]="3"
   [luxErrorCallback]="errorCallback"
-></lux-input>
+></lux-input-ac>
 ```

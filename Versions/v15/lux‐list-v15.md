@@ -141,7 +141,7 @@ Html
       (luxClicked)="onClick(listItem)"
     >
       <lux-list-item-icon>
-        <lux-icon luxIconName="fas fa-cogs"></lux-icon>
+        <lux-icon luxIconName="lux-cogs"></lux-icon>
       </lux-list-item-icon>
       <lux-list-item-content>
         Value: {{ listItem.value }}
@@ -165,7 +165,7 @@ Html
 
 ```html
 <lux-list
-  luxEmptyIconName="fa-times"
+  luxEmptyIconName="lux-interface-delete-1"
   luxEmptyLabel="Keine Informationen gefunden."
   luxEmptyIconSize="2x"
 >
@@ -175,7 +175,7 @@ Html
       [luxSubTitle]="listItem.subtitle"
     >
       <lux-list-item-icon>
-        <lux-icon luxIconName="fas fa-cogs"></lux-icon>
+        <lux-icon luxIconName="lux-cogs"></lux-icon>
       </lux-list-item-icon>
       <lux-list-item-content>
         Value: {{ listItem.value }}

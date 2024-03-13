@@ -19,8 +19,8 @@
 
 ### @Input
 
-| Name                | Typ             | Version                                                                                                                                 | Beschreibung |
-| ------------------- | --------------- | --------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
+| Name                | Typ             | Beschreibung                                                                                                                            |
+| ------------------- | --------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
 | luxTooltipDisabled  | boolean         | Bestimmt ob der Tooltip deaktiviert ist oder nicht.                                                                                     |
 | luxTooltipHideDelay | number          | Bestimmt die zeitliche Verzögerung in ms bis der Tooltip ausgeblendet wird.                                                             |
 | luxTooltipShowDelay | number          | Bestimmt die zeitliche Verzögerung in ms bis der Tooltip eingeblendet wird.                                                             |

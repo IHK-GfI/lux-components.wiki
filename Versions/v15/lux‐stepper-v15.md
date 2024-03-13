@@ -132,8 +132,7 @@ stepperForm1: FormGroup;
 stepperForm2: FormGroup;
 
 stepperPreviousButtonConfig: ILuxStepperButtonConfig = {
-  label   : 'Zurück',
-  color   : 'warn'
+  label   : 'Zurück'
 };
 
 stepperNextButtonConfig: ILuxStepperButtonConfig = {
@@ -142,8 +141,9 @@ stepperNextButtonConfig: ILuxStepperButtonConfig = {
 };
 
 stepperFinishButtonConfig: ILuxStepperButtonConfig = {
-  iconName: 'fa-save',
-  color   : 'accent'
+  label: 'Abschließen',
+  iconName: 'lux-save',
+  color   : 'primary'
 };
 
 constructor() {
@@ -175,30 +175,30 @@ Html
   <lux-step [luxStepControl]="stepperForm0">
     <lux-step-header> Testheader 0 </lux-step-header>
     <lux-step-content [formGroup]="stepperForm0">
-      <lux-input
+      <lux-input-ac
         luxControlBinding="testInput0"
         luxLabel="Testinput 0"
-      ></lux-input>
+      ></lux-input-ac>
     </lux-step-content>
   </lux-step>
 
   <lux-step [luxStepControl]="stepperForm1">
     <lux-step-header> Testheader 1 </lux-step-header>
     <lux-step-content [formGroup]="stepperForm1">
-      <lux-input
+      <lux-input-ac
         luxControlBinding="testInput1"
         luxLabel="Testinput 1"
-      ></lux-input>
+      ></lux-input-ac>
     </lux-step-content>
   </lux-step>
 
   <lux-step [luxStepControl]="stepperForm2">
     <lux-step-header> Testheader 2 </lux-step-header>
     <lux-step-content [formGroup]="stepperForm2">
-      <lux-input
+      <lux-input-ac
         luxControlBinding="testInput2"
         luxLabel="Testinput 2"
-      ></lux-input>
+      ></lux-input-ac>
     </lux-step-content>
   </lux-step>
 </lux-stepper>
@@ -274,37 +274,40 @@ Html
   [luxHorizontalStepAnimationActive]="false"
   [luxUseCustomIcons]="true"
   [luxShowNavigationButtons]="false"
-  luxEditedIconName="fa-check"
+  luxEditedIconName="lux-interface-validation-check"
   (luxStepChanged)="onStepChanged($event)"
   #stepper
 >
-  <lux-step [luxStepControl]="stepperForm0" luxIconName="fa-credit-card">
+  <lux-step [luxStepControl]="stepperForm0" luxIconName="lux-money-atm-card-1">
     <lux-step-header> Testheader 1 </lux-step-header>
     <lux-step-content [formGroup]="stepperForm0">
-      <lux-input
+      <lux-input-ac
         luxControlBinding="testInput0"
         luxLabel="Testinput 0"
-      ></lux-input>
+      ></lux-input-ac>
     </lux-step-content>
   </lux-step>
 
-  <lux-step [luxStepControl]="stepperForm1" luxIconName="fa-chart-line">
+  <lux-step [luxStepControl]="stepperForm1" luxIconName="lux-money-graph">
     <lux-step-header> Testheader 2 </lux-step-header>
     <lux-step-content [formGroup]="stepperForm1">
-      <lux-input
+      <lux-input-ac
         luxControlBinding="testInput1"
         luxLabel="Testinput 1"
-      ></lux-input>
+      ></lux-input-ac>
     </lux-step-content>
   </lux-step>
 
-  <lux-step [luxStepControl]="stepperForm2" luxIconName="fa-euro-sign">
+  <lux-step
+    [luxStepControl]="stepperForm2"
+    luxIconName="lux-money-currency-euro"
+  >
     <lux-step-header> Testheader 3 </lux-step-header>
     <lux-step-content [formGroup]="stepperForm2">
-      <lux-input
+      <lux-input-ac
         luxControlBinding="testInput2"
         luxLabel="Testinput 2"
-      ></lux-input>
+      ></lux-input-ac>
     </lux-step-content>
   </lux-step>
 </lux-stepper>
@@ -347,30 +350,30 @@ Html
   <lux-step [luxStepControl]="stepperForm0">
     <lux-step-header> Testheader 1 </lux-step-header>
     <lux-step-content [formGroup]="stepperForm0">
-      <lux-input
+      <lux-input-ac
         luxControlBinding="testInput0"
         luxLabel="Testinput 0"
-      ></lux-input>
+      ></lux-input-ac>
     </lux-step-content>
   </lux-step>
 
   <lux-step [luxStepControl]="stepperForm1">
     <lux-step-header> Testheader 2 </lux-step-header>
     <lux-step-content [formGroup]="stepperForm1">
-      <lux-input
+      <lux-input-ac
         luxControlBinding="testInput1"
         luxLabel="Testinput 1"
-      ></lux-input>
+      ></lux-input-ac>
     </lux-step-content>
   </lux-step>
 
   <lux-step [luxStepControl]="stepperForm2">
     <lux-step-header> Testheader 3 </lux-step-header>
     <lux-step-content [formGroup]="stepperForm2">
-      <lux-input
+      <lux-input-ac
         luxControlBinding="testInput2"
         luxLabel="Testinput 2"
-      ></lux-input>
+      ></lux-input-ac>
     </lux-step-content>
   </lux-step>
 </lux-stepper>
@@ -433,18 +436,18 @@ Html - Stepper
     <lux-step-content [formGroup]="stepperForm">
       <div fxFlex="50" fxFlex.lt-md="100">
         <lux-layout-form-row>
-          <lux-input
+          <lux-input-ac
             luxLabel="Straße"
             luxName="street"
             luxControlBinding="street"
             *luxLayoutRowItem="{colSpan: 3}"
-          ></lux-input>
-          <lux-input
+          ></lux-input-ac>
+          <lux-input-ac
             luxLabel="Nummer"
             luxName="number"
             luxControlBinding="number"
             *luxLayoutRowItem="{}"
-          ></lux-input>
+          ></lux-input-ac>
         </lux-layout-form-row>
       </div>
     </lux-step-content>
@@ -503,20 +506,20 @@ Html - lux-step-person
 <ng-template #content>
   <div fxFlex="50" fxFlex.lt-md="100" [formGroup]="stepperForm">
     <lux-layout-form-row>
-      <lux-input
+      <lux-input-ac
         luxLabel="Vorname"
         luxName="firstname"
         luxControlBinding="firstname"
         *luxLayoutRowItem="{}"
-      ></lux-input>
+      ></lux-input-ac>
     </lux-layout-form-row>
     <lux-layout-form-row>
-      <lux-input
+      <lux-input-ac
         luxLabel="Nachname"
         luxName="lastname"
         luxControlBinding="lastname"
         *luxLayoutRowItem="{}"
-      ></lux-input>
+      ></lux-input-ac>
     </lux-layout-form-row>
   </div>
 </ng-template>

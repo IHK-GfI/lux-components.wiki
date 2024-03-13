@@ -11,7 +11,8 @@
   - [Beispiele](#beispiele)
     - [1. Kachel mit Icon](#1-kachel-mit-icon)
     - [2. Kachel mit Bild](#2-kachel-mit-bild)
-    - [3. Kachel mit Zahl und Marker](#3-kachel-mit-zahl-und-marker)
+    - [3. Kachel mit Marker](#3-kachel-mit-marker)
+    - [4. Kachel mit Zahl](#4-kachel-mit-zahl)
 
 ## Overview / API
 
@@ -20,7 +21,7 @@
 | Name     | Beschreibung    |
 | -------- | --------------- |
 | import   | LuxLayoutModule |
-| selector | lux-tile        |
+| selector | lux-tile-ac     |
 
 ### @Input
 
@@ -53,9 +54,9 @@ Grundlegende Regeln zum Umgang mit Tile's sind:
 Html
 
 ```html
-<lux-tile luxLabel="Kalender">
-  <lux-icon luxIconName="fas fa-calendar" luxIconSize="3x"></lux-icon>
-</lux-tile>
+<lux-tile-ac luxLabel="Kalender" class="lux-min-width-60 lux-min-height-28">
+  <lux-icon luxIconName="lux-interface-calendar"></lux-icon>
+</lux-tile-ac>
 ```
 
 ### 2. Kachel mit Bild
@@ -65,32 +66,52 @@ Html
 Html
 
 ```html
-<lux-tile luxLabel="Bild">
+<lux-tile-ac luxLabel="Bild">
   <lux-image
     luxImageSrc="assets/svg/Example.svg"
     luxImageWidth="100%"
     luxImageHeight="100%"
   ></lux-image>
-</lux-tile>
+</lux-tile-ac>
 ```
 
-### 3. Kachel mit Zahl und Marker
+### 3. Kachel mit Marker
 
 ![Beispielbild 03](lux‐tile-v16-img-03.png)
 
 Html
 
 ```html
-<lux-tile
+<lux-tile-ac
   luxLabel="Counter & Notification"
-  [luxCounter]="20"
-  [luxCounterCap]="15"
+  class="lux-min-width-80 lux-min-height-28"
   [luxShowNotification]="true"
 >
   <lux-icon
-    luxIconName="fas fa-cog"
+    luxIconName="lux-interface-setting-hammer"
     luxColor="green"
     [luxRounded]="true"
   ></lux-icon>
-</lux-tile>
+</lux-tile-ac>
+```
+
+### 4. Kachel mit Zahl
+
+![Beispielbild 04](lux‐tile-v16-img-04.png)
+
+Html
+
+```html
+<lux-tile-ac
+  luxLabel="Counter & Notification"
+  class="lux-min-width-80 lux-min-height-28"
+  [luxCounter]="20"
+  [luxCounterCap]="15"
+>
+  <lux-icon
+    luxIconName="lux-interface-setting-hammer"
+    luxColor="green"
+    [luxRounded]="true"
+  ></lux-icon>
+</lux-tile-ac>
 ```

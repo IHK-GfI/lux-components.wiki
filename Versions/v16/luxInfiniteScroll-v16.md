@@ -30,6 +30,8 @@
 
 ### 1. Mit LUX-List
 
+![Beispielbild 01](luxInfiniteScroll-v16-img-01.png)
+
 Ts
 
 ```typescript
@@ -52,22 +54,33 @@ onScroll() {
 Html
 
 ```html
-<lux-list
-  luxInfiniteScroll
-  [luxScrollPercent]="80"
-  [luxImmediateCallback]="true"
-  (luxScrolled)="onScroll()"
->
-  <lux-list-item [luxTitle]="item" *ngFor="let item of list">
-    <lux-list-item-icon>
-      <lux-icon luxIconName="fas fa-laptop-code"></lux-icon>
-    </lux-list-item-icon>
-    <lux-list-item-content> Ich bin das {{ item }}. </lux-list-item-content>
-  </lux-list-item>
-</lux-list>
+<div style="height: 500px">
+  <lux-list
+    class="lux-flex lux-flex-col"
+    luxInfiniteScroll
+    [luxScrollPercent]="80"
+    [luxImmediateCallback]="true"
+    (luxScrolled)="onScroll()"
+  >
+    <lux-list-item
+      [luxTitle]="item"
+      *ngFor="let item of list"
+      class="lux-min-width-80"
+    >
+      <lux-list-item-icon>
+        <lux-icon luxIconName="lux-programming-module-puzzle"></lux-icon>
+      </lux-list-item-icon>
+      <lux-list-item-content class="lux-min-width-80">
+        Ich bin das {{ item }}.
+      </lux-list-item-content>
+    </lux-list-item>
+  </lux-list>
+</div>
 ```
 
 ### 2. Mit Div-Elementen
+
+![Beispielbild 02](luxInfiniteScroll-v16-img-02.png)
 
 Ts
 
@@ -98,6 +111,8 @@ Html
   [luxImmediateCallback]="false"
   (luxScrolled)="onScroll()"
 >
-  <div style="min-height: 250px;" *ngFor="let item of list">{{ item }}</div>
+  <div style="min-height: 100px; min-width: 400px" *ngFor="let item of list">
+    {{ item }}
+  </div>
 </div>
 ```

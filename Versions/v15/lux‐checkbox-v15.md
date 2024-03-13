@@ -16,10 +16,10 @@
 
 ### Allgemein
 
-| Name     | Version | Beschreibung  |
-| -------- | ------- | ------------- |
-| import   |         | LuxFormModule |
-| selector | 1.1.3   | lux-checkbox  |
+| Name     | Version | Beschreibung    |
+| -------- | ------- | --------------- |
+| import   |         | LuxFormModule   |
+| selector | 1.1.3   | lux-checkbox-ac |
 
 ### @Input
 
@@ -70,11 +70,11 @@ onCheckedChange($event: boolean) {
 Html
 
 ```html
-<lux-checkbox
+<lux-checkbox-ac
   luxLabel="Hungrig"
   (luxCheckedChange)="onCheckedChange($event)"
   [luxChecked]="checked"
-></lux-checkbox>
+></lux-checkbox-ac>
 ```
 
 ### 2. Mit Two-Way-Binding
@@ -90,7 +90,7 @@ checked: boolean = true;
 Html
 
 ```html
-<lux-checkbox luxLabel="Hungrig" [(luxChecked)]="checked"></lux-checkbox>
+<lux-checkbox-ac luxLabel="Hungrig" [(luxChecked)]="checked"></lux-checkbox-ac>
 ```
 
 ### 3. Mit Formular
@@ -112,6 +112,9 @@ Html
 
 ```html
 <form [formGroup]="myGroup">
-  <lux-checkbox luxLabel="Hungrig" luxControlBinding="hungry"></lux-checkbox>
+  <lux-checkbox-ac
+    luxLabel="Hungrig"
+    luxControlBinding="hungry"
+  ></lux-checkbox-ac>
 </form>
 ```

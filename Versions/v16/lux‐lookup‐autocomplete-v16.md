@@ -23,10 +23,10 @@
 
 ### Allgemein
 
-| Name     | Beschreibung            |
-| -------- | ----------------------- |
-| import   | LuxLookupModule         |
-| selector | lux-lookup-autocomplete |
+| Name     | Beschreibung               |
+| -------- | -------------------------- |
+| import   | LuxLookupModule            |
+| selector | lux-lookup-autocomplete-ac |
 
 ### @Input
 
@@ -187,7 +187,7 @@ reloadData() {
 Html
 
 ```html
-<lux-lookup-autocomplete
+<lux-lookup-autocomplete-ac
   luxLabel="Beispiel"
   luxRenderProp="kurzText"
   [luxParameters]="parameters"
@@ -197,7 +197,7 @@ Html
   luxHint="Ich bin ein Hint"
   luxLookupId="beispiel"
 >
-</lux-lookup-autocomplete>
+</lux-lookup-autocomplete-ac>
 ```
 
 ### 2. Custom Styling
@@ -241,7 +241,7 @@ customRenderFn(entry: LuxLookupTableEntry) {
 Html
 
 ```html
-<lux-lookup-autocomplete
+<lux-lookup-autocomplete-ac
   luxLabel="Beispiel"
   luxPlaceholder="Placeholder"
   [luxParameters]="parameters"
@@ -254,5 +254,5 @@ Html
   [luxCustomStyles]="customValidStyles"
   [luxCustomInvalidStyles]="customInvalidStyles"
 >
-</lux-lookup-autocomplete>
+</lux-lookup-autocomplete-ac>
 ```

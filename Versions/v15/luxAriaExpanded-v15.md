@@ -39,7 +39,7 @@ Html
 
 ```html
 <lux-button
-  luxIconName="fas fa-bars"
+  luxIconName="lux-interface-setting-menu-1"
   [luxAriaExpanded]="myExpandedState"
   luxAriaLabel="Appmenü"
 ></lux-button>

@@ -28,7 +28,7 @@
 | luxHref          | string  | Der Href-Inhalt (z.B. [http://www.ihk-gfi.de](http://www.ihk-gfi.de)). Wenn der luxHref ohne http beginnt, navigiert der LuxLink innerhalb der Angular-Applikation (also auf andere Components). |
 | luxBlank         | boolean | Ermöglicht es, externe Links in einem neuen Tab zu öffnen.                                                                                                                                       |
 | luxLabel         | string  | Bestimmt das Label, welches in dieser Component angezeigt werden soll.                                                                                                                           |
-| luxIconName      | string  | Name des Font-Awesome oder Material Icons.                                                                                                                                                       |
+| luxIconName      | string  | Ein LUX-Iconname.                                                                                                                                                                                |
 | luxIconShowRight | boolean | Gibt an, ob das Icon rechts angezeigt wird.                                                                                                                                                      |
 | luxTagId         | string  | [LUX-Tag-Id](luxTagId-v16#direkte-konfiguration) für die automatischen Tests.                                                                                                                    |
 | luxDisabled      | boolean | Gibt an, ob das Element deaktiviert ist.                                                                                                                                                         |
@@ -68,8 +68,7 @@ Html
 
 ```html
 <p>
-  Lorem ipsum dolor sit amet,
-  <lux-link-plain
+  Lorem ipsum dolor sit amet, &nbsp;<lux-link-plain
     luxLabel="consetetur"
     luxHref="http://www.ihk-gfi.de"
     luxIconName="lux-interface-link"
@@ -78,8 +77,7 @@ Html
   magna aliquyam erat, sed diam voluptua.
 </p>
 <p>
-  Lorem ipsum dolor sit amet,
-  <lux-link-plain
+  Lorem ipsum dolor sit amet, &nbsp;<lux-link-plain
     luxLabel="consetetur"
     luxHref="http://www.ihk-gfi.de"
     luxIconName="lux-interface-link"
@@ -97,11 +95,12 @@ Html
 Html
 
 ```html
-<lux-link-plain
+Dies ist ein<lux-link-plain
   luxLabel="Beispiel-Link"
   luxHref="http://www.ihk-gfi.de"
   luxCustomClass="my-custom-class"
-></lux-link-plain>
+></lux-link-plain
+>im Fließtext.
 ```
 
 scss

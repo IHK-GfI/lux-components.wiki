@@ -1,6 +1,6 @@
 # LUX-App-Header
 
-![Beispielbild LUX-App-Header](lux‐app‐header‐ac-v16-img.png)
+![Beispielbild LUX-App-Header](lux‐app‐header-v16-img.png)
 
 - [LUX-App-Header](#lux-app-header)
   - [Overview / API](#overview--api)
@@ -49,7 +49,7 @@ Komponente zur Darstellung des Applikationsheaders. Hier können ein seitliches 
 | luxAppTitle                | string   | Applikationstitel (z.B. LUX Components)                                                                                                                                                                   |
 | luxAppTitleShort           | string   | Applikationstitel in kurz (wird für Mobilansichten verwendet)                                                                                                                                             |
 | luxUserName                | string   | Benutzername (z.B. Max Mustermann)                                                                                                                                                                        |
-| luxIconName                | string   | Name des Font-Awesome oder Material Icons. Das Icon wird ausschließlich angezeigt, wenn keine LUX-SIDE-NAV (das Appmenü) verwendet wird.                                                                  |
+| luxIconName                | string   | Ein LUX-Iconname. Das Icon wird ausschließlich angezeigt, wenn keine LUX-SIDE-NAV (das Appmenü) verwendet wird.                                                                                           |
 | luxImageSrc                | string   | Quelle des Bildes (z.B. assets/images/example.svg). Das Icon wird ausschließlich angezeigt, wenn keine LUX-SIDE-NAV (das Appmenü) verwendet wird.                                                         |
 | luxImageHeight             | string   | Über diese Property kann die Höhe des Bildes (siehe luxImageSrc) beeinflusst werden.                                                                                                                      |
 | luxAriaRoleHeaderLabel     | string   | Aria-Label (z.B. für Screenreader) für das Attribute "role" mit dem Wert "banner". Wenn man den Wert auf '' setzt, wird kein Attribute "role" gesetzt.                                                    |
@@ -128,7 +128,7 @@ Komponente, welche einen einzelnen Eintrag in der seitlichen Navigation darstell
 | luxTagId        | string  | Enthält die TagId, die für die automatischen Tests wichtig ist.                                                                                   |
 | luxSelected     | boolean | Bestimmt ob dieser Eintrag als selektiert dargestellt wird. Es findet keine Prüfung auf Selektion mit den anderen Einträgen dieser SideNav statt. |
 | luxCloseOnClick | boolean | Bestimmt ob ein Klick auf diesen Eintrag das SideNav schließt oder nicht.                                                                         |
-| luxIconName     | string  | Enthält den Namen des Icons für diesen Eintrag (optional, kann ein Material- oder auch Font-Awesome-Icon sein).                                   |
+| luxIconName     | string  | Enthält den Namen des Icons für diesen Eintrag (optional).                                                                                        |
 | luxExpandable   | boolean | Bestimmt, ob dieses Item ausklappbar ist.                                                                                                         |
 | luxExpanded     | boolean | Dieser Flag legt fest ob der Eintrag aktuell ausgeklappt ist.                                                                                     |
 
@@ -184,7 +184,7 @@ Dafür einfach die Component in den LuxAppHeaderComponent einbauen und die gewü
 
 ### 1. Menü links und rechts
 
-![Beispielbild 01](lux‐app‐header‐ac-v16-img-01.png)
+![Beispielbild 01](lux‐app‐header-v16-img-01.png)
 
 Html
 
@@ -205,7 +205,7 @@ Html
     <lux-side-nav-item
       luxLabel="Projektarbeiten"
       luxTagId="project-side-nav-item"
-      luxIconName="fa-file"
+      luxIconName="lux-interface-content-file"
     >
       <lux-side-nav-item
         luxLabel="Projekt 0"
@@ -220,14 +220,14 @@ Html
       luxLabel="Berichtshefte"
       [luxDisabled]="true"
       luxTagId="report-side-nav-item"
-      luxIconName="fa-file-pdf-o"
+      luxIconName="lux-file-pdf"
     >
       <lux-divider></lux-divider>
     </lux-side-nav-item>
     <lux-side-nav-item
       luxLabel="Bescheinigungen"
       luxTagId="certificate-side-nav-item"
-      luxIconName="fa-file-code-o"
+      luxIconName="lux-programming-script-file-code-1"
     ></lux-side-nav-item>
     <lux-side-nav-footer>
       <div class="lux-flex lux-flex-wrap lux-gap-4">
@@ -239,7 +239,7 @@ Html
   <lux-app-header-right-nav>
     <lux-menu-item
       luxLabel="Abmelden"
-      luxIconName="fa-power-off"
+      luxIconName="lux-interface-logout"
       luxTagId="abmelden-menu-item"
     ></lux-menu-item>
   </lux-app-header-right-nav>
@@ -258,10 +258,7 @@ Html
   luxAppTitleShort="Components"
   luxUserName="Max Mustermann"
 >
-  <lux-side-nav
-    luxDashboardLink="http://dashboardrt.cloudapps.gfi.ihk.de/DashboardRT/dashboard"
-    [luxOpenLinkBlank]="true"
-  >
+  <lux-side-nav luxDashboardLink="ToDo" [luxOpenLinkBlank]="true">
     <lux-side-nav-header>
       <h3>Willkommen, Herr Mustermann</h3>
       <lux-divider></lux-divider>
@@ -269,7 +266,7 @@ Html
     <lux-side-nav-item
       luxLabel="Projektarbeiten"
       luxTagId="project-side-nav-item"
-      luxIconName="fa-file"
+      luxIconName="lux-interface-content-file"
     >
       <lux-side-nav-item
         luxLabel="Projekt 0"
@@ -286,30 +283,27 @@ Html
       <lux-app-header-action-nav-item-custom>
         <lux-menu
           luxMenuLabel="IHK"
-          luxMenuIconName="fas fa-caret-down"
+          luxMenuIconName="lux-interface-arrows-button-down"
           [luxMenuTriggerIconShowRight]="true"
           [luxDisplayExtended]="false"
         >
           <lux-menu-item
             luxLabel="IHK 101"
-            luxIconName="far fa-building"
-            (luxClicked)="actionClicked('IHK 101-Action clicked!')"
+            luxIconName="lux-factory"
           ></lux-menu-item>
           <lux-menu-item
             luxLabel="IHK 106"
-            luxIconName="far fa-building"
-            (luxClicked)="actionClicked('IHK 106-Action clicked!')"
+            luxIconName="lux-factory"
           ></lux-menu-item>
           <lux-menu-item
             luxLabel="IHK 189"
-            luxIconName="far fa-building"
-            (luxClicked)="actionClicked('IHK 189-Action clicked!')"
+            luxIconName="lux-factory"
           ></lux-menu-item>
         </lux-menu>
       </lux-app-header-action-nav-item-custom>
     </lux-app-header-action-nav-item>
     <lux-app-header-action-nav-item
-      luxIconName="fas fa-bell"
+      luxIconName="lux-interface-alert-alarm-bell-2"
       luxColor="accent"
       luxTagId="action0"
     ></lux-app-header-action-nav-item>
@@ -317,7 +311,7 @@ Html
   <lux-app-header-right-nav>
     <lux-menu-item
       luxLabel="Abmelden"
-      luxIconName="fa-power-off"
+      luxIconName="lux-interface-logout"
       luxTagId="abmelden-menu-item"
     ></lux-menu-item>
   </lux-app-header-right-nav>
@@ -326,7 +320,7 @@ Html
 
 ### 3. Erweiterbares Menü
 
-![Beispielbild 03](lux‐app‐header-v16-img-03.gif)
+![Beispielbild 03](lux‐app‐header-v16-img-03.png)
 
 Html
 
@@ -336,18 +330,14 @@ Html
   luxAppTitleShort="Components"
   luxUserName="Max Mustermann"
 >
-  <lux-side-nav
-    luxDashboardLink="http://dashboardrt.cloudapps.gfi.ihk.de/DashboardRT/dashboard"
-    [luxOpenLinkBlank]="true"
-  >
+  <lux-side-nav luxDashboardLink="ToDo" [luxOpenLinkBlank]="true">
     <lux-side-nav-header>
       <h3>Willkommen, Herr Mustermann</h3>
-      <lux-divider></lux-divider>
     </lux-side-nav-header>
     <lux-side-nav-item
       luxLabel="Projektarbeiten"
       luxTagId="project-side-nav-item"
-      luxIconName="fa-file"
+      luxIconName="lux-interface-content-file"
       [luxExpandable]="true"
       [luxExpanded]="false"
       [luxCloseOnClick]="false"
@@ -365,7 +355,7 @@ Html
   <lux-app-header-right-nav>
     <lux-menu-item
       luxLabel="Abmelden"
-      luxIconName="fa-power-off"
+      luxIconName="lux-interface-logout"
       luxTagId="abmelden-menu-item"
     ></lux-menu-item>
   </lux-app-header-right-nav>

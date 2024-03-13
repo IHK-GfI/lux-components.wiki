@@ -1,6 +1,6 @@
 # LUX-Lookup-Combobox
 
-![Beispielbild LUX-Lookup-Combobox](lux‐lookup‐autocomplete-v16-img.png)
+![Beispielbild LUX-Lookup-Combobox](lux‐lookup‐combobox-v16-img.png)
 
 - [LUX-Lookup-Combobox](#lux-lookup-combobox)
   - [Overview / API](#overview--api)
@@ -23,10 +23,10 @@
 
 ### Allgemein
 
-| Name     | Beschreibung        |
-| -------- | ------------------- |
-| import   | LuxLookupModule     |
-| selector | lux-lookup-combobox |
+| Name     | Beschreibung           |
+| -------- | ---------------------- |
+| import   | LuxLookupModule        |
+| selector | lux-lookup-combobox-ac |
 
 ### @Input
 
@@ -151,7 +151,7 @@ Definiert welche Optionen es gibt, um ungültige Einträge zu behandeln.
 
 ### 1. Simple Lookup-Combobox
 
-![Beispielbild 01](lux‐lookup‐autocomplete-v16-img-01.png)
+![Beispielbild 01](lux‐lookup‐combobox-v16-img-01.png)
 
 Ts
 
@@ -183,7 +183,7 @@ reloadData() {
 Html
 
 ```html
-<lux-lookup-combobox
+<lux-lookup-combobox-ac
   luxLabel="Beispiel"
   luxRenderProp="kurzText"
   [luxParameters]="parameters"
@@ -193,12 +193,12 @@ Html
   [(luxValue)]="selected"
   luxLookupId="beispiel"
 >
-</lux-lookup-combobox>
+</lux-lookup-combobox-ac>
 ```
 
 ### 2. Custom Styling
 
-![Beispielbild 02](lux‐lookup‐autocomplete-v16-img-02.png)
+![Beispielbild 02](lux‐lookup‐combobox-v16-img-02.png)
 
 Ts
 
@@ -237,7 +237,7 @@ customRenderFn(entry: LuxLookupTableEntry) {
 Html
 
 ```html
-<lux-lookup-combobox
+<lux-lookup-combobox-ac
   luxLabel="Beispiel"
   [luxParameters]="parameters"
   [luxBehandlungUngueltige]="behandlungUngueltige"
@@ -249,5 +249,5 @@ Html
   [luxCustomStyles]="customValidStyles"
   [luxCustomInvalidStyles]="customInvalidStyles"
 >
-</lux-lookup-combobox>
+</lux-lookup-combobox-ac>
 ```

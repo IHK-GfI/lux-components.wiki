@@ -58,8 +58,8 @@ Show doch mal bei der [IHK-GfI](https://www.ihk-gfi.de) vorbei!
 ### Aufzählung
 1. A
 1. B
- 1. B1
- 1. B2
+    1. B1
+    1. B2
 1. C`;
 ```
 
@@ -67,7 +67,6 @@ Html
 
 ```html
 <lux-card luxTitle="Markdown">
-  <lux-icon luxIconName="fab fa-markdown"></lux-icon>
   <lux-card-content>
     <lux-markdown [luxData]="markdownData"></lux-markdown>
   </lux-card-content>

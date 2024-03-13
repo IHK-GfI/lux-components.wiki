@@ -74,7 +74,7 @@ Ts
   viewActionConfig: ILuxFileActionConfig = {
     disabled: false,
     hidden  : false,
-    iconName: 'fas fa-eye',
+    iconName: 'lux-interface-edit-view',
     label   : 'Ansehen',
     onClick : (fileObject: ILuxFileObject) => {
       this.filePreviewService.open({

@@ -75,7 +75,7 @@ value: string = "";
 Html
 
 ```html
-<lux-textarea
+<lux-textarea-ac
   luxLabel="Addressinformationen"
   luxPlaceholder="Maria Musterfrau"
   luxHint="Bitte tragen Sie hier Ihre Daten ein"
@@ -83,7 +83,7 @@ Html
   [(luxValue)]="value"
   [luxMinRows]="1"
 >
-</lux-textarea>
+</lux-textarea-ac>
 ```
 
 ### 2. Mit Formular
@@ -106,7 +106,7 @@ Html
 
 ```html
 <form [formGroup]="myGroup">
-  <lux-textarea
+  <lux-textarea-ac
     luxLabel="Addressinformationen"
     luxPlaceholder="Maria Musterfrau"
     luxHint="Bitte tragen Sie hier Ihre Daten ein"
@@ -114,7 +114,7 @@ Html
     [luxMinRows]="1"
     luxControlBinding="textarea"
   >
-  </lux-textarea>
+  </lux-textarea-ac>
 </form>
-{{ myGroup?.value | json }}
+<p>{{ myGroup?.value | json }}</p>
 ```

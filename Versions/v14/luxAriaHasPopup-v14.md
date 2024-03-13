@@ -38,5 +38,5 @@ myPopupState = false;
 Html
 
 ```typescript
-<lux-button luxIconName="fas fa-bars" [luxAriaHasPopup]="myPopupState" luxAriaLabel="Namen"></lux-button>
+<lux-button luxIconName="lux-interface-setting-menu-1" [luxAriaHasPopup]="myPopupState" luxAriaLabel="Namen"></lux-button>
 ```

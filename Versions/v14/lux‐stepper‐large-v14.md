@@ -191,7 +191,7 @@ export class ExampleComponent implements OnInit, OnDestroy {
     const snackbarDuration = 5000;
 
     this.snackbar.open(snackbarDuration, {
-      iconName: "fas fa-info",
+      iconName: "lux-info",
       iconSize: "2x",
       iconColor: "green",
       text: "Stepper erfolgreich abgeschlossen!",

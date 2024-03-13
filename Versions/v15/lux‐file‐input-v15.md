@@ -24,10 +24,10 @@
 
 ### Allgemein
 
-| Name     | Beschreibung   |
-| -------- | -------------- |
-| import   | LuxFormModule  |
-| selector | lux-file-input |
+| Name     | Beschreibung      |
+| -------- | ----------------- |
+| import   | LuxFormModule     |
+| selector | lux-file-input-ac |
 
 ### @Input
 
@@ -172,13 +172,13 @@ onSelectedFilesChange(file: ILuxFileObject | null) {
 Html
 
 ```html
-<lux-file-input
+<lux-file-input-ac
   luxLabel="Bitte Laden Sie eine Datei hoch"
-  luxHint="Klicken Sie auf den 'Upload'-Button oder ziehen Sie die Datei mit Drag-and-Drop auf die Fläche."
+  luxHint="Klicken Sie auf den 'Upload'-Button oder nutzen Drag-and-Drop"
   [luxSelected]="selected"
   (luxSelectedChange)="onSelectedFilesChange($event)"
 >
-</lux-file-input>
+</lux-file-input-ac>
 ```
 
 ### 2. Mit Formular
@@ -220,12 +220,12 @@ Html
 
 ```html
 <div [formGroup]="form">
-  <lux-file-input
+  <lux-file-input-ac
     luxLabel="Bitte Laden Sie eine Datei hoch"
-    luxHint="Klicken Sie auf den 'Upload'-Button oder ziehen Sie die Datei mit Drag-and-Drop auf die Fläche."
+    luxHint="Klicken Sie auf den 'Upload'-Button oder nutzen Drag-and-Drop"
     luxControlBinding="file"
   >
-  </lux-file-input>
+  </lux-file-input-ac>
 </div>
 ```
 
@@ -236,12 +236,12 @@ Html
 Html
 
 ```html
-<lux-file-input
+<lux-file-input-ac
   luxLabel="Bitte Laden Sie eine Datei hoch"
-  luxHint="Klicken Sie auf den 'Upload'-Button oder ziehen Sie die Datei mit Drag-and-Drop auf die Fläche."
+  luxHint="Klicken Sie auf den 'Upload'-Button oder nutzen Drag-and-Drop"
   luxUploadUrl="https://fachbackend/fb/upload-data/"
 >
-</lux-file-input>
+</lux-file-input-ac>
 ```
 
 ### 4. Mit Base64-Callback
@@ -257,7 +257,7 @@ selected;
 viewActionConfig: ILuxFileActionConfig = {
   disabled: false,
   hidden: false,
-  iconName: 'fas fa-eye',
+  iconName: 'lux-interface-edit-view',
   label: 'Anzeigen'
 };
 
@@ -302,14 +302,14 @@ Html
 
 ```html
 <div fxLayout="column" fxFlex="1024px" style="margin: 20px">
-  <lux-file-input
+  <lux-file-input-ac
     luxLabel="Bitte Laden Sie eine Datei hoch"
-    luxHint="Klicken Sie auf den 'Upload'-Button oder ziehen Sie die Datei mit Drag-and-Drop auf die Fläche."
+    luxHint="Klicken Sie auf den 'Upload'-Button oder nutzen Drag-and-Drop"
     [luxViewActionConfig]="viewActionConfig"
     [luxSelected]="selected"
     #exampleFileInput
   >
-  </lux-file-input>
+  </lux-file-input-ac>
   <!-- Nachweis, dass der Inhalt vorhanden ist -->
   {{ exampleFileInput.luxSelected?.content ? 'Not Empty' : 'Empty' }}
 </div>
@@ -327,7 +327,7 @@ selected: ILuxFileObject | null = null;
 downloadActionConfig: ILuxFileActionConfig = {
   disabled: false,
   hidden: false,
-  iconName: 'fas fa-download',
+  iconName: 'lux-file-download',
   label: 'Download'
 };
 
@@ -357,13 +357,13 @@ loadFileFromAssets() {
 Html
 
 ```html
-<lux-file-input
+<lux-file-input-ac
   luxLabel="Bitte Laden Sie eine Datei hoch"
-  luxHint="Klicken Sie auf den 'Upload'-Button oder ziehen Sie die Datei mit Drag-and-Drop auf die Fläche."
+  luxHint="Klicken Sie auf den 'Upload'-Button oder nutzen Drag-and-Drop"
   [luxDownloadActionConfig]="downloadActionConfig"
   [luxSelected]="selected"
 >
-</lux-file-input>
+</lux-file-input-ac>
 ```
 
 ### 6. Mit Dateieinschränkungen
@@ -373,12 +373,12 @@ Html
 Html
 
 ```html
-<lux-file-input
+<lux-file-input-ac
   luxLabel="Bitte Laden Sie eine Datei hoch"
-  luxHint="Klicken Sie auf den 'Upload'-Button oder ziehen Sie die Datei mit Drag-and-Drop auf die Fläche."
+  luxHint="Klicken Sie auf den 'Upload'-Button oder nutzen Drag-and-Drop"
   luxAccept=".pdf, .xlsx"
   [luxMaxSizeMB]="5"
   luxCapture="user"
 >
-</lux-file-input>
+</lux-file-input-ac>
 ```

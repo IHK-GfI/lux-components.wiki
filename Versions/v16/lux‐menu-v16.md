@@ -30,7 +30,7 @@
 
 | Name                        | Typ                     | Beschreibung                                                                                                                                                                                                                    |
 | --------------------------- | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| luxMenuIconName             | string                  | Ein Iconname (z.B. "fa-user" - [fontawesome](http://fontawesome.io/icons/) oder "android" [material](https://material.io/icons/)                                                                                                |
+| luxMenuIconName             | string                  | Ein Iconname (z.B. "lux-interface-user-single").                                                                                                                                                                                |
 | luxTagId                    | string                  | [LUX-Tag-Id](luxTagId-v16#direkte-konfiguration) für die automatischen Tests.                                                                                                                                                   |
 | luxDisplayMenuLeft          | boolean                 | Bestimmt ob das ausgeklappte Menu links bzw. rechts von der (optionalen) horizontalen Navigation dargestellt wird.                                                                                                              |
 | luxDisplayExtended          | boolean                 | Bestimmt ob nicht nur das normale Menu (ausklappbar über einen Button), sondern auch eine horizontale Navigation angeboten wird.                                                                                                |
@@ -57,7 +57,7 @@
 | luxLabel               | string          | Bestimmt das Label, welches in dieser Component angezeigt werden soll.                                                                                                                           |
 | luxColor               | LuxThemePalette | Diese Property definiert die Farben der Component.                                                                                                                                               |
 | luxRaised              | boolean         | Gibt an, ob der Button hervorgehoben wird.                                                                                                                                                       |
-| luxIconName            | string          | Name des Font-Awesome oder Material Icons.                                                                                                                                                       |
+| luxIconName            | string          | Ein LUX-Iconname.                                                                                                                                                                                |
 | luxTagId               | string          | [LUX-Tag-Id](luxTagId-v16#direkte-konfiguration) für die automatischen Tests.                                                                                                                    |
 | luxDisabled            | boolean         | Gibt an, ob das Element deaktiviert ist.                                                                                                                                                         |
 | luxRounded             | boolean         | Gibt an, ob ein runder Button verwendet werden soll.                                                                                                                                             |
@@ -91,20 +91,23 @@ log(msg: string) {
 Html
 
 ```html
-<lux-menu luxIconName="menu" [luxDisplayExtended]="false">
+<lux-menu
+  luxIconName="lux-interface-setting-menu-1"
+  [luxDisplayExtended]="false"
+>
   <lux-menu-item
     luxLabel="Menu-Item 0"
-    luxIconName="fas fa-address-book"
+    luxIconName="lux-phone-book"
     (luxClicked)="log('Item 0 click')"
   ></lux-menu-item>
   <lux-menu-item
     luxLabel="Menu-Item 1"
-    luxIconName="fas fa-address-card"
+    luxIconName="lux-card"
     (luxClicked)="log('Item 1 click')"
   ></lux-menu-item>
   <lux-menu-item
     luxLabel="Menu-Item 2"
-    luxIconName="fas fa-id-card"
+    luxIconName="lux-mail-sign-at"
     (luxClicked)="log('Item 2 click')"
   ></lux-menu-item>
 </lux-menu>
@@ -126,24 +129,24 @@ Html
 
 ```html
 <lux-menu
-  luxIconName="menu"
+  luxIconName="lux-interface-setting-menu-1"
   [luxDisplayExtended]="true"
   [luxDisplayMenuLeft]="true"
   [luxMaximumExtended]="2"
 >
   <lux-menu-item
     luxLabel="Menu-Item 0"
-    luxIconName="fas fa-address-book"
+    luxIconName="lux-phone-book"
     (luxClicked)="log('Item 0 click')"
   ></lux-menu-item>
   <lux-menu-item
     luxLabel="Menu-Item 1"
-    luxIconName="fas fa-address-card"
+    luxIconName="lux-card"
     (luxClicked)="log('Item 1 click')"
   ></lux-menu-item>
   <lux-menu-item
     luxLabel="Menu-Item 2"
-    luxIconName="fas fa-id-card"
+    luxIconName="lux-mail-sign-at"
     (luxClicked)="log('Item 2 click')"
   ></lux-menu-item>
 </lux-menu>
@@ -165,24 +168,24 @@ Html
 
 ```html
 <lux-menu
-  luxIconName="menu"
+  luxIconName="lux-interface-setting-menu-1"
   [luxDisplayExtended]="true"
   [luxDisplayMenuLeft]="false"
   [luxMaximumExtended]="2"
 >
   <lux-menu-item
     luxLabel="Menu-Item 0"
-    luxIconName="fas fa-address-book"
+    luxIconName="lux-phone-book"
     (luxClicked)="log('Item 0 click')"
   ></lux-menu-item>
   <lux-menu-item
     luxLabel="Menu-Item 1"
-    luxIconName="fas fa-address-card"
+    luxIconName="lux-card"
     (luxClicked)="log('Item 1 click')"
   ></lux-menu-item>
   <lux-menu-item
     luxLabel="Menu-Item 2"
-    luxIconName="fas fa-id-card"
+    luxIconName="lux-mail-sign-at"
     (luxClicked)="log('Item 2 click')"
   ></lux-menu-item>
 </lux-menu>

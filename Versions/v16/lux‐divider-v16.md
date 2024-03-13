@@ -44,7 +44,7 @@ Html
 
 ### 2. Vertical Divider
 
-![Beispielbild 01](lux‐divider-v16-img-01.png)
+![Beispielbild 02](lux‐divider-v16-img-02.png)
 
 Html
 

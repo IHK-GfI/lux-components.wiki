@@ -86,17 +86,20 @@ Html
 
 ```html
 <lux-tabs>
-  <lux-tab luxTitle="Informationen" luxIconName="fas fa-info">
+  <lux-tab luxTitle="Informationen" luxIconName="lux-info">
     <ng-template>
       <h2>Hier finden Sie alle Informationen</h2>
     </ng-template>
   </lux-tab>
-  <lux-tab luxTitle="Lesezeichen" luxIconName="fas fa-bookmark">
+  <lux-tab luxTitle="Lesezeichen" luxIconName="lux-interface-bookmark">
     <ng-template>
       <p>Lesezeichen hier</p>
     </ng-template>
   </lux-tab>
-  <lux-tab luxTitle="Einstellungen" luxIconName="fas fa-toolbox">
+  <lux-tab
+    luxTitle="Einstellungen"
+    luxIconName="lux-interface-setting-tool-box"
+  >
     <ng-template>
       <p>Einstellungen hier</p>
     </ng-template>
@@ -114,7 +117,7 @@ Html
 <lux-tabs>
   <lux-tab
     luxTitle="Informationen"
-    luxIconName="fas fa-info"
+    luxIconName="lux-info"
     [luxCounter]="10"
     [luxCounterCap]="20"
   >
@@ -124,7 +127,7 @@ Html
   </lux-tab>
   <lux-tab
     luxTitle="Lesezeichen"
-    luxIconName="fas fa-bookmark"
+    luxIconName="lux-interface-bookmark"
     [luxCounter]="20"
     [luxCounterCap]="10"
   >
@@ -134,7 +137,7 @@ Html
   </lux-tab>
   <lux-tab
     luxTitle="Einstellungen"
-    luxIconName="fas fa-toolbox"
+    luxIconName="lux-interface-setting-tool-box"
     [luxCounter]="5"
     [luxShowNotification]="true"
   >
@@ -153,18 +156,14 @@ Html
 
 ```html
 <lux-tabs luxIconSize="4x">
-  <lux-tab
-    luxTitle="Informationen"
-    luxIconName="fas fa-info"
-    [luxDisabled]="true"
-  >
+  <lux-tab luxTitle="Informationen" luxIconName="lux-info" [luxDisabled]="true">
     <ng-template>
       <h2>Hier finden Sie alle Informationen</h2>
     </ng-template>
   </lux-tab>
   <lux-tab
     luxTitle="Lesezeichen"
-    luxIconName="fas fa-bookmark"
+    luxIconName="lux-interface-bookmark"
     [luxDisabled]="true"
   >
     <ng-template>
@@ -173,7 +172,7 @@ Html
   </lux-tab>
   <lux-tab
     luxTitle="Einstellungen"
-    luxIconName="fas fa-toolbox"
+    luxIconName="lux-interface-setting-tool-box"
     [luxDisabled]="true"
   >
     <ng-template>
@@ -193,13 +192,16 @@ Html - Tabs
 <lux-tabs>
   <custom-tab></custom-tab>
 
-  <lux-tab luxTitle="Lesezeichen" luxIconName="fas fa-bookmark">
+  <lux-tab luxTitle="Lesezeichen" luxIconName="lux-interface-bookmark">
     <ng-template>
       <p>Lesezeichen</p>
     </ng-template>
   </lux-tab>
 
-  <lux-tab luxTitle="Einstellungen" luxIconName="fas fa-toolbox">
+  <lux-tab
+    luxTitle="Einstellungen"
+    luxIconName="lux-interface-setting-tool-box"
+  >
     <ng-template>
       <p>Einstellungen</p>
     </ng-template>
@@ -259,7 +261,7 @@ export class CustomTabComponent
 
   ngOnInit() {
     this.luxTitle = "Custom Tab";
-    this.luxIconName = "fas fa-user";
+    this.luxIconName = "lux-interface-user-single";
   }
 
   ngAfterViewInit() {

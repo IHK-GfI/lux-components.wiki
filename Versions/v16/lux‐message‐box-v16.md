@@ -111,9 +111,9 @@ Ts
 
 ```typescript
 messages: ILuxMessage[] = [
-  {text: 'Message #1', iconName: 'fas fa-lightbulb', color: 'green'},
-  {text: 'Message #2', iconName: 'fas fa-bell', color: 'blue'},
-  {text: 'Message #3', iconName: 'fas fa-folder-open', color: 'orange'},
+  {text: 'Message #1', iconName: 'lux-interface-lighting-light-bulb', color: 'green'},
+  {text: 'Message #2', iconName: 'lux-interface-alert-alarm-bell-2', color: 'blue'},
+  {text: 'Message #3', iconName: 'lux-folder-open', color: 'orange'},
 ];
 
 

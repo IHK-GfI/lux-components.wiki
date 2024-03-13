@@ -52,8 +52,8 @@ Html
 Html
 
 ```html
-<div class="checkbox-grid">
-  <h2>Beispiel für die Verwendung von css-Grid</h2>
+<h2>Beispiel für die Verwendung von css-Grid</h2>
+<div class="lux-grid lux-grid-cols-3 lt-md:lux-grid-cols-1 lux-gap-4">
   <lux-checkbox-container-ac luxLabel="Stufe">
     <lux-checkbox-ac luxLabel="Stufe 1"></lux-checkbox-ac>
     <lux-checkbox-ac luxLabel="Stufe 2"></lux-checkbox-ac>
@@ -71,26 +71,10 @@ Html
     <lux-checkbox-ac luxLabel="Kommentiert"></lux-checkbox-ac>
     <lux-checkbox-ac luxLabel="Ungültig erklärt"></lux-checkbox-ac>
   </lux-checkbox-container-ac>
-  <p>
-    Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla illum
-    temporibus maxime quam repellat sunt delectus, excepturi maiores, saepe
-    consequatur modi tempore sit!
-  </p>
 </div>
-```
-
-Scss
-
-```scss
-.checkbox-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  column-gap: 0.5em;
-  row-gap: 2em;
-
-  :first-child,
-  :last-child {
-    grid-column: span 3;
-  }
-}
+<p>
+  Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla illum
+  temporibus maxime quam repellat sunt delectus, excepturi maiores, saepe
+  consequatur modi tempore sit!
+</p>
 ```

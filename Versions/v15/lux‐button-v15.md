@@ -10,11 +10,11 @@
   - [Styleguide](#styleguide)
   - [Beispiele](#beispiele)
     - [1. Normale Buttons](#1-normale-buttons)
-    - [2. Raised Buttons](#2-raised-buttons)
+    - [2. Flat Buttons](#2-flat-buttons)
     - [3. Buttons mit Icons](#3-buttons-mit-icons)
     - [4. Runde Buttons](#4-runde-buttons)
     - [5. Stroked-Buttons](#5-stroked-buttons)
-    - [6. Rounded+Stroked-Buttons](#6-roundedstroked-buttons)
+    - [6. Rounded und Stroked-Buttons](#6-rounded-und-stroked-buttons)
   - [Zusatzinformationen](#zusatzinformationen)
     - [Konfigurationsoptionen](#konfigurationsoptionen)
 
@@ -36,7 +36,7 @@
 | luxColor              | LuxThemePalette                 | Diese Property definiert die Farben der Component.                                                                                                                                                        |
 | luxRaised             | boolean                         | Gibt an, ob der Button hervorgehoben wird.                                                                                                                                                                |
 | luxStroked            | boolean                         | Gibt an, ob der Button eine Outline erhält.                                                                                                                                                               |
-| luxIconName           | string                          | Name des Font-Awesome oder Material Icons.                                                                                                                                                                |
+| luxIconName           | string                          | Ein LUX-Iconname.                                                                                                                                                                                         |
 | luxIconShowRight      | boolean                         | Gibt an, ob das Icon rechts angezeigt wird.                                                                                                                                                               |
 | luxTagId              | string                          | [LUX-Tag-Id](luxTagId-v15#direkte-konfiguration) für die automatischen Tests.                                                                                                                             |
 | luxDisabled           | boolean                         | Gibt an, ob das Element deaktiviert ist.                                                                                                                                                                  |
@@ -84,31 +84,27 @@ Html
 
 ```html
 <lux-button
-  [luxRaised]="false"
   luxLabel="Lorem ohne"
   (luxClicked)="onClick('Lorem ohne')"
 ></lux-button>
 <lux-button
-  [luxRaised]="false"
   luxLabel="Lorem primary"
   (luxClicked)="onClick('Lorem primary')"
   luxColor="primary"
 ></lux-button>
 <lux-button
-  [luxRaised]="false"
   luxLabel="Lorem warn"
   (luxClicked)="onClick('Lorem warn')"
   luxColor="warn"
 ></lux-button>
 <lux-button
-  [luxRaised]="false"
   luxLabel="Lorem accent"
   (luxClicked)="onClick('Lorem accent')"
   luxColor="accent"
 ></lux-button>
 ```
 
-### 2. Raised Buttons
+### 2. Flat Buttons
 
 ![Beispielbild 02](lux‐button-v15-img-02.png)
 
@@ -125,24 +121,24 @@ Html
 ```html
 <div fxLayout="row" fxLayoutGap="10px">
   <lux-button
-    [luxRaised]="true"
+    [luxFlat]="true"
     luxLabel="Lorem ohne"
     (luxClicked)="onClick('Lorem ohne')"
   ></lux-button>
   <lux-button
-    [luxRaised]="true"
+    [luxFlat]="true"
     luxLabel="Lorem primary"
     (luxClicked)="onClick('Lorem primary')"
     luxColor="primary"
   ></lux-button>
   <lux-button
-    [luxRaised]="true"
+    [luxFlat]="true"
     luxLabel="Lorem warn"
     (luxClicked)="onClick('Lorem warn')"
     luxColor="warn"
   ></lux-button>
   <lux-button
-    [luxRaised]="true"
+    [luxFlat]="true"
     luxLabel="Lorem accent"
     (luxClicked)="onClick('Lorem accent')"
     luxColor="accent"
@@ -168,27 +164,27 @@ Html
 <div fxLayout="row" fxLayoutGap="10px">
   <lux-button
     luxIconName="lux-save"
-    [luxRaised]="true"
+    [luxFlat]="true"
     luxLabel="Lorem ohne"
     (luxClicked)="onClick('Lorem ohne')"
   ></lux-button>
   <lux-button
     luxIconName="lux-save"
-    [luxRaised]="true"
+    [luxFlat]="true"
     luxLabel="Lorem primary"
     luxColor="primary"
     (luxClicked)="onClick('Lorem primary')"
   ></lux-button>
   <lux-button
     luxIconName="lux-save"
-    [luxRaised]="true"
+    [luxFlat]="true"
     luxLabel="Lorem warn"
     luxColor="warn"
     (luxClicked)="onClick('Lorem warn')"
   ></lux-button>
   <lux-button
     luxIconName="lux-save"
-    [luxRaised]="true"
+    [luxFlat]="true"
     luxLabel="Lorem accent"
     luxColor="accent"
     (luxClicked)="onClick('Lorem accent')"
@@ -284,7 +280,7 @@ Html
 </div>
 ```
 
-### 6. Rounded+Stroked-Buttons
+### 6. Rounded und Stroked-Buttons
 
 ![Beispielbild 06](lux‐button-v15-img-06.png)
 

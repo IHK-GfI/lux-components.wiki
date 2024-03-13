@@ -131,6 +131,7 @@ Dieses Interface enthält die möglichen Einstellungen für die Action-Buttons d
 ### 1. Simple
 
 ![Beispielbild 01-01](lux‐file‐list-v16-img-01-01.png)
+
 ![Beispielbild 01-02](lux‐file‐list-v16-img-01-02.png)
 
 Ts
@@ -171,7 +172,7 @@ Html
 ```html
 <lux-file-list
   luxLabel="Ihre Dateien"
-  luxHint="Klicken Sie auf den 'Upload'-Button oder ziehen Sie die Datei mit Drag-and-Drop auf die Fläche."
+  luxHint="Klicken Sie auf den 'Upload'-Button oder nutzen Drag-and-Drop"
   [luxSelected]="selected"
   (luxSelectedChange)="onSelectedFilesChange($event)"
 >
@@ -219,7 +220,7 @@ Html
 <div [formGroup]="form">
   <lux-file-list
     luxLabel="Ihre Dateien"
-    luxHint="Klicken Sie auf den 'Upload'-Button oder ziehen Sie die Datei mit Drag-and-Drop auf die Fläche."
+    luxHint="Klicken Sie auf den 'Upload'-Button oder nutzen Drag-and-Drop"
     luxControlBinding="file"
   >
   </lux-file-list>
@@ -228,14 +229,14 @@ Html
 
 ### 3. Mit Upload-URL
 
-![Beispielbild 03](lux‐file‐list-v16-img-03.gif)
+![Beispielbild 03](lux‐file‐list-v16-img-03.png)
 
 Html
 
 ```html
 <lux-file-list
   luxLabel="Ihre Dateien"
-  luxHint="Klicken Sie auf den 'Upload'-Button oder ziehen Sie die Datei mit Drag-and-Drop auf die Fläche."
+  luxHint="Klicken Sie auf den 'Upload'-Button oder nutzen Drag-and-Drop"
   luxUploadUrl="https://fachbackend/fb/upload-data/"
 >
 </lux-file-list>
@@ -254,7 +255,7 @@ selected: ILuxFileObject[] | null = null;
 viewActionConfig: ILuxFileActionConfig = {
   disabled: false,
   hidden: false,
-  iconName: 'fas fa-eye',
+  iconName: 'lux-interface-edit-view',
   label: 'Anzeigen'
 };
 
@@ -300,7 +301,7 @@ Html
 ```html
 <lux-file-list
   luxLabel="Ihre Dateien"
-  luxHint="Klicken Sie auf den 'Upload'-Button oder ziehen Sie die Datei mit Drag-and-Drop auf die Fläche."
+  luxHint="Klicken Sie auf den 'Upload'-Button oder nutzen Drag-and-Drop"
   [luxViewActionConfig]="viewActionConfig"
   [luxSelected]="selected"
   #exampleFileList
@@ -314,7 +315,7 @@ Empty' : 'Empty' }}
 
 ### 5. Mit Download
 
-![Beispielbild 05](lux‐file‐list-v16-img-05.gif)
+![Beispielbild 05](lux‐file‐list-v16-img-05.png)
 
 Ts
 
@@ -324,7 +325,7 @@ selected: ILuxFileObject[] | null = null;
 downloadActionConfig: ILuxFileActionConfig = {
   disabled: false,
   hidden: false,
-  iconName: 'fas fa-download',
+  iconName: 'lux-file-download',
   label: 'Download'
 };
 
@@ -356,7 +357,7 @@ Html
 ```html
 <lux-file-list
   luxLabel="Bitte Laden Sie eine Datei hoch"
-  luxHint="Klicken Sie auf den 'Upload'-Button oder ziehen Sie die Datei mit Drag-and-Drop auf die Fläche."
+  luxHint="Klicken Sie auf den 'Upload'-Button oder nutzen Drag-and-Drop"
   [luxDownloadActionConfig]="downloadActionConfig"
   [luxSelected]="selected"
 >
@@ -365,15 +366,14 @@ Html
 
 ### 6. Mit Dateieinschränkungen
 
-![Beispielbild 06-01](lux‐file‐list-v16-img-06-01.gif)
-![Beispielbild 06-02](lux‐file‐list-v16-img-06-02.gif)
+![Beispielbild 06-01](lux‐file‐list-v16-img-06.gif)
 
 Html
 
 ```html
 <lux-file-list
   luxLabel="Bitte Laden Sie eine Datei hoch"
-  luxHint="Klicken Sie auf den 'Upload'-Button oder ziehen Sie die Datei mit Drag-and-Drop auf die Fläche."
+  luxHint="Klicken Sie auf den 'Upload'-Button oder nutzen Drag-and-Drop"
   luxAccept=".pdf, .xlsx"
   [luxMaxSizeMB]="5"
   luxCapture="user"

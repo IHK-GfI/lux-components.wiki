@@ -191,7 +191,7 @@ export class ExampleComponent implements OnInit, OnDestroy {
     const snackbarDuration = 5000;
 
     this.snackbar.open(snackbarDuration, {
-      iconName: "fas fa-info",
+      iconName: "lux-info",
       iconSize: "2x",
       iconColor: "green",
       text: "Stepper erfolgreich abgeschlossen!",
@@ -287,16 +287,16 @@ Html: ExampleComponent
         euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.
       </p>
       <div class="lux-flex lux-gap-4">
-        <lux-input
+        <lux-input-ac
           luxLabel="Vorname"
           luxName="given-name"
           luxControlBinding="givenName"
-        ></lux-input>
-        <lux-input
+        ></lux-input-ac>
+        <lux-input-ac
           luxLabel="Nachname"
           luxName="family-name"
           luxControlBinding="familyName"
-        ></lux-input>
+        ></lux-input-ac>
       </div>
     </lux-stepper-large-step>
 
@@ -327,10 +327,10 @@ Html: ExampleComponent
         dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh
         euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.
       </p>
-      <lux-toggle
+      <lux-toggle-ac
         luxLabel="Hier mit stimme ich den Bedingungen zu"
         luxControlBinding="consent"
-      ></lux-toggle>
+      ></lux-toggle-ac>
     </lux-stepper-large-step>
     <lux-stepper-large-step luxTitle="Zusammenfassung" [luxCompleted]="true">
       <h2>Zusammenfassung</h2>
@@ -350,24 +350,6 @@ Html: ExampleComponent
     </lux-stepper-large-step>
   </lux-stepper-large>
 </div>
-```
-
-Scss: ExampleComponent
-
-```scss
-.app-stepper-large-container {
-  margin: 10px;
-  overflow: hidden;
-  height: calc(100% - 20px);
-  box-shadow:
-    0px 2px 1px -1px rgba(0, 0, 0, 0.2),
-    0px 1px 1px 0px rgba(0, 0, 0, 0.14),
-    0px 1px 3px 0px rgba(0, 0, 0, 0.6);
-}
-
-lux-stepper-large {
-  background-color: var(--lux-theme-app-data-bg);
-}
 ```
 
 TS: ExampleDataService
@@ -411,7 +393,7 @@ export class ExampleStepComponent
   messages: ILuxMessage[] = [
     {
       text: "Beim ersten Klick auf den Weiter-Button wird in dieser Demo ein Veto simuliert.",
-      iconName: "fas fa-exclamation-circle",
+      iconName: "lux-exclamation-mark",
       color: "red",
     },
   ];
@@ -512,24 +494,24 @@ Html: ExampleStepComponent
       sit amet.
     </p>
     <div class="lux-flex lux-gap-4">
-      <lux-input
+      <lux-input-ac
         luxLabel="Straße"
         luxName="street"
         luxControlBinding="street"
-      ></lux-input>
-      <lux-input
+      ></lux-input-ac>
+      <lux-input-ac
         luxLabel="Nummer"
         luxName="streetnumber"
         luxControlBinding="number"
-      ></lux-input>
+      ></lux-input-ac>
       <div></div>
     </div>
     <div class="lux-flex lux-gap-4">
-      <lux-input
+      <lux-input-ac
         luxLabel="Stadt"
         luxName="city"
         luxControlBinding="city"
-      ></lux-input>
+      ></lux-input-ac>
       <div></div>
       <div></div>
     </div>

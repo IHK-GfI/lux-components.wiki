@@ -23,7 +23,7 @@
 | Name     | Beschreibung  |
 | -------- | ------------- |
 | import   | LuxFormModule |
-| selector | lux-select    |
+| selector | lux-select-ac |
 
 ### @Input
 
@@ -82,7 +82,7 @@ selected: string = this.options[1];
 Html
 
 ```html
-<lux-select [luxOptions]="options" [luxSelected]="selected"></lux-select>
+<lux-select-ac [luxOptions]="options" [luxSelected]="selected"></lux-select-ac>
 ```
 
 #### Object-Array
@@ -100,11 +100,11 @@ selected: { label: string, value: string } = this.options[1];
 Html
 
 ```html
-<lux-select
+<lux-select-ac
   [luxOptions]="options"
   [luxSelected]="selected"
   luxOptionLabelProp="label"
-></lux-select>
+></lux-select-ac>
 ```
 
 #### Mit ng-template
@@ -122,9 +122,9 @@ selected: { label: string, value: string } = this.options[1];
 Html
 
 ```html
-<lux-select [luxOptions]="options" [luxSelected]="selected">
+<lux-select-ac [luxOptions]="options" [luxSelected]="selected">
   <ng-template let-option> {{ option.label }} </ng-template>
-</lux-select>
+</lux-select-ac>
 ```
 
 #### Mit Multiselect
@@ -144,13 +144,13 @@ selected: { label: string, value: string }[] = [this.options[0], this.options[1]
 Html
 
 ```html
-<lux-select
+<lux-select-ac
   [luxOptions]="options"
   [luxSelected]="selected"
   [luxMultiple]="true"
 >
   <ng-template let-option> {{ option.label }} </ng-template>
-</lux-select>
+</lux-select-ac>
 ```
 
 ### 2. Mit Formular
@@ -178,9 +178,9 @@ Html
 
 ```html
 <form [formGroup]="myGroup">
-  <lux-select [luxOptions]="options" luxControlBinding="select">
+  <lux-select-ac [luxOptions]="options" luxControlBinding="select">
     <ng-template let-option> {{ option.label }} </ng-template>
-  </lux-select>
+  </lux-select-ac>
 </form>
 ```
 
@@ -206,11 +206,11 @@ pickFn(o: { label: string, value: string }) {
 Html
 
 ```html
-<lux-select
+<lux-select-ac
   [luxOptions]="options"
   [(luxSelected)]="selected"
   [luxPickValue]="pickFn"
 >
   <ng-template let-option> {{ option.label }} </ng-template>
-</lux-select>
+</lux-select-ac>
 ```

@@ -171,7 +171,7 @@ Html
 ```html
 <lux-file-list
   luxLabel="Ihre Dateien"
-  luxHint="Klicken Sie auf den 'Upload'-Button oder ziehen Sie die Datei mit Drag-and-Drop auf die Fläche."
+  luxHint="Klicken Sie auf den 'Upload'-Button oder nutzen Drag-and-Drop"
   [luxSelected]="selected"
   (luxSelectedChange)="onSelectedFilesChange($event)"
 >
@@ -219,7 +219,7 @@ Html
 <div [formGroup]="form">
   <lux-file-list
     luxLabel="Ihre Dateien"
-    luxHint="Klicken Sie auf den 'Upload'-Button oder ziehen Sie die Datei mit Drag-and-Drop auf die Fläche."
+    luxHint="Klicken Sie auf den 'Upload'-Button oder nutzen Drag-and-Drop"
     luxControlBinding="file"
   >
   </lux-file-list>
@@ -235,7 +235,7 @@ Html
 ```html
 <lux-file-list
   luxLabel="Ihre Dateien"
-  luxHint="Klicken Sie auf den 'Upload'-Button oder ziehen Sie die Datei mit Drag-and-Drop auf die Fläche."
+  luxHint="Klicken Sie auf den 'Upload'-Button oder nutzen Drag-and-Drop"
   luxUploadUrl="https://fachbackend/fb/upload-data/"
 >
 </lux-file-list>
@@ -301,7 +301,7 @@ Html
 <div fxLayout="column" fxFlex="1024px" style="margin: 20px">
   <lux-file-list
     luxLabel="Ihre Dateien"
-    luxHint="Klicken Sie auf den 'Upload'-Button oder ziehen Sie die Datei mit Drag-and-Drop auf die Fläche."
+    luxHint="Klicken Sie auf den 'Upload'-Button oder nutzen Drag-and-Drop"
     [luxViewActionConfig]="viewActionConfig"
     [luxSelected]="selected"
     #exampleFileList
@@ -357,7 +357,7 @@ Html
 ```html
 <lux-file-list
   luxLabel="Bitte Laden Sie eine Datei hoch"
-  luxHint="Klicken Sie auf den 'Upload'-Button oder ziehen Sie die Datei mit Drag-and-Drop auf die Fläche."
+  luxHint="Klicken Sie auf den 'Upload'-Button oder nutzen Drag-and-Drop"
   [luxDownloadActionConfig]="downloadActionConfig"
   [luxSelected]="selected"
 >
@@ -374,7 +374,7 @@ Html
 ```html
 <lux-file-list
   luxLabel="Bitte Laden Sie eine Datei hoch"
-  luxHint="Klicken Sie auf den 'Upload'-Button oder ziehen Sie die Datei mit Drag-and-Drop auf die Fläche."
+  luxHint="Klicken Sie auf den 'Upload'-Button oder nutzen Drag-and-Drop"
   luxAccept=".pdf, .xlsx"
   [luxMaxSizeMB]="5"
   luxCapture="user"

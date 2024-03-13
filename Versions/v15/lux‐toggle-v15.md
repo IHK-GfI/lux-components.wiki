@@ -19,7 +19,7 @@
 | Name     | Beschreibung  |
 | -------- | ------------- |
 | import   | LuxFormModule |
-| selector | lux-toggle    |
+| selector | lux-toggle-ac |
 
 ### @Input
 
@@ -73,11 +73,11 @@ onCheckedChange($event: boolean) {
 Html
 
 ```html
-<lux-toggle
+<lux-toggle-ac
   luxLabel="Hungrig"
   [luxChecked]="checked"
   (luxCheckedChange)="onCheckedChange($event)"
-></lux-toggle>
+></lux-toggle-ac>
 ```
 
 ### 2. Mit Two-Way-Binding
@@ -93,7 +93,7 @@ checked: boolean = true;
 Html
 
 ```html
-<lux-toggle luxLabel="Hungrig" [(luxChecked)]="checked"></lux-toggle>
+<lux-toggle-ac luxLabel="Hungrig" [(luxChecked)]="checked"></lux-toggle-ac>
 ```
 
 ### 3. Mit Formular
@@ -115,6 +115,6 @@ Html
 
 ```html
 <form [formGroup]="myGroup">
-  <lux-toggle luxLabel="Hungrig" luxControlBinding="hungry"></lux-toggle>
+  <lux-toggle-ac luxLabel="Hungrig" luxControlBinding="hungry"></lux-toggle-ac>
 </form>
 ```

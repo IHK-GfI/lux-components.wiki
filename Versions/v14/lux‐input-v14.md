@@ -93,7 +93,7 @@ Html
 ```html
 <lux-input luxLabel="Vorname">
   <lux-input-prefix
-    ><lux-icon [luxIconName]="'fas fa-cogs'"></lux-icon
+    ><lux-icon [luxIconName]="'lux-cogs'"></lux-icon
   ></lux-input-prefix>
   <lux-input-suffix
     ><lux-icon [luxIconName]="'fas fa-user'"></lux-icon

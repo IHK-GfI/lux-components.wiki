@@ -122,8 +122,6 @@ Ts
 ```typescript
 export class FileUploadExampleComponent {
   selectedFiles: ILuxFileObject[] | null = [];
-
-  constructor() {}
 }
 ```
 

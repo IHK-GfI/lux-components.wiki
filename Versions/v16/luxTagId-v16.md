@@ -22,7 +22,7 @@ Html
 ```html
 <lux-card luxTitle="Person">
   <lux-card-content>
-    <lux-input luxLabel="Vorname">... </lux-input>
+    <lux-input-ac luxLabel="Vorname">... </lux-input-ac>
   </lux-card-content>
 </lux-card>
 ```
@@ -32,9 +32,9 @@ HTML-Ausgabe nach dem Ausführen der Direktive `LuxTagIdDirective`:
 ```html
 <lux-card luxTitle="Person" data-luxtagid="lux-card#person">
   <lux-card-content>
-    <lux-input luxLabel="Vorname" data-luxtagid="lux-card#person.vorname"
+    <lux-input-ac luxLabel="Vorname" data-luxtagid="lux-card#person.vorname"
       >...
-    </lux-input>
+    </lux-input-ac>
   </lux-card-content>
 </lux-card>
 ```
@@ -46,7 +46,7 @@ Html
 ```html
 <lux-card luxTitle="Person">
   <lux-card-content>
-    <lux-input luxLabel="Vorname" luxTagId="firstname">... </lux-input>
+    <lux-input-ac luxLabel="Vorname" luxTagId="firstname">... </lux-input-ac>
   </lux-card-content>
 </lux-card>
 ```
@@ -56,9 +56,8 @@ HTML-Ausgabe nach dem Ausführen der Direktive `LuxTagIdDirective`:
 ```html
 <lux-card luxTitle="Person" data-luxtagid="lux-card#person">
   <lux-card-content>
-    <lux-input luxLabel="Vorname" data-luxtagid="lux-card#person.firstname"
-      >...
-    </lux-input>
+    <lux-input-ac luxLabel="Vorname" data-luxtagid="lux-card#person.firstname">
+    </lux-input-ac>
   </lux-card-content>
 </lux-card>
 ```

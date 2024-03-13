@@ -60,7 +60,7 @@ Html
 >
   <lux-list-item [luxTitle]="item" *ngFor="let item of list">
     <lux-list-item-icon>
-      <lux-icon luxIconName="fas fa-laptop-code"></lux-icon>
+      <lux-icon luxIconName="lux-programming-module-puzzle"></lux-icon>
     </lux-list-item-icon>
     <lux-list-item-content> Ich bin das {{ item }}. </lux-list-item-content>
   </lux-list-item>
@@ -98,6 +98,8 @@ Html
   [luxImmediateCallback]="false"
   (luxScrolled)="onScroll()"
 >
-  <div style="min-height: 250px;" *ngFor="let item of list">{{ item }}</div>
+  <div style="min-height: 100px; min-width: 400px" *ngFor="let item of list">
+    {{ item }}
+  </div>
 </div>
 ```

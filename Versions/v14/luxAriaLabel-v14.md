@@ -33,7 +33,7 @@ Html
 
 ```html
 <lux-button
-  luxIconName="fas fa-times"
+  luxIconName="lux-interface-delete-1"
   luxAriaLabel="Nachricht schließen"
 ></lux-button>
 ```

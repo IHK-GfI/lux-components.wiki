@@ -77,7 +77,6 @@ Html
 
 ```html
 <lux-card luxTitle="HTML">
-  <lux-icon luxIconName="fab fa-html5"></lux-icon>
   <lux-card-content>
     <lux-html [luxData]="htmlData"></lux-html>
   </lux-card-content>

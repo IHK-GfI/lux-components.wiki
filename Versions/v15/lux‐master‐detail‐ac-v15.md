@@ -35,10 +35,10 @@ Erhält die Masterliste den Focus (mit dem "Tab"-Key) wird jetzt direkt das sele
 
 ### Allgemein
 
-| Name     | Beschreibung      |
-| -------- | ----------------- |
-| import   | LuxLayoutModule   |
-| selector | lux-master-detail |
+| Name     | Beschreibung         |
+| -------- | -------------------- |
+| import   | LuxLayoutModule      |
+| selector | lux-master-detail-ac |
 
 ### @Input
 
@@ -204,10 +204,10 @@ Html
   (luxSelectedDetailChange)="loadData($event)"
   (luxScrolled)="loadFurtherEntries()"
 >
-  <lux-master-header-ac-content>
+  <lux-master-header-content-ac>
     <!-- empfohlen ist eine Überschrift einzusetzen, es kann jedoch mit einem Leeren Master-Header auch eine Box erzeugt werden, an der der Toggle-Button für die Masterlist platziert wird -->
     <h2>Master Header</h2>
-  </lux-master-header-ac-content>
+  </lux-master-header-content-ac>
 
   <lux-master-list-ac luxTitleProp="title" luxSubTitleProp="subtitle">
     <!-- Zugriff auf jedes einzelne Master-Element ueber "master" -->

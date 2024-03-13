@@ -146,7 +146,10 @@ Ts
     onClick: this.onCancelTask.bind(this)
   });
 
-  constructor(private buttonService: LuxAppFooterButtonService, private linkService: LuxAppFooterLinkService) {}
+  constructor(private buttonService: LuxAppFooterButtonService, private router: Router, private linkService: LuxAppFooterLinkService, private themeService: LuxThemeService) {
+    themeService.loadTheme();
+    router.initialNavigation();
+  }
 
   ngOnInit(): void {
     this.linkService.linkInfos = [

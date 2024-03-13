@@ -191,7 +191,7 @@ export class ExampleComponent implements OnInit, OnDestroy {
     const snackbarDuration = 5000;
 
     this.snackbar.open(snackbarDuration, {
-      iconName: "fas fa-info",
+      iconName: "lux-info",
       iconSize: "2x",
       iconColor: "green",
       text: "Stepper erfolgreich abgeschlossen!",
@@ -287,18 +287,18 @@ Html: ExampleComponent
         euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.
       </p>
       <lux-layout-form-row>
-        <lux-input
+        <lux-input-ac
           luxLabel="Vorname"
           luxName="given-name"
           luxControlBinding="givenName"
           *luxLayoutRowItem="{}"
-        ></lux-input>
-        <lux-input
+        ></lux-input-ac>
+        <lux-input-ac
           luxLabel="Nachname"
           luxName="family-name"
           luxControlBinding="familyName"
           *luxLayoutRowItem="{}"
-        ></lux-input>
+        ></lux-input-ac>
       </lux-layout-form-row>
     </lux-stepper-large-step>
 
@@ -329,10 +329,10 @@ Html: ExampleComponent
         dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh
         euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.
       </p>
-      <lux-toggle
+      <lux-toggle-ac
         luxLabel="Hier mit stimme ich den Bedingungen zu"
         luxControlBinding="consent"
-      ></lux-toggle>
+      ></lux-toggle-ac>
     </lux-stepper-large-step>
     <lux-stepper-large-step luxTitle="Zusammenfassung" [luxCompleted]="true">
       <h2>Zusammenfassung</h2>
@@ -413,7 +413,7 @@ export class ExampleStepComponent
   messages: ILuxMessage[] = [
     {
       text: "Beim ersten Klick auf den Weiter-Button wird in dieser Demo ein Veto simuliert.",
-      iconName: "fas fa-exclamation-circle",
+      iconName: "lux-exclamation-mark",
       color: "red",
     },
   ];
@@ -514,27 +514,27 @@ Html: ExampleStepComponent
       sit amet.
     </p>
     <lux-layout-form-row>
-      <lux-input
+      <lux-input-ac
         luxLabel="Straße"
         luxName="street"
         luxControlBinding="street"
         *luxLayoutRowItem="{}"
-      ></lux-input>
-      <lux-input
+      ></lux-input-ac>
+      <lux-input-ac
         luxLabel="Nummer"
         luxName="streetnumber"
         luxControlBinding="number"
         *luxLayoutRowItem="{}"
-      ></lux-input>
+      ></lux-input-ac>
       <div *luxLayoutRowItem="{ empty: true }"></div>
     </lux-layout-form-row>
     <lux-layout-form-row>
-      <lux-input
+      <lux-input-ac
         luxLabel="Stadt"
         luxName="city"
         luxControlBinding="city"
         *luxLayoutRowItem="{}"
-      ></lux-input>
+      ></lux-input-ac>
       <div *luxLayoutRowItem="{ empty: true }"></div>
       <div *luxLayoutRowItem="{ empty: true }"></div>
     </lux-layout-form-row>

@@ -83,6 +83,7 @@ Html
 <lux-http-error></lux-http-error>
 <lux-button
   luxLabel="Fehler anzeigen"
+  [luxStroked]="true"
   (luxClicked)="onShowError()"
 ></lux-button>
 ```

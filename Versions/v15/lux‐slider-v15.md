@@ -19,7 +19,7 @@
 | Name     | Beschreibung  |
 | -------- | ------------- |
 | import   | LuxFormModule |
-| selector | lux-slider    |
+| selector | lux-slider-ac |
 
 ### @Input
 
@@ -74,7 +74,7 @@
 Ts
 
 ```typescript
-color: LuxSliderColor = "warn";
+color: LuxSliderAcColor = "warn";
 disabled: boolean = false;
 vertical: boolean = false;
 invert: boolean = false;
@@ -90,7 +90,7 @@ percent: number = 0;
 Html
 
 ```html
-<lux-slider
+<lux-slider-ac
   [luxColor]="color"
   [luxDisabled]="disabled"
   [luxVertical]="vertical"
@@ -104,7 +104,7 @@ Html
   (luxValuePercent)="percent = $event"
   luxTagId="slidernoform"
 >
-</lux-slider>
+</lux-slider-ac>
 ```
 
 ### 2. Mit Formular
@@ -114,7 +114,7 @@ Html
 Ts
 
 ```typescript
-color: LuxSliderColor   = 'primary';
+color: LuxSliderAcColor = 'primary';
 vertical: boolean       = false;
 invert: boolean         = false;
 showThumbLabel: boolean = true;
@@ -137,7 +137,7 @@ Html
 
 ```html
 <div [formGroup]="formGroup" *ngIf="formGroup">
-  <lux-slider
+  <lux-slider-ac
     [luxColor]="color"
     [luxVertical]="vertical"
     [luxInvert]="invert"
@@ -150,8 +150,8 @@ Html
     luxControlBinding="slider"
     luxTagId="sliderform"
   >
-  </lux-slider>
-  Formular-Value: {{formGroup.value | json}}
+  </lux-slider-ac>
+  <p>Formular-Value: {{formGroup.value | json}}</p>
 </div>
 ```
 
@@ -173,6 +173,6 @@ displayFn(value: number | null): string | number {
 Html
 
 ```html
-<lux-slider [luxMax]="10000" [luxMin]="0" [luxDisplayWith]="displayFn">
-</lux-slider>
+<lux-slider-ac [luxMax]="10000" [luxMin]="0" [luxDisplayWith]="displayFn">
+</lux-slider-ac>
 ```

@@ -22,7 +22,7 @@
 | Name     | Beschreibung  |
 | -------- | ------------- |
 | import   | LuxFormModule |
-| selector | lux-radio     |
+| selector | lux-radio-ac  |
 
 ### @Input
 
@@ -81,11 +81,11 @@ selected: string = this.options[1];
 Html
 
 ```html
-<lux-radio
+<lux-radio-ac
   [luxOptions]="options"
   [luxSelected]="selected"
   [luxOrientationVertical]="false"
-></lux-radio>
+></lux-radio-ac>
 ```
 
 #### Object-Array mit deaktivierter Option
@@ -106,12 +106,12 @@ Ts
 Html
 
 ```html
-<lux-radio
+<lux-radio-ac
   [luxOptions]="options"
   [luxSelected]="selected"
   [luxOrientationVertical]="false"
   luxOptionLabelProp="label"
-></lux-radio>
+></lux-radio-ac>
 ```
 
 #### Mit ng-template
@@ -129,13 +129,13 @@ selected: { label: string, value: string } = this.options[1];
 Html
 
 ```html
-<lux-radio
+<lux-radio-ac
   [luxOptions]="options"
   [luxSelected]="selected"
   [luxOrientationVertical]="false"
 >
   <ng-template let-option> {{ option.label }} </ng-template>
-</lux-radio>
+</lux-radio-ac>
 ```
 
 ### 2. Mit Formular
@@ -163,9 +163,9 @@ Html
 
 ```html
 <form [formGroup]="myGroup">
-  <lux-radio [luxOptions]="options" luxControlBinding="radio">
+  <lux-radio-ac [luxOptions]="options" luxControlBinding="radio">
     <ng-template let-option> {{ option.label }} </ng-template>
-  </lux-radio>
+  </lux-radio-ac>
 </form>
 ```
 
@@ -191,11 +191,12 @@ pickFn(o: { label: string, value: string }) {
 Html
 
 ```html
-<lux-radio
+<lux-radio-ac
   [luxOptions]="options"
   [(luxSelected)]="selected"
   [luxPickValue]="pickFn"
+  [luxOrientationVertical]="false"
 >
   <ng-template let-option> {{ option.label }} </ng-template>
-</lux-radio>
+</lux-radio-ac>
 ```

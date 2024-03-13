@@ -16,10 +16,10 @@
 
 ### Allgemein
 
-| Name     | Version | Beschreibung       |
-| -------- | ------- | ------------------ |
-| import   |         | LuxFormModule      |
-| selector | 11.3.0  | lux-datetimepicker |
+| Name     | Version | Beschreibung          |
+| -------- | ------- | --------------------- |
+| import   |         | LuxFormModule         |
+| selector | 11.3.0  | lux-datetimepicker-ac |
 
 ### @Input
 
@@ -78,15 +78,15 @@ valueAsIsoString = "2021-09-21T14:15:00.000Z";
 Html
 
 ```html
-<lux-datetimepicker
+<lux-datetimepicker-ac
   luxLabel="Datetimepicker"
   [(luxValue)]="valueAsDate"
-></lux-datetimepicker>
-<lux-datetimepicker
+></lux-datetimepicker-ac>
+<lux-datetimepicker-ac
   luxLabel="Datetimepicker"
   [(luxValue)]="valueAsIsoString"
   [luxDisabled]="true"
-></lux-datetimepicker>
+></lux-datetimepicker-ac>
 ```
 
 ### 2. Mit Formular
@@ -112,14 +112,14 @@ Html
 
 ```html
 <div [formGroup]="form">
-  <lux-datetimepicker
+  <lux-datetimepicker-ac
     luxLabel="Datetimepicker"
     luxControlBinding="valueAsDate"
-  ></lux-datetimepicker>
-  <lux-datetimepicker
+  ></lux-datetimepicker-ac>
+  <lux-datetimepicker-ac
     luxLabel="Datetimepicker"
     luxControlBinding="valueAsIsoString"
-  ></lux-datetimepicker>
+  ></lux-datetimepicker-ac>
 </div>
 ```
 
@@ -136,12 +136,12 @@ value: string = new Date().toLocaleDateString() + ", 12:45";
 Html
 
 ```html
-<lux-datetimepicker
+<lux-datetimepicker-ac
   luxLabel="Datetimepicker"
   luxMinDate="02.02.2000, 00:00"
   luxMaxDate="02.02.2050, 23:59"
   [(luxValue)]="value"
-></lux-datetimepicker>
+></lux-datetimepicker-ac>
 ```
 
 ### 4. Eigener Filter
@@ -167,8 +167,8 @@ myFilter = (d: Date | null): boolean => {
 Html
 
 ```html
-<lux-datetimepicker
+<lux-datetimepicker-ac
   luxLabel="Datetimepicker"
   [luxCustomFilter]="myFilter"
-></lux-datetimepicker>
+></lux-datetimepicker-ac>
 ```

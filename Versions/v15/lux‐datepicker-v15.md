@@ -17,10 +17,10 @@
 
 ### Allgemein
 
-| Name     | Beschreibung   |
-| -------- | -------------- |
-| import   | LuxFormModule  |
-| selector | lux-datepicker |
+| Name     | Beschreibung      |
+| -------- | ----------------- |
+| import   | LuxFormModule     |
+| selector | lux-datepicker-ac |
 
 ### @Input
 
@@ -36,7 +36,7 @@
 | luxTagId               | string                                            | [LUX-Tag-Id](luxTagId-v15#direkte-konfiguration) für die automatischen Tests.                                                                                                                                                                                                                                              |
 | luxCustomFilter        | LuxDateFilterFn                                   | Der optionale eigene Filter für den Datepicker.                                                                                                                                                                                                                                                                            |
 | luxMaxDate             | string (z.B. 01.01.2000)                          | Das maximale zulässige Datum für den Datepicker. Nimmt Date-Objects und Date-Strings (z.B. '01.01.2018') entgegen. Nimmt nur noch Strings als mögliche Werte entgegen.                                                                                                                                                     |
-| luxMinDate             | string (z.B. 01.01.2000                           | Das minimal zulässige Datum für den Datepicker. Nimmt Date-Objects und Date-Strings (z.B. '01.01.2018') entgegen. Nimmt nur noch Strings als mögliche Werte entgegen.                                                                                                                                                      |
+| luxMinDate             | string (z.B. 01.01.2000)                          | Das minimal zulässige Datum für den Datepicker. Nimmt Date-Objects und Date-Strings (z.B. '01.01.2018') entgegen. Nimmt nur noch Strings als mögliche Werte entgegen.                                                                                                                                                      |
 | luxPlaceholder         | string                                            | Text der als Platzhalter, solange kein anderer Wert eingetragen ist, dargestellt wird.                                                                                                                                                                                                                                     |
 | luxAutocomplete        | string                                            | Steuert, ob der Browser den Inhalt cachen darf.                                                                                                                                                                                                                                                                            |
 | luxRequired            | boolean                                           | Bestimmt ob die Component ein Pflichtfeld ist oder nicht.                                                                                                                                                                                                                                                                  |
@@ -81,33 +81,33 @@ value: string = new Date().toLocaleDateString();
 Html
 
 ```html
-<lux-datepicker
+<lux-datepicker-ac
   luxLabel="Datepicker"
   [luxTouchUi]="true"
   luxPlaceholder="DE"
   [(luxValue)]="value"
-></lux-datepicker>
-<lux-datepicker
+></lux-datepicker-ac>
+<lux-datepicker-ac
   luxLabel="Datepicker"
   [luxTouchUi]="true"
   luxLocale="jp-JP"
   luxPlaceholder="JP"
   [(luxValue)]="value"
-></lux-datepicker>
-<lux-datepicker
+></lux-datepicker-ac>
+<lux-datepicker-ac
   luxLabel="Datepicker"
   [luxTouchUi]="false"
   luxLocale="en-US"
   luxPlaceholder="US"
   [(luxValue)]="value"
-></lux-datepicker>
-<lux-datepicker
+></lux-datepicker-ac>
+<lux-datepicker-ac
   luxLabel="Datepicker"
   [luxDisabled]="true"
   luxLocale="en-US"
   luxPlaceholder="Disabled"
   [(luxValue)]="value"
-></lux-datepicker>
+></lux-datepicker-ac>
 ```
 
 ### 2. Mit Formular
@@ -129,8 +129,8 @@ Html
 
 ```html
 <div [formGroup]="form">
-  <lux-datepicker luxLabel="Datepicker" luxControlBinding="datepicker">
-  </lux-datepicker>
+  <lux-datepicker-ac luxLabel="Datepicker" luxControlBinding="datepicker">
+  </lux-datepicker-ac>
 </div>
 ```
 
@@ -147,12 +147,12 @@ value: string = "";
 Html
 
 ```html
-<lux-datepicker
+<lux-datepicker-ac
   luxLabel="Datepicker"
   luxMaxDate="02/02/2002"
   luxMinDate="02.02.2000"
   [(luxValue)]="value"
-></lux-datepicker>
+></lux-datepicker-ac>
 ```
 
 ### 4. Eigener Filter
@@ -178,8 +178,8 @@ myFilter = (d: Date | null): boolean => {
 Html
 
 ```html
-<lux-datepicker
+<lux-datepicker-ac
   luxLabel="Datepicker"
   [luxCustomFilter]="myFilter"
-></lux-datepicker>
+></lux-datepicker-ac>
 ```

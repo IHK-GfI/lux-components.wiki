@@ -174,7 +174,7 @@ Html
 ```html
 <lux-file-input
   luxLabel="Bitte Laden Sie eine Datei hoch"
-  luxHint="Klicken Sie auf den 'Upload'-Button oder ziehen Sie die Datei mit Drag-and-Drop auf die Fläche."
+  luxHint="Klicken Sie auf den 'Upload'-Button oder nutzen Drag-and-Drop"
   [luxSelected]="selected"
   (luxSelectedChange)="onSelectedFilesChange($event)"
 >
@@ -222,7 +222,7 @@ Html
 <div [formGroup]="form">
   <lux-file-input
     luxLabel="Bitte Laden Sie eine Datei hoch"
-    luxHint="Klicken Sie auf den 'Upload'-Button oder ziehen Sie die Datei mit Drag-and-Drop auf die Fläche."
+    luxHint="Klicken Sie auf den 'Upload'-Button oder nutzen Drag-and-Drop"
     luxControlBinding="file"
   >
   </lux-file-input>
@@ -238,7 +238,7 @@ Html
 ```html
 <lux-file-input
   luxLabel="Bitte Laden Sie eine Datei hoch"
-  luxHint="Klicken Sie auf den 'Upload'-Button oder ziehen Sie die Datei mit Drag-and-Drop auf die Fläche."
+  luxHint="Klicken Sie auf den 'Upload'-Button oder nutzen Drag-and-Drop"
   luxUploadUrl="https://fachbackend/fb/upload-data/"
 >
 </lux-file-input>
@@ -304,7 +304,7 @@ Html
 <div fxLayout="column" fxFlex="1024px" style="margin: 20px">
   <lux-file-input
     luxLabel="Bitte Laden Sie eine Datei hoch"
-    luxHint="Klicken Sie auf den 'Upload'-Button oder ziehen Sie die Datei mit Drag-and-Drop auf die Fläche."
+    luxHint="Klicken Sie auf den 'Upload'-Button oder nutzen Drag-and-Drop"
     [luxViewActionConfig]="viewActionConfig"
     [luxSelected]="selected"
     #exampleFileInput
@@ -359,7 +359,7 @@ Html
 ```html
 <lux-file-input
   luxLabel="Bitte Laden Sie eine Datei hoch"
-  luxHint="Klicken Sie auf den 'Upload'-Button oder ziehen Sie die Datei mit Drag-and-Drop auf die Fläche."
+  luxHint="Klicken Sie auf den 'Upload'-Button oder nutzen Drag-and-Drop"
   [luxDownloadActionConfig]="downloadActionConfig"
   [luxSelected]="selected"
 >
@@ -375,7 +375,7 @@ Html
 ```html
 <lux-file-input
   luxLabel="Bitte Laden Sie eine Datei hoch"
-  luxHint="Klicken Sie auf den 'Upload'-Button oder ziehen Sie die Datei mit Drag-and-Drop auf die Fläche."
+  luxHint="Klicken Sie auf den 'Upload'-Button oder nutzen Drag-and-Drop"
   luxAccept=".pdf, .xlsx"
   [luxMaxSizeMB]="5"
   luxCapture="user"

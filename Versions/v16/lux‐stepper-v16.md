@@ -122,7 +122,7 @@ Objekte können dieses Interface implementieren, um so die einzelnen Steuer-Butt
 
 ### 1. Horizontaler Stepper mit angepassten Buttons
 
-![Beispielbild 01](lux‐stepper-v16-img-01.gif)
+![Beispielbild 01](lux‐stepper-v16-img-01.png)
 
 Ts
 
@@ -132,8 +132,7 @@ stepperForm1: FormGroup;
 stepperForm2: FormGroup;
 
 stepperPreviousButtonConfig: ILuxStepperButtonConfig = {
-  label   : 'Zurück',
-  color   : 'warn'
+  label   : 'Zurück'
 };
 
 stepperNextButtonConfig: ILuxStepperButtonConfig = {
@@ -142,8 +141,9 @@ stepperNextButtonConfig: ILuxStepperButtonConfig = {
 };
 
 stepperFinishButtonConfig: ILuxStepperButtonConfig = {
-  iconName: 'fa-save',
-  color   : 'accent'
+  label: 'Abschließen',
+  iconName: 'lux-save',
+  color   : 'primary'
 };
 
 constructor() {
@@ -174,31 +174,34 @@ Html
 >
   <lux-step [luxStepControl]="stepperForm0">
     <lux-step-header> Testheader 0 </lux-step-header>
-    <lux-step-content [formGroup]="stepperForm0">
-      <lux-input
+    <lux-step-content [formGroup]="stepperForm0" class="lux-flex lux-flex-col">
+      <lux-input-ac
+        class="lux-max-width-80"
         luxControlBinding="testInput0"
         luxLabel="Testinput 0"
-      ></lux-input>
+      ></lux-input-ac>
     </lux-step-content>
   </lux-step>
 
   <lux-step [luxStepControl]="stepperForm1">
     <lux-step-header> Testheader 1 </lux-step-header>
-    <lux-step-content [formGroup]="stepperForm1">
-      <lux-input
+    <lux-step-content [formGroup]="stepperForm1" class="lux-flex lux-flex-col">
+      <lux-input-ac
+        class="lux-max-width-80"
         luxControlBinding="testInput1"
         luxLabel="Testinput 1"
-      ></lux-input>
+      ></lux-input-ac>
     </lux-step-content>
   </lux-step>
 
   <lux-step [luxStepControl]="stepperForm2">
     <lux-step-header> Testheader 2 </lux-step-header>
-    <lux-step-content [formGroup]="stepperForm2">
-      <lux-input
+    <lux-step-content [formGroup]="stepperForm2" class="lux-flex lux-flex-col">
+      <lux-input-ac
+        class="lux-max-width-80"
         luxControlBinding="testInput2"
         luxLabel="Testinput 2"
-      ></lux-input>
+      ></lux-input-ac>
     </lux-step-content>
   </lux-step>
 </lux-stepper>
@@ -274,37 +277,43 @@ Html
   [luxHorizontalStepAnimationActive]="false"
   [luxUseCustomIcons]="true"
   [luxShowNavigationButtons]="false"
-  luxEditedIconName="fa-check"
+  luxEditedIconName="lux-interface-validation-check"
   (luxStepChanged)="onStepChanged($event)"
   #stepper
 >
-  <lux-step [luxStepControl]="stepperForm0" luxIconName="fa-credit-card">
+  <lux-step [luxStepControl]="stepperForm0" luxIconName="lux-money-atm-card-1">
     <lux-step-header> Testheader 1 </lux-step-header>
-    <lux-step-content [formGroup]="stepperForm0">
-      <lux-input
+    <lux-step-content [formGroup]="stepperForm0" class="lux-flex lux-flex-col">
+      <lux-input-ac
+        class="lux-max-width-80"
         luxControlBinding="testInput0"
         luxLabel="Testinput 0"
-      ></lux-input>
+      ></lux-input-ac>
     </lux-step-content>
   </lux-step>
 
-  <lux-step [luxStepControl]="stepperForm1" luxIconName="fa-chart-line">
+  <lux-step [luxStepControl]="stepperForm1" luxIconName="lux-money-graph">
     <lux-step-header> Testheader 2 </lux-step-header>
-    <lux-step-content [formGroup]="stepperForm1">
-      <lux-input
+    <lux-step-content [formGroup]="stepperForm1" class="lux-flex lux-flex-col">
+      <lux-input-ac
+        class="lux-max-width-80"
         luxControlBinding="testInput1"
         luxLabel="Testinput 1"
-      ></lux-input>
+      ></lux-input-ac>
     </lux-step-content>
   </lux-step>
 
-  <lux-step [luxStepControl]="stepperForm2" luxIconName="fa-euro-sign">
+  <lux-step
+    [luxStepControl]="stepperForm2"
+    luxIconName="lux-money-currency-euro"
+  >
     <lux-step-header> Testheader 3 </lux-step-header>
-    <lux-step-content [formGroup]="stepperForm2">
-      <lux-input
+    <lux-step-content [formGroup]="stepperForm2" class="lux-flex lux-flex-col">
+      <lux-input-ac
+        class="lux-max-width-80"
         luxControlBinding="testInput2"
         luxLabel="Testinput 2"
-      ></lux-input>
+      ></lux-input-ac>
     </lux-step-content>
   </lux-step>
 </lux-stepper>
@@ -346,31 +355,34 @@ Html
 >
   <lux-step [luxStepControl]="stepperForm0">
     <lux-step-header> Testheader 1 </lux-step-header>
-    <lux-step-content [formGroup]="stepperForm0">
-      <lux-input
+    <lux-step-content [formGroup]="stepperForm0" class="lux-flex lux-flex-col">
+      <lux-input-ac
+        class="lux-max-width-80"
         luxControlBinding="testInput0"
         luxLabel="Testinput 0"
-      ></lux-input>
+      ></lux-input-ac>
     </lux-step-content>
   </lux-step>
 
   <lux-step [luxStepControl]="stepperForm1">
     <lux-step-header> Testheader 2 </lux-step-header>
-    <lux-step-content [formGroup]="stepperForm1">
-      <lux-input
+    <lux-step-content [formGroup]="stepperForm1" class="lux-flex lux-flex-col">
+      <lux-input-ac
+        class="lux-max-width-80"
         luxControlBinding="testInput1"
         luxLabel="Testinput 1"
-      ></lux-input>
+      ></lux-input-ac>
     </lux-step-content>
   </lux-step>
 
   <lux-step [luxStepControl]="stepperForm2">
     <lux-step-header> Testheader 3 </lux-step-header>
-    <lux-step-content [formGroup]="stepperForm2">
-      <lux-input
+    <lux-step-content [formGroup]="stepperForm2" class="lux-flex lux-flex-col">
+      <lux-input-ac
+        class="lux-max-width-80"
         luxControlBinding="testInput2"
         luxLabel="Testinput 2"
-      ></lux-input>
+      ></lux-input-ac>
     </lux-step-content>
   </lux-step>
 </lux-stepper>

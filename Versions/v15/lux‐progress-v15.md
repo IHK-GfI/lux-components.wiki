@@ -11,7 +11,7 @@
     - [1. Progressbar](#1-progressbar)
     - [2. Progressbar (bunt / groß)](#2-progressbar-bunt--groß)
     - [3. Spinner](#3-spinner)
-    - [4. Spinner (bunt / groß)](#4-spinner-bunt--groß)
+    - [4. Spinner (bunt)](#4-spinner-bunt)
 
 ## Overview / API
 
@@ -81,12 +81,12 @@ Html
     <lux-button
       luxLabel="+10"
       (luxClicked)="addBarProgress()"
-      [luxRaised]="true"
+      [luxStroked]="true"
     ></lux-button>
     <lux-button
       luxLabel="-10"
       (luxClicked)="subtractBarProgress()"
-      [luxRaised]="true"
+      [luxStroked]="true"
     ></lux-button>
   </lux-card-actions>
 </lux-card>
@@ -166,18 +166,18 @@ Html
     <lux-button
       luxLabel="+25"
       (luxClicked)="addSpinnerProgress()"
-      [luxRaised]="true"
+      [luxStroked]="true"
     ></lux-button>
     <lux-button
       luxLabel="-25"
       (luxClicked)="subtractSpinnerProgress()"
-      [luxRaised]="true"
+      [luxStroked]="true"
     ></lux-button>
   </lux-card-actions>
 </lux-card>
 ```
 
-### 4. Spinner (bunt / groß)
+### 4. Spinner (bunt)
 
 ![Beispielbild 04-01](lux‐progress-v15-img-04-01.png)
 

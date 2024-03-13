@@ -73,7 +73,7 @@ Ts
 constructor(private errorService: LuxErrorService) {
     // Das ist optional, es wird ansonst eine Standard-Konfiguration gewählt. Die einzelnen Felder sind ebenfalls alle optional.
     this.errorService.setConfig({
-        iconName: 'fas fa-times',
+        iconName: 'lux-interface-delete-1',
         iconSize: '3x',
         errorText: 'Uups... da ist etwas schief gelaufen. Wir kennen die Fehlerdetails bereits und kümmern uns darum.',
         homeRedirectText: 'Zurück zur Startseite',

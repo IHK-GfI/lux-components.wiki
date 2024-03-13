@@ -5,6 +5,7 @@ Filter (aufgeklappt):
 ![Beispielbild LUX-Filter-Form](lux‐filter‐form-v16-img1.png)
 
 Filter (zugeklappt):
+
 ![Beispielbild LUX-Filter-Form](lux‐filter‐form-v16-img2.png)
 
 - [LUX-Filter-Form](#lux-filter-form)
@@ -253,7 +254,9 @@ Html
   [luxStoredFilters]="storedFilters"
   class="lux-ml-1 lux-mr-1 lux-mb-3"
 >
-  <div class="lux-grid lux-grid-cols-3 lt-md:lux-grid-cols-1 lux-gap-4">
+  <div
+    class="lux-grid lux-grid-cols-3 lt-md:lux-grid-cols-1 lux-gap-4 lux-mt-4"
+  >
     <lux-input-ac
       luxLabel="Input"
       luxName="filter_input"

@@ -125,9 +125,9 @@ Html
 
 ```html
 <lux-card luxTitle="Title" luxSubTitle="Subtitle" (luxClicked)="onClick()">
-  <lux-icon luxIconName="fa-id-card"></lux-icon>
+  <lux-icon luxIconName="lux-id-card"></lux-icon>
   <lux-card-info>
-    <lux-icon luxIconName="fa-cogs"></lux-icon>
+    <lux-icon luxIconName="lux-cogs"></lux-icon>
   </lux-card-info>
   <lux-card-content>
     <p>Lorem Ipsum Content</p>
@@ -149,14 +149,10 @@ Html
   <lux-card-actions>
     <lux-link
       luxLabel="http://www.gfi.ihk.de"
-      [luxRaised]="true"
+      [luxFlat]="true"
       luxColor="accent"
     ></lux-link>
-    <lux-button
-      luxLabel="OK"
-      [luxRaised]="true"
-      luxColor="primary"
-    ></lux-button>
+    <lux-button luxLabel="OK" [luxFlat]="true" luxColor="primary"></lux-button>
   </lux-card-actions>
 </lux-card>
 ```
@@ -182,8 +178,8 @@ Html
     <div fxLayout="column">
       Expanded example text.
       <p>
-        <lux-input luxLabel="At vero"></lux-input>
-        <lux-input luxLabel="Stet clita"></lux-input>
+        <lux-input-ac luxLabel="At vero"></lux-input-ac>
+        <lux-input-ac luxLabel="Stet clita"></lux-input-ac>
       </p>
     </div>
   </lux-card-content-expanded>
@@ -210,33 +206,37 @@ Html
   </lux-card-content>
   <lux-card-actions fxFill>
     <lux-menu
-      luxMenuIconName="fa-ellipsis-v"
+      luxMenuIconName="lux-interface-setting-menu-vertical"
       [luxDisplayExtended]="true"
       [luxDisplayMenuLeft]="false"
     >
       <lux-menu-item
-        luxLabel="Aktion 4"
-        luxIconName="fa-user"
+        luxLabel="Aktion 2"
+        luxIconName="lux-interface-remove-1"
         [luxAlwaysVisible]="false"
-        [luxRaised]="true"
+        [luxRaised]="false"
+        [luxFlat]="true"
       ></lux-menu-item>
       <lux-menu-item
         luxLabel="Aktion 3"
-        luxIconName="fa-car"
+        luxIconName="lux-car"
         [luxAlwaysVisible]="false"
-        [luxRaised]="true"
+        [luxRaised]="false"
+        [luxFlat]="true"
       ></lux-menu-item>
       <lux-menu-item
-        luxLabel="Aktion 2"
-        luxIconName="fa-minus"
+        luxLabel="Aktion 4"
+        luxIconName="lux-interface-user-single"
         [luxAlwaysVisible]="false"
-        [luxRaised]="true"
+        [luxRaised]="false"
+        [luxFlat]="true"
       ></lux-menu-item>
       <lux-menu-item
         luxLabel="Aktion 1"
-        luxIconName="fa-plus"
+        luxIconName="lux-interface-add-1"
         [luxAlwaysVisible]="true"
-        [luxRaised]="true"
+        [luxRaised]="false"
+        [luxFlat]="true"
         luxColor="primary"
       ></lux-menu-item>
     </lux-menu>
@@ -258,11 +258,11 @@ Html
     *luxLayoutRowItem="{}"
     luxSubTitle="Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy"
   >
-    <lux-icon fxHide.lt-md="true" luxIconName="fa-house"></lux-icon>
+    <lux-icon fxHide.lt-md="true" luxIconName="lux-home-1"></lux-icon>
     <lux-card-content></lux-card-content>
     <lux-card-actions>
-      <lux-button luxLabel="ut labore" [luxRaised]="true"></lux-button>
-      <lux-button luxLabel="et dolore" [luxRaised]="true"></lux-button>
+      <lux-button luxLabel="ut labore" [luxStroked]="true"></lux-button>
+      <lux-button luxLabel="et dolore" [luxStroked]="true"></lux-button>
     </lux-card-actions>
   </lux-card>
   <!-- Card #1 -->
@@ -271,10 +271,19 @@ Html
     *luxLayoutRowItem="{}"
     luxSubTitle="Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet."
   >
-    <lux-icon fxHide.lt-md="true" luxIconName="fa-user"></lux-icon>
+    <lux-icon
+      fxHide.lt-md="true"
+      luxIconName="lux-interface-user-human"
+    ></lux-icon>
     <lux-card-content>
-      <lux-toggle luxLabel="Lorem ipsum dolor sit"></lux-toggle>
-      <lux-toggle luxLabel="Sed diam nonumy"></lux-toggle>
+      <lux-toggle-ac
+        luxLabel="Lorem ipsum dolor sit"
+        [luxNoLabels]="true"
+      ></lux-toggle-ac>
+      <lux-toggle-ac
+        luxLabel="Sed diam nonumy"
+        [luxNoLabels]="true"
+      ></lux-toggle-ac>
     </lux-card-content>
     <lux-card-actions>
       <lux-button luxLabel="eirmod tempor"></lux-button>
@@ -289,9 +298,9 @@ Html
     *luxLayoutRowItem="{}"
     luxSubTitle="At vero eos et accusam et justo duo dolores et ea rebum"
   >
-    <lux-icon fxHide.lt-md="true" luxIconName="fa-car"></lux-icon>
+    <lux-icon fxHide.lt-md="true" luxIconName="lux-car"></lux-icon>
     <lux-card-content>
-      <lux-toggle luxLabel="Stet clita kasd gubergren"></lux-toggle>
+      <lux-toggle-ac luxLabel="Stet clita kasd gubergren"></lux-toggle-ac>
     </lux-card-content>
   </lux-card>
   <!-- Card #3 -->
@@ -300,21 +309,36 @@ Html
     *luxLayoutRowItem="{}"
     luxSubTitle="Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet"
   >
-    <lux-icon fxHide.lt-md="true" luxIconName="fa-cogs"></lux-icon>
+    <lux-icon fxHide.lt-md="true" luxIconName="lux-cogs"></lux-icon>
     <lux-card-content>
-      <lux-toggle luxLabel="Stet clita kasd gubergren"></lux-toggle>
-      <lux-toggle luxLabel="No sea"></lux-toggle>
-      <lux-toggle luxLabel="Takimata sanctus"></lux-toggle>
-      <lux-toggle luxLabel="Est Lorem ipsum"></lux-toggle>
-      <div fxLayout="row wrap" class="lux-flex-layout-gap-10">
-        <lux-input luxLabel="Dolor sit amet" class="title-input"></lux-input>
-        <lux-input luxLabel="Lorem ipsum dolor" class="title-input"></lux-input>
+      <lux-toggle-ac
+        luxLabel="Stet clita kasd gubergren"
+        [luxNoLabels]="true"
+      ></lux-toggle-ac>
+      <lux-toggle-ac luxLabel="No sea" [luxNoLabels]="true"></lux-toggle-ac>
+      <lux-toggle-ac
+        luxLabel="Takimata sanctus"
+        [luxNoLabels]="true"
+      ></lux-toggle-ac>
+      <lux-toggle-ac
+        luxLabel="Est Lorem ipsum"
+        [luxNoLabels]="true"
+      ></lux-toggle-ac>
+      <div class="lux-flex lux-gap-4">
+        <lux-input-ac
+          luxLabel="Dolor sit amet"
+          class="title-input"
+        ></lux-input-ac>
+        <lux-input-ac
+          luxLabel="Lorem ipsum dolor"
+          class="title-input"
+        ></lux-input-ac>
       </div>
     </lux-card-content>
     <lux-card-actions>
       <lux-button
         luxLabel="dolor sit amet"
-        [luxRaised]="true"
+        [luxFlat]="true"
         luxColor="primary"
       ></lux-button>
     </lux-card-actions>

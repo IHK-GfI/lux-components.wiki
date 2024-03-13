@@ -84,9 +84,9 @@ constructor(private snackbar: LuxSnackbarService) {
     this.snackbar.open(2000, {
         text: 'Es sind neue Informationen verfügbar.',
         textColor: 'gray',
-        iconName: 'fas fa-info',
+        iconName: 'lux-info',
         iconSize: '2x',
-        iconColor: 'yellow',
+        iconColor: 'green',
         action: 'Schließen',
         actionColor: 'blue'
     });

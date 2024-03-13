@@ -104,20 +104,52 @@ Html
 Html
 
 ```html
-<lux-icon luxIconName="lux-interface-favorite-like-1" class="red"></lux-icon>
-<lux-icon luxIconName="lux-interface-favorite-like-1" class="green"></lux-icon>
-<lux-icon luxIconName="lux-interface-favorite-like-1" class="purple"></lux-icon>
-<lux-icon luxIconName="lux-interface-favorite-like-1" class="blue"></lux-icon>
-<lux-icon luxIconName="lux-interface-favorite-like-1" class="gray"></lux-icon>
-<lux-icon luxIconName="lux-interface-favorite-like-1" class="orange"></lux-icon>
-<lux-icon luxIconName="lux-interface-favorite-like-1" class="brown"></lux-icon>
-<lux-icon luxIconName="lux-interface-favorite-like-1" class="black"></lux-icon>
-<lux-icon luxIconName="lux-interface-favorite-like-1" class="yellow"></lux-icon>
-<lux-icon luxIconName="lux-interface-favorite-like-1" class="pink"></lux-icon>
-<lux-icon
-  luxIconName="lux-interface-favorite-like-1"
-  class="lightblue"
-></lux-icon>
+<div class="lux-flex lux-flex-wrap lux-gap-4">
+  <lux-icon
+    luxIconName="lux-interface-favorite-like-1"
+    style="color: red"
+  ></lux-icon>
+  <lux-icon
+    luxIconName="lux-interface-favorite-like-1"
+    style="color: green"
+  ></lux-icon>
+  <lux-icon
+    luxIconName="lux-interface-favorite-like-1"
+    style="color: purple"
+  ></lux-icon>
+  <lux-icon
+    luxIconName="lux-interface-favorite-like-1"
+    style="color: blue"
+  ></lux-icon>
+  <lux-icon
+    luxIconName="lux-interface-favorite-like-1"
+    style="color: gray"
+  ></lux-icon>
+  <lux-icon
+    luxIconName="lux-interface-favorite-like-1"
+    style="color: orange"
+  ></lux-icon>
+  <lux-icon
+    luxIconName="lux-interface-favorite-like-1"
+    style="color: brown"
+  ></lux-icon>
+  <lux-icon
+    luxIconName="lux-interface-favorite-like-1"
+    style="color: black"
+  ></lux-icon>
+  <lux-icon
+    luxIconName="lux-interface-favorite-like-1"
+    style="color: yellow"
+  ></lux-icon>
+  <lux-icon
+    luxIconName="lux-interface-favorite-like-1"
+    style="color: pink"
+  ></lux-icon>
+  <lux-icon
+    luxIconName="lux-interface-favorite-like-1"
+    style="color: lightblue"
+  ></lux-icon>
+</div>
 ```
 
 #### Anpassung der Hintergrundfarbe
@@ -127,47 +159,52 @@ Html
 Html
 
 ```html
-<lux-icon luxIconName="lux-interface-favorite-like-1" luxColor="red"></lux-icon>
-<lux-icon
-  luxIconName="lux-interface-favorite-like-1"
-  luxColor="green"
-></lux-icon>
-<lux-icon
-  luxIconName="lux-interface-favorite-like-1"
-  luxColor="purple"
-></lux-icon>
-<lux-icon
-  luxIconName="lux-interface-favorite-like-1"
-  luxColor="blue"
-></lux-icon>
-<lux-icon
-  luxIconName="lux-interface-favorite-like-1"
-  luxColor="gray"
-></lux-icon>
-<lux-icon
-  luxIconName="lux-interface-favorite-like-1"
-  luxColor="orange"
-></lux-icon>
-<lux-icon
-  luxIconName="lux-interface-favorite-like-1"
-  luxColor="brown"
-></lux-icon>
-<lux-icon
-  luxIconName="lux-interface-favorite-like-1"
-  luxColor="black"
-></lux-icon>
-<lux-icon
-  luxIconName="lux-interface-favorite-like-1"
-  luxColor="yellow"
-></lux-icon>
-<lux-icon
-  luxIconName="lux-interface-favorite-like-1"
-  luxColor="pink"
-></lux-icon>
-<lux-icon
-  luxIconName="lux-interface-favorite-like-1"
-  luxColor="lightblue"
-></lux-icon>
+<div class="lux-flex lux-flex-wrap lux-gap-4">
+  <lux-icon
+    luxIconName="lux-interface-favorite-like-1"
+    luxColor="red"
+  ></lux-icon>
+  <lux-icon
+    luxIconName="lux-interface-favorite-like-1"
+    luxColor="green"
+  ></lux-icon>
+  <lux-icon
+    luxIconName="lux-interface-favorite-like-1"
+    luxColor="purple"
+  ></lux-icon>
+  <lux-icon
+    luxIconName="lux-interface-favorite-like-1"
+    luxColor="blue"
+  ></lux-icon>
+  <lux-icon
+    luxIconName="lux-interface-favorite-like-1"
+    luxColor="gray"
+  ></lux-icon>
+  <lux-icon
+    luxIconName="lux-interface-favorite-like-1"
+    luxColor="orange"
+  ></lux-icon>
+  <lux-icon
+    luxIconName="lux-interface-favorite-like-1"
+    luxColor="brown"
+  ></lux-icon>
+  <lux-icon
+    luxIconName="lux-interface-favorite-like-1"
+    luxColor="black"
+  ></lux-icon>
+  <lux-icon
+    luxIconName="lux-interface-favorite-like-1"
+    luxColor="yellow"
+  ></lux-icon>
+  <lux-icon
+    luxIconName="lux-interface-favorite-like-1"
+    luxColor="pink"
+  ></lux-icon>
+  <lux-icon
+    luxIconName="lux-interface-favorite-like-1"
+    luxColor="lightblue"
+  ></lux-icon>
+</div>
 ```
 
 ### 4. Icons rounded

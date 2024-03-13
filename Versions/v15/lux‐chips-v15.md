@@ -29,7 +29,7 @@
 | Name     | Beschreibung  |
 | -------- | ------------- |
 | import   | LuxFormModule |
-| selector | lux-chips     |
+| selector | lux-chips-ac  |
 
 Ober-Komponente der LuxChips. Kann einzelne LuxChip- oder auch die LuxChipGroup-Komponenten enthalten.
 
@@ -73,20 +73,20 @@ Um den Inhalt eines einzelnen Chips zu definieren, erwartet die LuxChipGroup ein
 
 #### Allgemein
 
-| Name     | Beschreibung   |
-| -------- | -------------- |
-| selector | lux-chip-group |
+| Name     | Beschreibung      |
+| -------- | ----------------- |
+| selector | lux-chip-ac-group |
 
 #### @Input
 
-| Name           | Typ             | Beschreibung                                                                                                                                                     |
-| -------------- | --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| lux-chip-group | Selector        |                                                                                                                                                                  |
-| luxLabels      | string[]        | Enthält das Array mit den Labels, die in den einzelnen LuxChips angezeigt werden. Erlaubt auch das Two-Way-Binding (praktisch für die Arbeit in Reactive-Forms). |
-| luxColor       | LuxThemePalette | Definiert die Farbe der LuxChips innerhalb dieser LuxGroup. Mögliche Werte: 'primary', 'accent' und 'warn'                                                       |
-| luxDisabled    | boolean         | Boolean-Flag der definiert ob die LuxChips in dieser LuxGroup deaktiviert sind oder nicht.                                                                       |
-| luxRemovable   | boolean         | Boolean-Flag der definiert ob die LuxChips in dieser LuxGroup entfernt werden können oder nicht.                                                                 |
-| luxSelected    | boolean         | Flag der bestimmt ob die Chips in dieser Group hervorgehoben dargestellt werden sollen.                                                                          |
+| Name              | Typ             | Beschreibung                                                                                                                                                     |
+| ----------------- | --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| lux-chip-ac-group | Selector        |                                                                                                                                                                  |
+| luxLabels         | string[]        | Enthält das Array mit den Labels, die in den einzelnen LuxChips angezeigt werden. Erlaubt auch das Two-Way-Binding (praktisch für die Arbeit in Reactive-Forms). |
+| luxColor          | LuxThemePalette | Definiert die Farbe der LuxChips innerhalb dieser LuxGroup. Mögliche Werte: 'primary', 'accent' und 'warn'                                                       |
+| luxDisabled       | boolean         | Boolean-Flag der definiert ob die LuxChips in dieser LuxGroup deaktiviert sind oder nicht.                                                                       |
+| luxRemovable      | boolean         | Boolean-Flag der definiert ob die LuxChips in dieser LuxGroup entfernt werden können oder nicht.                                                                 |
+| luxSelected       | boolean         | Flag der bestimmt ob die Chips in dieser Group hervorgehoben dargestellt werden sollen.                                                                          |
 
 #### @Output
 
@@ -105,13 +105,12 @@ Stellt einen einzelnen Chip dar.
 
 | Name     | Beschreibung |
 | -------- | ------------ |
-| selector | lux-chip     |
+| selector | lux-chip-ac  |
 
 #### @Input
 
 | Name         | Typ             | Beschreibung                                                                                                                                                                                      |
 | ------------ | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| lux-chip     | Selector        |                                                                                                                                                                                                   |
 | luxColor     | LuxThemePalette | Definiert die Farbe dieses LuxChip. Mögliche Werte: 'primary', 'accent' und 'warn'                                                                                                                |
 | luxDisabled  | boolean         | Boolean-Flag der definiert ob dieser LuxChip deaktiviert ist oder nicht. Wenn auf true gesetzt, wird das Icon für das Entfernen dieses Chips versteckt.                                           |
 | luxRemovable | boolean         | Boolean-Flag der definiert ob dieser LuxChip entfernt werden kann oder nicht. Wenn auf true gesetzt, wird ein Icon mit einem "x"-Symbol dargestellt, welches beim Klick das Remove-Event anstößt. |
@@ -146,17 +145,17 @@ chipRemoved(index: number) {
 Html
 
 ```html
-<lux-chips>
-  <lux-chip luxColor="primary">Primary Farbe</lux-chip>
-  <lux-chip luxColor="warn">Warn Farbe</lux-chip>
-  <lux-chip luxColor="accent">Accent Farbe</lux-chip>
-  <lux-chip [luxDisabled]="true" (luxChipClicked)="chipClicked($event)"
-    >Deaktivierter Chip</lux-chip
+<lux-chips-ac [luxHideBorder]="true">
+  <lux-chip-ac luxColor="primary">Primary Farbe</lux-chip-ac>
+  <lux-chip-ac luxColor="warn">Warn Farbe</lux-chip-ac>
+  <lux-chip-ac luxColor="accent">Accent Farbe</lux-chip-ac>
+  <lux-chip-ac [luxDisabled]="true" (luxChipClicked)="chipClicked($event)"
+    >Deaktivierter Chip</lux-chip-ac
   >
-  <lux-chip [luxRemovable]="true" (luxChipRemoved)="chipRemoved($event)"
-    >Entfernbarer Chip</lux-chip
+  <lux-chip-ac [luxRemovable]="true" (luxChipRemoved)="chipRemoved($event)"
+    >Entfernbarer Chip</lux-chip-ac
   >
-</lux-chips>
+</lux-chips-ac>
 ```
 
 ### 2. Chipgroup mit Eingabefeld
@@ -187,22 +186,22 @@ chipItemClicked(index: number) {
 Html
 
 ```html
-<lux-chips
+<lux-chips-ac
   [luxInputAllowed]="true"
   luxInputLabel="Chip-Text eingeben"
   [luxNewChipGroup]="group"
 >
-  <lux-chip-group
+  <lux-chip-ac-group
     [luxLabels]="chipItems"
-    luxColor="warn"
+    luxColor="primary"
     [luxRemovable]="true"
     (luxChipAdded)="chipAdded($event)"
     (luxChipRemoved)="chipRemoved($event)"
     (luxChipClicked)="chipItemClicked($event)"
     #group
   >
-  </lux-chip-group>
-</lux-chips>
+  </lux-chip-ac-group>
+</lux-chips-ac>
 ```
 
 ### 3. Chips mit Autocomplete
@@ -224,15 +223,15 @@ chipAdded(newChip: string) {
 Html
 
 ```html
-<lux-chips
+<lux-chips-ac
   [luxAutocompleteOptions]="options"
   [luxInputAllowed]="true"
   (luxChipAdded)="chipAdded($event)"
 >
-  <lux-chip luxColor="primary" *ngFor="let chip of chips">
+  <lux-chip-ac luxColor="primary" *ngFor="let chip of chips">
     {{ chip }}
-  </lux-chip>
-</lux-chips>
+  </lux-chip-ac>
+</lux-chips-ac>
 ```
 
 ### 4. Chips im Formular
@@ -256,7 +255,7 @@ Html
 
 ```html
 <ng-container [formGroup]="form">
-  <lux-chips
+  <lux-chips-ac
     luxInputLabel="Länder"
     luxControlBinding="countries"
     [luxStrict]="true"
@@ -264,8 +263,12 @@ Html
     [luxAutocompleteOptions]="autocompleteOptions"
     [luxNewChipGroup]="chipGroupForm"
   >
-    <lux-chip-group [luxRemovable]="true" [luxDisabled]="false" #chipGroupForm>
-    </lux-chip-group>
-  </lux-chips>
+    <lux-chip-ac-group
+      [luxRemovable]="true"
+      [luxDisabled]="false"
+      #chipGroupForm
+    >
+    </lux-chip-ac-group>
+  </lux-chips-ac>
 </ng-container>
 ```

@@ -137,52 +137,72 @@ Dafür einfach die Component in den LuxAppHeaderAcComponent einbauen und die gew
 
 ![Beispielbild 01](lux‐app‐header‐ac-v16-img-01.png)
 
+TS
+
+```typescript
+url = '/';
+
+constructor(public router: Router, private themeService: LuxThemeService) {
+  themeService.loadTheme();
+
+  router.events.subscribe((event) => {
+      if (event instanceof NavigationEnd) {
+        this.url = event.url;
+      }
+    });
+}
+
+goToHome() {
+    this.router.navigate(['home']);
+  }
+
+  goToContact() {
+    this.router.navigate(['contact']);
+  }
+
+goToConfig() {
+    this.router.navigate(['configuration']);
+  }
+
+  goToHomepage() {
+    window.open('https://www.ihk-gfi.de/');
+  }
+
+```
+
 Html
 
 ```html
 <lux-app-header-ac
   luxAppTitle="LUX Teaparty"
   luxAppTitleShort="Teaparty"
-  [luxUserName]="username"
-  luxBrandLogoSrc="assets/svg/MyBrandLogo.svg"
-  luxAppLogoSrc="assets/svg/MyAppLogo.svg"
+  luxUserName="Maxi Musterline"
   [luxLocaleSupported]="['de', 'en']"
   (luxAppLogoClicked)="goToHome()"
   (luxBrandLogoClicked)="goToHomepage()"
 >
   <lux-app-header-ac-user-menu luxTooltip="Usermenü">
     <lux-menu-item
-      [luxLabel]="loginButtonLabel"
+      luxLabel="Anmelden"
       luxTagId="user-menu-toggle-login"
-      (luxClicked)="toggleLogin()"
     ></lux-menu-item>
     <lux-menu-item
       luxLabel="Einstellungen"
       luxTagId="user-menu-setting"
-      (luxClicked)="openSettings()"
     ></lux-menu-item>
     <lux-menu-item
       luxLabel="Profil bearbeiten"
       luxTagId="user-menu-profil"
-      (luxClicked)="openProfil()"
     ></lux-menu-item>
   </lux-app-header-ac-user-menu>
 
   <lux-app-header-ac-nav-menu [luxNavMenuMaximumExtended]="4">
     <lux-app-header-ac-nav-menu-item
-      luxLabel="Dashboard"
-      luxAriaLabel="Dashboard Übersicht"
+      luxLabel="Home"
+      luxAriaLabel="Home"
       luxTagId="navItem0"
-      [luxSelected]="url.endsWith('dashboard')"
-      (luxClicked)="goToDashboard()"
-    >
-    </lux-app-header-ac-nav-menu-item>
-    <lux-app-header-ac-nav-menu-item
-      luxLabel="Einstellungen"
-      luxAriaLabel="Einstellungen für die Anwendung"
-      luxTagId="navItem1"
-      [luxSelected]="url.endsWith('settings')"
-      (luxClicked)="goToForm()"
+      [luxSelected]="url.endsWith('home')"
+      (luxClicked)="goToHome()"
     >
     </lux-app-header-ac-nav-menu-item>
     <lux-app-header-ac-nav-menu-item
@@ -210,11 +230,31 @@ Html
 
 ![Beispielbild 02](lux‐app‐header‐ac-v16-img-02.png)
 
+TS
+
+```typescript
+url = '/';
+
+  constructor(public router: Router, private themeService: LuxThemeService) {
+    themeService.loadTheme();
+
+    router.events.subscribe((event) => {
+      if (event instanceof NavigationEnd) {
+        this.url = event.url;
+      }
+    });
+  }
+
+  actionClicked(message: string, icon: string) {
+    console.log(message, icon);
+  }
+
+```
+
 Html
 
 ```html
-<lux-app-header-ac luxAppTitle="LUX Teaparty" ...>
-  ...
+<lux-app-header-ac luxAppTitle="LUX Teaparty">
   <lux-app-header-ac-action-nav>
     <lux-app-header-ac-action-nav-item>
       <lux-app-header-ac-action-nav-item-custom>
@@ -249,10 +289,9 @@ Html
       luxColor="primary"
       luxAriaLabel="Actionbeispiel-Button"
       luxTagId="action0"
-      (luxClicked)="actionClicked()"
+      (luxClicked)="actionClicked('Button', 'lux-interface-arrows-synchronize')"
     ></lux-app-header-ac-action-nav-item>
   </lux-app-header-ac-action-nav>
-  ...
   <lux-app-header-ac></lux-app-header-ac
 ></lux-app-header-ac>
 ```

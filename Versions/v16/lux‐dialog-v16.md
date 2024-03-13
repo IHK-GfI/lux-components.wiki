@@ -240,14 +240,14 @@ Html - Dialog
         class="lux-flex lux-content-start lux-items-center"
         class="toggle-agb-container"
       >
-        <lux-toggle
+        <lux-toggle-ac
           luxLabel="AGB gelesen"
           luxHint="Ich habe die AGB und Datenschutzvereinbarungen gelesen und akzeptiere diese."
           [luxRequired]="true"
           [luxNoTopLabel]="true"
           #agbAcceptedToggle
         >
-        </lux-toggle>
+        </lux-toggle-ac>
       </div>
     </div>
   </lux-dialog-content>

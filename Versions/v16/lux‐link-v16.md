@@ -9,7 +9,7 @@
     - [@Output](#output)
   - [Beispiele](#beispiele)
     - [1. Normale Links](#1-normale-links)
-    - [2. Raised Links](#2-raised-links)
+    - [2. Flat Links](#2-flat-links)
     - [2. Links mit Icons](#2-links-mit-icons)
   - [Zusatzinformationen](#zusatzinformationen)
     - [Konfigurationsoptionen](#konfigurationsoptionen)
@@ -32,7 +32,7 @@
 | luxLabel              | string          | Bestimmt das Label, welches in dieser Component angezeigt werden soll.                                                                                                                           |
 | luxColor              | LuxThemePalette | Diese Property definiert die Farben der Component.                                                                                                                                               |
 | luxRaised             | boolean         | Gibt an, ob der Button hervorgehoben wird.                                                                                                                                                       |
-| luxIconName           | string          | Name des Font-Awesome oder Material Icons.                                                                                                                                                       |
+| luxIconName           | string          | Ein LUX-Iconname.                                                                                                                                                                                |
 | luxIconShowRight      | boolean         | Gibt an, ob das Icon rechts angezeigt wird.                                                                                                                                                      |
 | luxTagId              | string          | [LUX-Tag-Id](luxTagId-v16#direkte-konfiguration) für die automatischen Tests.                                                                                                                    |
 | luxDisabled           | boolean         | Gibt an, ob das Element deaktiviert ist.                                                                                                                                                         |
@@ -54,61 +54,58 @@
 Html
 
 ```html
-<lux-link
-  [luxRaised]="false"
-  luxLabel="Lorem ohne"
-  luxHref="http://www.ihk-gfi.de"
-></lux-link>
-<lux-link
-  [luxRaised]="false"
-  luxLabel="Lorem primary"
-  luxHref="http://www.ihk-gfi.de"
-  luxColor="primary"
-></lux-link>
-<lux-link
-  [luxRaised]="false"
-  luxLabel="Lorem accent"
-  luxHref="http://www.ihk-gfi.de"
-  luxColor="accent"
-></lux-link>
-<lux-link
-  [luxRaised]="false"
-  luxLabel="Lorem warn"
-  luxHref="http://www.ihk-gfi.de"
-  luxColor="warn"
-></lux-link>
+<div class="lux-flex lux-gap-4">
+  <lux-link luxLabel="Lorem ohne" luxHref="http://www.ihk-gfi.de"></lux-link>
+  <lux-link
+    luxLabel="Lorem primary"
+    luxHref="http://www.ihk-gfi.de"
+    luxColor="primary"
+  ></lux-link>
+  <lux-link
+    luxLabel="Lorem accent"
+    luxHref="http://www.ihk-gfi.de"
+    luxColor="accent"
+  ></lux-link>
+  <lux-link
+    luxLabel="Lorem warn"
+    luxHref="http://www.ihk-gfi.de"
+    luxColor="warn"
+  ></lux-link>
+</div>
 ```
 
-### 2. Raised Links
+### 2. Flat Links
 
 ![Beispielbild 02](lux‐link-v16-img-02.png)
 
 Html
 
 ```html
-<lux-link
-  [luxRaised]="true"
-  luxLabel="Lorem ohne"
-  luxHref="http://www.ihk-gfi.de"
-></lux-link>
-<lux-link
-  [luxRaised]="true"
-  luxLabel="Lorem primary"
-  luxHref="http://www.ihk-gfi.de"
-  luxColor="primary"
-></lux-link>
-<lux-link
-  [luxRaised]="true"
-  luxLabel="Lorem accent"
-  luxHref="http://www.ihk-gfi.de"
-  luxColor="accent"
-></lux-link>
-<lux-link
-  [luxRaised]="true"
-  luxLabel="Lorem warn"
-  luxHref="http://www.ihk-gfi.de"
-  luxColor="warn"
-></lux-link>
+<div class="lux-flex lux-gap-4">
+  <lux-link
+    [luxFlat]="true"
+    luxLabel="Lorem ohne"
+    luxHref="http://www.ihk-gfi.de"
+  ></lux-link>
+  <lux-link
+    [luxFlat]="true"
+    luxLabel="Lorem primary"
+    luxHref="http://www.ihk-gfi.de"
+    luxColor="primary"
+  ></lux-link>
+  <lux-link
+    [luxFlat]="true"
+    luxLabel="Lorem accent"
+    luxHref="http://www.ihk-gfi.de"
+    luxColor="accent"
+  ></lux-link>
+  <lux-link
+    [luxFlat]="true"
+    luxLabel="Lorem warn"
+    luxHref="http://www.ihk-gfi.de"
+    luxColor="warn"
+  ></lux-link>
+</div>
 ```
 
 ### 2. Links mit Icons
@@ -118,33 +115,35 @@ Html
 Html
 
 ```html
-<lux-link
-  [luxRaised]="true"
-  luxIconName="fa-save"
-  luxLabel="Lorem ohne"
-  luxHref="http://www.ihk-gfi.de"
-></lux-link>
-<lux-link
-  [luxRaised]="true"
-  luxIconName="fa-save"
-  luxLabel="Lorem primary"
-  luxColor="primary"
-  luxHref="http://www.ihk-gfi.de"
-></lux-link>
-<lux-link
-  [luxRaised]="true"
-  luxIconName="fa-save"
-  luxLabel="Lorem warn"
-  luxColor="warn"
-  luxHref="http://www.ihk-gfi.de"
-></lux-link>
-<lux-link
-  [luxRaised]="true"
-  luxIconName="fa-save"
-  luxLabel="Lorem accent"
-  luxColor="accent"
-  luxHref="http://www.ihk-gfi.de"
-></lux-link>
+<div class="lux-flex lux-gap-4">
+  <lux-link
+    [luxFlat]="true"
+    luxIconName="lux-save"
+    luxLabel="Lorem ohne"
+    luxHref="http://www.ihk-gfi.de"
+  ></lux-link>
+  <lux-link
+    [luxFlat]="true"
+    luxIconName="lux-save"
+    luxLabel="Lorem primary"
+    luxColor="primary"
+    luxHref="http://www.ihk-gfi.de"
+  ></lux-link>
+  <lux-link
+    [luxFlat]="true"
+    luxIconName="lux-save"
+    luxLabel="Lorem warn"
+    luxColor="warn"
+    luxHref="http://www.ihk-gfi.de"
+  ></lux-link>
+  <lux-link
+    [luxFlat]="true"
+    luxIconName="lux-save"
+    luxLabel="Lorem accent"
+    luxColor="accent"
+    luxHref="http://www.ihk-gfi.de"
+  ></lux-link>
+</div>
 ```
 
 ## Zusatzinformationen

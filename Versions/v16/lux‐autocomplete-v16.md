@@ -10,17 +10,16 @@
   - [Beispiele](#beispiele)
     - [1. Ohne Formular](#1-ohne-formular)
     - [2. Mit Formular](#2-mit-formular)
-    - [3. Mit Suffix und Präfix](#3-mit-suffix-und-präfix)
-    - [4. Einfaches String-Array als Optionen](#4-einfaches-string-array-als-optionen)
+    - [3. Einfaches String-Array als Optionen](#3-einfaches-string-array-als-optionen)
 
 ## Overview / API
 
 ### Allgemein
 
-| Name     | Beschreibung     |
-| -------- | ---------------- |
-| import   | LuxFormModule    |
-| selector | lux-autocomplete |
+| Name     | Beschreibung        |
+| -------- | ------------------- |
+| import   | LuxFormModule       |
+| selector | lux-autocomplete-ac |
 
 ### @Input
 
@@ -87,14 +86,14 @@ selected: any;
 Html
 
 ```html
-<lux-autocomplete
+<lux-autocomplete-ac
   luxLabel="Mein Autocomplete"
   luxPlaceholder="Mein Placeholder"
   luxOptionLabelProp="label"
   [luxOptions]="options"
   [(luxValue)]="selected"
 >
-</lux-autocomplete>
+</lux-autocomplete-ac>
 ```
 
 ### 2. Mit Formular
@@ -119,55 +118,21 @@ myGroup = new FormGroup({
 Html
 
 ```html
-<lux-autocomplete
-  luxLabel="Mein Autocomplete"
-  luxPlaceholder="Mein Placeholder"
-  luxOptionLabelProp="label"
-  [luxOptions]="options"
-  luxControlBinding="autocomplete"
->
-</lux-autocomplete>
+<div [formGroup]="myGroup">
+  <lux-autocomplete-ac
+    luxLabel="Mein Autocomplete"
+    luxPlaceholder="Mein Placeholder"
+    luxOptionLabelProp="label"
+    [luxOptions]="options"
+    luxControlBinding="autocomplete"
+  >
+  </lux-autocomplete-ac>
+</div>
 ```
 
-### 3. Mit Suffix und Präfix
+### 3. Einfaches String-Array als Optionen
 
 ![Beispielbild 03](lux‐autocomplete-v16-img-03.png)
-
-Ts
-
-```typescript
-options = [
-  { label: "Meine Aufgaben", value: "A" },
-  { label: "Gruppenaufgaben", value: "B" },
-  { label: "Zurückgestellte Aufgaben", value: "C" },
-  { label: "Vertretungsaufgaben", value: "D" },
-];
-
-myGroup = new FormGroup({
-  autocomplete: new FormControl(""),
-});
-```
-
-Html
-
-```html
-<lux-autocomplete
-  luxLabel="Mein Autocomplete"
-  luxPlaceholder="Mein Placeholder"
-  luxOptionLabelProp="label"
-  [luxOptions]="options"
-  luxControlBinding="autocomplete"
->
-  <lux-input-prefix>ABC</lux-input-prefix>
-  <lux-input-suffix
-    ><lux-icon [luxIconName]="'fas fa-tasks'"></lux-icon
-  ></lux-input-suffix>
-</lux-autocomplete>
-```
-
-### 4. Einfaches String-Array als Optionen
-
-![Beispielbild 04](lux‐autocomplete-v16-img-04.png)
 
 Ts
 
@@ -187,12 +152,14 @@ myGroup = new FormGroup({
 Html
 
 ```html
-<lux-autocomplete
-  luxLabel="Mein Autocomplete"
-  luxPlaceholder="Mein Placeholder"
-  luxOptionLabelProp="label"
-  [luxOptions]="options"
-  luxControlBinding="autocomplete"
->
-</lux-autocomplete>
+<div [formGroup]="myGroup">
+  <lux-autocomplete-ac
+    luxLabel="Mein Autocomplete"
+    luxPlaceholder="Mein Placeholder"
+    luxOptionLabelProp="label"
+    [luxOptions]="options"
+    luxControlBinding="autocomplete"
+  >
+  </lux-autocomplete-ac>
+</div>
 ```
