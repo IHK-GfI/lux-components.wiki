@@ -3,8 +3,6 @@
 In diesem Update Guide wird beschrieben, wie man die LUX-Components aktualisieren kann. Es handelt sich um inkrementelle Updates. D.h. alle Updates müssen in der korrekten Reihenfolge (Beispiel: 16.0.0 -> 16.0.1 -> 16.1.0 -> 16.1.1 ->...) ausgeführt werden und es darf kein Update übersprungen werden, da jedes Update neben der Versionsaktualisierung in der `package.json` auch potenziell weitere wichtige Änderungen enthalten kann, die sonst fehlen würden.
 
 - [Update Guide 16](#update-guide-16)
-  - [Wichtig](#wichtig)
-    - [Das Flex-Layout (_@angular/flex-layout_) wurde von Google entfernt](#das-flex-layout-angularflex-layout-wurde-von-google-entfernt)
   - [Versionen](#versionen)
     - [Version 16.0.0](#version-1600)
       - [Allgemein](#allgemein)
@@ -16,12 +14,6 @@ In diesem Update Guide wird beschrieben, wie man die LUX-Components aktualisiere
       - [Ergänzung für JAST-Projekte](#ergänzung-für-jast-projekte)
       - [Weiterführende Verweise bei Interesse oder Problemen](#weiterführende-verweise-bei-interesse-oder-problemen)
       - [Erklärung](#erklärung)
-
-## Wichtig
-
-### Das Flex-Layout (_@angular/flex-layout_) wurde von Google entfernt
-
-ToDo
 
 ## Versionen
 
@@ -38,10 +30,12 @@ Bitte zuerst die vollständige Anleitung lesen und danach mit dem Update beginne
 #### Schnittstellenbrechende Änderungen
 
 - Die Weiterentwicklung des Flex-Layouts (_@angular/flex-layout_) wurde von Google eingestellt. D.h. das Flex-Layout muss aus allen HTML-Templates entfernt werden.
+- Für die ToDos nach der Migration empfehlen wir folgende [Liste der Austauschmöglichkeiten für die entfallenen Direktiven](Replace-FxLayout-v16.md).
+- Hier ist eine Übersicht über alle neuen [Styling-Klassen](NewLayoutClasses-v16.md).
 
 #### Vor dem Update
 
-1. **Den Abschnitt [Wichtig](#wichtig) lesen!**
+1. **Den Abschnitt [Schnittstellenbrechende Änderungen](#schnittstellenbrechende-änderungen) lesen!**
 1. LUX-Components auf die letzte Version `15.x.x` (siehe [Version 15.x.x](update-guide-15)) aktualisieren.
 1. Node.js 18.x.x oder 20.x.x (bitte ausschließlich LTS-Versionen verwenden) aktualisieren und ab sofort verwenden.
 
@@ -81,7 +75,7 @@ Bitte zuerst die vollständige Anleitung lesen und danach mit dem Update beginne
 
    `npm install`
 
-1. Jetzt muss manuell das Flex-Layout auf den HTML-Templates entfernt werden. Siehe [Wichtig](#wichtig).
+1. Jetzt muss manuell das Flex-Layout auf den HTML-Templates entfernt werden. Siehe [Schnittstellenbrechende Änderungen](#schnittstellenbrechende-änderungen).
     1. Die Importe _import { FlexLayoutModule } from '@angular/flex-layout';_ entfernen.
     1. Alles mit _fx..._ aus den HTML-Templates.
     1. Alle _ngClass_ mit MediaQuery, wie z.B. _[ngClass.lt-md]_
