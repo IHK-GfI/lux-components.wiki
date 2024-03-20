@@ -10,6 +10,7 @@
       - [buttonConfiguration](#buttonconfiguration)
       - [rippleConfiguration](#rippleconfiguration)
       - [labelConfiguration](#labelconfiguration)
+      - [viewConfiguration](#viewconfiguration)
   - [Beispiele](#beispiele)
     - [1. Config](#1-config)
 
@@ -80,6 +81,13 @@ Dieser Service sollte dann vom Entwickler genutzt werden, wenn die Konfiguration
 | allUppercase | boolean  | Bestimmt, ob die Labels für LuxButtons, LuxLinks, LuxMenuItems, LuxStepper, LuxSideNavItem und LuxTabs immer Uppercase dargestellt werden.                                                |
 | notAppliedTo | string[] | Definiert ob alle o.g. Komponenten ihre Labels uppercase darstellen. Hier können Ausnahmen eingetragen werden. Dazu einfach den Selektor der Komponente hier eintragen. (z.B. 'lux-link') |
 
+#### viewConfiguration
+
+| Property      | Typ     | Beschreibung                                                                                                                   |
+| ------------- | ------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| centeredView  | boolean | Bestimmt, ob der Inhalt App-Headers-Ac und des App-Footers begrenzt und zentriert angezeigt wird, default = false.             |
+| centeredWidth | string  | Definiert die Max-Width (default = 1500px) des Inhaltes des App-Header-Ac und des App-Footers, falls centeredView = true gilt. |
+
 ## Beispiele
 
 ### 1. Config
@@ -99,6 +107,10 @@ const myConfiguration: LuxComponentsConfigParameters = {
     notAppliedTo: ["lux-menu-item", "lux-side-nav-item"],
   },
   cardExpansionAnimationActive: true,
+  viewConfiguration: {
+    centerdView: true,
+    centeredWidth: '1000px',
+  }
 };
 
 @NgModule({

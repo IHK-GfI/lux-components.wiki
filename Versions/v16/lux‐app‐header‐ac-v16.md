@@ -21,6 +21,7 @@
     - [1. Header mit User-Menu, Sprachwechsler und Navigations-Menu](#1-header-mit-user-menu-sprachwechsler-und-navigations-menu)
     - [2. Header mit individuellem Action-Menü](#2-header-mit-individuellem-action-menü)
     - [3. Verwenden des App-Icons als Favicon](#3-verwenden-des-app-icons-als-favicon)
+    - [4. Zentrierter Inhalt des App-Headers-AC](#4-zentrierter-inhalt-des-app-headers-ac)
 
 ## Overview / API
 
@@ -53,6 +54,8 @@ Darunter befindet sich Zeile in der die Nav-Bar angezeigt wird.
 | luxAriaTitleImageLabel     | string   | Aria-Label (z.B. für Screenreader) für das Titelimage. Wenn der Link zur Hauptseite führt, könnte man den Wert auch auf 'Brandlogo / Zur Hauptseite wechseln' ändern.                    |
 | luxLocaleSupported         | string[] | Array mit den unterstützten Sprachen. Die Sprachauswahl wird erst im App-Header angezeigt, wenn mindestens 2 Sprachen angegeben wurden.                                                  |
 | luxLocaleBaseHref          | string   | Der BaseHref, wie z.B. '/subdomain/'                                                                                                                                                     |
+| luxCenteredView            | boolean  | Flag um den Inhalt des Headers auf eine Max-Width zu beschränkt und bei grosser Screensize zentriert darzustellen, default = false. Empfehlung, diesen Wert über die config setzen.      |
+| luxCenteredWidth           | string   | Größenangabe für einen beschränkten und zentrierten Header-Inhalt, default = 1500px. Empfehlung, diesen Wert über die config setzen.                                                     |
 
 ### @Output
 
@@ -324,3 +327,26 @@ löschen und durch folgende Links ersetzen
 Hinweis: Den Pfad zum Assets-Ordner evtl. anpassen.
 
 Vgl. auch <https://wiki.selfhtml.org/wiki/Grafik/Favicon#SVG-Favicons>
+
+### 4. Zentrierter Inhalt des App-Headers-AC
+
+Empfehlung: Die Werte für luxCenteredView und luxCenteredWidth über eine Config-Datei zu setzen [vgl.](config-v16.md).
+Damit werden die selben Parameter auch beim App-Footer gesetzt.
+Die centeredWidth kann optional verändert werden (default=1500px).
+Aufgrund der unterschiedlichen Möglichkeiten der App-Gestaltung, muss in allen Fällen der Content-Bereich selbstständig angepasst werden.
+Dazu kann die layout-Klasse "lux-container" verwendet werden und z.B. dem Host-Element als Attribut übergeben werden.
+
+Bei der Verwendung von Mediaquerries, lux-tabs und lux-table ist das gewünschte Responsive Verhalten zu testen und gegebenenfalls anzupassen.
+
+Ts
+
+```typescript
+const myConfiguration: LuxComponentsConfigParameters = {
+ 
+  viewConfiguration: {
+    centerdView: true,
+    centeredWidth: '1000px',
+  }
+};
+
+```

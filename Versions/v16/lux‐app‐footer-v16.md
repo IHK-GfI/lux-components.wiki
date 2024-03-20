@@ -13,7 +13,9 @@
   - [Classes / Interfaces](#classes--interfaces)
     - [LuxAppFooterButtonInfo](#luxappfooterbuttoninfo)
     - [LuxAppFooterLinkInfo](#luxappfooterlinkinfo)
-  - [Beispiel](#beispiel)
+  - [Beispiele](#beispiele)
+    - [1. Footerbuttons definieren](#1-footerbuttons-definieren)
+    - [2. Zentrierter Inhalt des App-Footers](#2-zentrierter-inhalt-des-app-footers)
 
 ## Overview / API
 
@@ -26,10 +28,12 @@
 
 ### @Input
 
-| Name                   | Typ    | Beschreibung                                                                                                                                               |
-| ---------------------- | ------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| luxVersion             | string | Ein App-Version (z.B. 1.0.0). Die Version wird allerdings nur in Bildschirmbreiten >= 1920px dargestellt.                                                  |
-| luxAriaRoleFooterLabel | string | Aria-Label (z.B. für Screenreader) für das `role`-Attribut mit dem Wert `contentinfo`. Wird der Wert geleert (''), dann wird kein `role`-Attribut gesetzt. |
+| Name                   | Typ     | Beschreibung                                                                                                                                                                        |
+| ---------------------- | ------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| luxVersion             | string  | Ein App-Version (z.B. 1.0.0). Die Version wird allerdings nur in Bildschirmbreiten >= 1920px dargestellt.                                                                           |
+| luxAriaRoleFooterLabel | string  | Aria-Label (z.B. für Screenreader) für das `role`-Attribut mit dem Wert `contentinfo`. Wird der Wert geleert (''), dann wird kein `role`-Attribut gesetzt.                          |
+| luxCenteredView        | boolean | Flag um den Inhalt des Headers auf eine Max-Width zu beschränkt und bei grosser Screensize zentriert darzustellen, default = false. Empfehlung, diesen Wert über die config setzen. |
+| luxCenteredWidth       | string  | Größenangabe für einen beschränkten und zentrierten Header-Inhalt, default = 1500px. Empfehlung, diesen Wert über die config setzen.                                                |
 
 ### @ViewChild
 
@@ -116,7 +120,9 @@ Die Klasse bietet über die statische `generateInfo`-Methode eine Factory-Method
 | alwaysVisible | boolean | Unabhängig von allen Faktoren diesen Eintrag anzeigen.                   |
 | blank         | boolean | Ermöglicht es, einen externen Link in einem neuen Tab zu öffnen.         |
 
-## Beispiel
+## Beispiele
+
+### 1. Footerbuttons definieren
 
 ![Beispielbild 01](lux‐app‐footer-v16-img-01.png)
 
@@ -192,4 +198,27 @@ Html
   <lux-app-content></lux-app-content>
   <lux-app-footer></lux-app-footer>
 </div>
+```
+
+### 2. Zentrierter Inhalt des App-Footers
+
+Empfehlung: Die Werte für luxCenteredView und luxCenteredWidth über eine Config-Datei zu setzen [vgl.](config-v16.md).
+Damit werden die selben Parameter auch beim App-Header-Ac gesetzt.
+Die centeredWidth kann optional verändert werden (default=1500px).
+Aufgrund der unterschiedlichen Möglichkeiten der App-Gestaltung, muss in allen Fällen der Content-Bereich selbstständig angepasst werden.
+Dazu kann die layout-Klasse "lux-container" verwendet werden und z.B. dem Host-Element als Attribut übergeben werden.
+
+Bei der Verwendung von Mediaquerries, lux-tabs und lux-table ist das gewünschte Responsive Verhalten zu testen und gegebenenfalls anzupassen.
+
+Ts
+
+```typescript
+const myConfiguration: LuxComponentsConfigParameters = {
+ 
+  viewConfiguration: {
+    centerdView: true,
+    centeredWidth: '1000px',
+  }
+};
+
 ```
