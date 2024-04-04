@@ -19,6 +19,7 @@
     - [Markdown-Module](#markdown-module)
     - [Pipes-Module](#pipes-module)
     - [Popup-Module](#popup-module)
+    - [Tour-Hint-Module](#tour-hint-module)
     - [Tenant-Logo](#tenant-logo)
   - [Util](#util)
 
@@ -143,6 +144,10 @@ Es wird empfohlen, das Layout mit den Components aus dem [Layout-Module](#layout
 
 - [lux-dialog](lux‐dialog-v16)
 - [lux-snackbar](lux‐snackbar-v16)
+
+### Tour-Hint-Module
+
+- [lux-tour-hint](lux-tour-hint-v16)
 
 ### Tenant-Logo
 
