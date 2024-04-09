@@ -1,6 +1,6 @@
 # LUX-List
 
-![Beispielbild LUX-List](lux‐list-v15-img.png)
+![Beispielbild LUX-List](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v15/lux‐list-v15-img.png)
 
 - [LUX-List](#lux-list)
   - [Overview / API](#overview--api)
@@ -112,7 +112,7 @@ Diese Component umfasst den eigentlichen Inhalt des Listeneintrags.
 
 ### 1. Liste (gefüllt)
 
-![Beispielbild 01](lux‐list-v15-img-01.gif)
+![Beispielbild 01](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v15/lux‐list-v15-img-01.gif)
 
 Ts
 
@@ -153,7 +153,7 @@ Html
 
 ### 2. Liste (leer)
 
-![Beispielbild 02](lux‐list-v15-img-02.png)
+![Beispielbild 02](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v15/lux‐list-v15-img-02.png)
 
 Ts
 

@@ -1,6 +1,6 @@
 # LUX-Layout-Form-Row
 
-![Beispielbild LUX-Layout-Form-Row](lux‐layout‐form‐row-v15-3-spaltig-desktop.png)
+![Beispielbild LUX-Layout-Form-Row](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v15/lux‐layout‐form‐row-v15-3-spaltig-desktop.png)
 
 - [LUX-Layout-Form-Row](#lux-layout-form-row)
   - [Overview / API](#overview--api)
@@ -257,11 +257,11 @@ const myConfiguration: LuxComponentsConfigParameters = {
 
 Desktop
 
-![Beispielbild 2-Spaltenlayout](lux‐layout‐form‐row-v15-2-spaltig-desktop.png)
+![Beispielbild 2-Spaltenlayout](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v15/lux‐layout‐form‐row-v15-2-spaltig-desktop.png)
 
 Mobile
 
-![Beispielbild 2-Spaltenlayout](lux‐layout‐form‐row-v15-2-spaltig-mobile.png)
+![Beispielbild 2-Spaltenlayout](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v15/lux‐layout‐form‐row-v15-2-spaltig-mobile.png)
 
 HTML
 
@@ -292,11 +292,11 @@ HTML
 
 Desktop
 
-![Beispielbild 3-Spaltenlayout](lux‐layout‐form‐row-v15-3-spaltig-desktop.png)
+![Beispielbild 3-Spaltenlayout](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v15/lux‐layout‐form‐row-v15-3-spaltig-desktop.png)
 
 Mobile
 
-![Beispielbild 3-Spaltenlayout](lux‐layout‐form‐row-v15-3-spaltig-mobile.png)
+![Beispielbild 3-Spaltenlayout](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v15/lux‐layout‐form‐row-v15-3-spaltig-mobile.png)
 
 HTML
 

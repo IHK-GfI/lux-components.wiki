@@ -23,7 +23,7 @@
 
 ## Beispiel
 
-![Beispielbild 01](lux‐label-v15-img-01.png)
+![Beispielbild 01](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v15/lux‐label-v15-img-01.png)
 
 Html
 

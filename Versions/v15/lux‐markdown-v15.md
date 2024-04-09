@@ -1,6 +1,6 @@
 # LUX-Markdown
 
-![Beispielbild LUX-Markdown](lux‐markdown-v15-img.png)
+![Beispielbild LUX-Markdown](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v15/lux‐markdown-v15-img.png)
 
 - [LUX-Markdown](#lux-markdown)
   - [Overview / API](#overview--api)
@@ -40,7 +40,7 @@ werden.
 
 ## Beispiel
 
-![Beispielbild 01](lux‐markdown-v15-img-01.png)
+![Beispielbild 01](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v15/lux‐markdown-v15-img-01.png)
 
 Ts
 

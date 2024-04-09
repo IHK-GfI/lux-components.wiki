@@ -1,6 +1,6 @@
 # LUX-Accordion
 
-![Beispielbild LUX-Accordion](lux‐accordion-v15-img.png)
+![Beispielbild LUX-Accordion](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v15/lux‐accordion-v15-img.png)
 
 - [LUX-Accordion](#lux-accordion)
   - [Overview / API](#overview--api)
@@ -108,7 +108,7 @@ die unterhalb des Inhalts angezeigt werden.
 
 ### 1. Accordion
 
-![Beispielbild 01](lux‐accordion-v15-img-01.png)
+![Beispielbild 01](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v15/lux‐accordion-v15-img-01.png)
 
 Html
 
@@ -172,7 +172,7 @@ Html
 
 ### 2. Panel
 
-![Beispielbild 02](lux‐accordion-v15-img-02.png)
+![Beispielbild 02](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v15/lux‐accordion-v15-img-02.png)
 
 Html
 

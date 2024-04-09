@@ -1,6 +1,6 @@
 # LUX-Link
 
-![Beispielbild LUX-Link](lux‐link-v15-img.png)
+![Beispielbild LUX-Link](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v15/lux‐link-v15-img.png)
 
 - [LUX-Link](#lux-link)
   - [Overview / API](#overview--api)
@@ -49,7 +49,7 @@
 
 ### 1. Normale Links
 
-![Beispielbild 01](lux‐link-v15-img-01.png)
+![Beispielbild 01](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v15/lux‐link-v15-img-01.png)
 
 Html
 
@@ -74,7 +74,7 @@ Html
 
 ### 2. Flat Links
 
-![Beispielbild 02](lux‐link-v15-img-02.png)
+![Beispielbild 02](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v15/lux‐link-v15-img-02.png)
 
 Html
 
@@ -106,7 +106,7 @@ Html
 
 ### 2. Links mit Icons
 
-![Beispielbild 03](lux‐link-v15-img-03.png)
+![Beispielbild 03](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v15/lux‐link-v15-img-03.png)
 
 Html
 

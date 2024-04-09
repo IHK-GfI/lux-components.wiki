@@ -1,6 +1,6 @@
 # LUX-Lookup-Combobox
 
-![Beispielbild LUX-Lookup-Combobox](lux‐lookup‐autocomplete-v15-img.png)
+![Beispielbild LUX-Lookup-Combobox](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v15/lux‐lookup‐autocomplete-v15-img.png)
 
 - [LUX-Lookup-Combobox](#lux-lookup-combobox)
   - [Overview / API](#overview--api)
@@ -151,7 +151,7 @@ Definiert welche Optionen es gibt, um ungültige Einträge zu behandeln.
 
 ### 1. Simple Lookup-Combobox
 
-![Beispielbild 01](lux‐lookup‐combobox-v15-img-01.png)
+![Beispielbild 01](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v15/lux‐lookup‐combobox-v15-img-01.png)
 
 Ts
 
@@ -198,7 +198,7 @@ Html
 
 ### 2. Custom Styling
 
-![Beispielbild 02](lux‐lookup‐combobox-v15-img-02.png)
+![Beispielbild 02](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v15/lux‐lookup‐combobox-v15-img-02.png)
 
 Ts
 
