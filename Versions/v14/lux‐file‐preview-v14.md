@@ -1,7 +1,7 @@
 # LUX-File-Preview
 
-![Beispielbild LUX-File-Preview](lux‐file‐preview-v14-img.png)
-![Beispielbild LUX-File-Preview](lux‐file‐preview-v14-img2.png)
+![Beispielbild LUX-File-Preview](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐file‐preview-v14-img.png)
+![Beispielbild LUX-File-Preview](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐file‐preview-v14-img2.png)
 
 - [LUX-File-Preview](#lux-file-preview)
   - [Overview / API](#overview--api)
@@ -63,8 +63,8 @@ Bevor die LuxFilePreview verwendet werden kann, muss das Projekt einmalig angepa
 
 Wichtig! Bitte alle Hinweise auf dem Tab "Overview / API" beachten!!!
 
-![Beispielbild 01-01](lux‐file‐preview-v14-img-01-01.png)
-![Beispielbild 01-02](lux‐file‐preview-v14-img-01-02.png)
+![Beispielbild 01-01](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐file‐preview-v14-img-01-01.png)
+![Beispielbild 01-02](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐file‐preview-v14-img-01-02.png)
 
 Ts
 

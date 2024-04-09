@@ -1,6 +1,6 @@
 # LUX-Menu
 
-![Beispielbild LUX-Menu](lux‐menu-v14-img.png)
+![Beispielbild LUX-Menu](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐menu-v14-img.png)
 
 - [LUX-Menu](#lux-menu)
   - [Overview / API](#overview--api)
@@ -78,7 +78,7 @@
 
 ### 1. Einfaches Menü
 
-![Beispielbild 01](lux‐menu-v14-img-01.png)
+![Beispielbild 01](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐menu-v14-img-01.png)
 
 Ts
 
@@ -112,7 +112,7 @@ Html
 
 ### 2. Extendedmenü (linksbündig)
 
-![Beispielbild 02](lux‐menu-v14-img-02.png)
+![Beispielbild 02](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐menu-v14-img-02.png)
 
 Ts
 
@@ -151,7 +151,7 @@ Html
 
 ### 3. Extendedmenü (rechtsbündig)
 
-![Beispielbild 03](lux‐menu-v14-img-03.png)
+![Beispielbild 03](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐menu-v14-img-03.png)
 
 Ts
 

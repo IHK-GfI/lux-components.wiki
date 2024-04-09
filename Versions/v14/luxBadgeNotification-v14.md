@@ -1,6 +1,6 @@
 # luxBadgeNotification
 
-![Beispielbild LUX-Badge-Notification](luxBadgeNotification-v14-img.png)
+![Beispielbild LUX-Badge-Notification](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/luxBadgeNotification-v14-img.png)
 
 - [luxBadgeNotification](#luxbadgenotification)
   - [Overview / API](#overview--api)
@@ -33,7 +33,7 @@
 
 ## Beispiel
 
-![Beispielbild 01](luxBadgeNotification-v14-img-01.png)
+![Beispielbild 01](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/luxBadgeNotification-v14-img-01.png)
 
 Html
 

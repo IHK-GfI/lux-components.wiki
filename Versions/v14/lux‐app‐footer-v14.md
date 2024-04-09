@@ -1,6 +1,6 @@
 # LUX-App-Footer
 
-![Beispielbild LUX-App-Footer](lux‐app‐footer-v14-img.png)
+![Beispielbild LUX-App-Footer](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐app‐footer-v14-img.png)
 
 - [LUX-App-Footer](#lux-app-footer)
   - [Overview / API](#overview--api)
@@ -118,7 +118,7 @@ Die Klasse bietet über die statische `generateInfo`-Methode eine Factory-Method
 
 ## Beispiel
 
-![Beispielbild 01](lux‐app‐footer-v14-img-01.png)
+![Beispielbild 01](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐app‐footer-v14-img-01.png)
 
 Ts
 

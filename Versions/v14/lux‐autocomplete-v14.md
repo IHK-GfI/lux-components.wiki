@@ -1,6 +1,6 @@
 # LUX-autocomplete
 
-![Beispielbild LUX-Autocomplete](lux‐autocomplete-v14-img.png)
+![Beispielbild LUX-Autocomplete](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐autocomplete-v14-img.png)
 
 - [LUX-autocomplete](#lux-autocomplete)
   - [Overview / API](#overview--api)
@@ -70,7 +70,7 @@
 
 ### 1. Ohne Formular
 
-![Beispielbild 01](lux‐autocomplete-v14-img-01.png)
+![Beispielbild 01](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐autocomplete-v14-img-01.png)
 
 Ts
 
@@ -99,7 +99,7 @@ Html
 
 ### 2. Mit Formular
 
-![Beispielbild 02](lux‐autocomplete-v14-img-02.png)
+![Beispielbild 02](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐autocomplete-v14-img-02.png)
 
 Ts
 
@@ -131,7 +131,7 @@ Html
 
 ### 3. Mit Suffix und Präfix
 
-![Beispielbild 03](lux‐autocomplete-v14-img-03.png)
+![Beispielbild 03](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐autocomplete-v14-img-03.png)
 
 Ts
 
@@ -167,7 +167,7 @@ Html
 
 ### 4. Einfaches String-Array als Optionen
 
-![Beispielbild 04](lux‐autocomplete-v14-img-04.png)
+![Beispielbild 04](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐autocomplete-v14-img-04.png)
 
 Ts
 

@@ -1,6 +1,6 @@
 # LUX-Divider
 
-![Beispielbild LUX-Divider](lux‐divider-v14-img.png)
+![Beispielbild LUX-Divider](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐divider-v14-img.png)
 
 - [LUX-Divider](#lux-divider)
   - [Overview / API](#overview--api)
@@ -30,7 +30,7 @@
 
 ### 1. Horizontal Divider
 
-![Beispielbild 01](lux‐divider-v14-img-01.png)
+![Beispielbild 01](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐divider-v14-img-01.png)
 
 Html
 
@@ -44,7 +44,7 @@ Html
 
 ### 2. Vertical Divider
 
-![Beispielbild 01](lux‐divider-v14-img-01.png)
+![Beispielbild 01](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐divider-v14-img-01.png)
 
 Html
 

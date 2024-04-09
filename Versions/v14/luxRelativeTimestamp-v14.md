@@ -1,6 +1,6 @@
 # luxRelativeTimestamp
 
-![Beispielbild LUX-Relative-Timestamp](luxRelativeTimestamp-v14-img.png)
+![Beispielbild LUX-Relative-Timestamp](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/luxRelativeTimestamp-v14-img.png)
 
 - [luxRelativeTimestamp](#luxrelativetimestamp)
   - [Overview / API](#overview--api)

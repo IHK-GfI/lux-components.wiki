@@ -1,6 +1,6 @@
 # LUX-Checkbox-Container-Ac
 
-![Beispielbild LUX-Checkbox-Container](lux‐checkbox‐container‐ac-v14-img.png)
+![Beispielbild LUX-Checkbox-Container](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐checkbox‐container‐ac-v14-img.png)
 
 - [LUX-Checkbox-Container-Ac](#lux-checkbox-container-ac)
   - [Overview / API](#overview--api)
@@ -32,7 +32,7 @@ Diese Komponente bietet einen einfachen Layout-Container um mehrer Checkboxen an
 
 ### 1. Checkbox-Container mit einem Label
 
-![Beispielbild 01](lux‐checkbox‐container‐ac-v14-img-01.png)
+![Beispielbild 01](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐checkbox‐container‐ac-v14-img-01.png)
 
 Html
 
@@ -47,7 +47,7 @@ Html
 
 ### 2. Mehrere Container in einem css-Grid
 
-![Beispielbild 02](lux‐checkbox‐container‐ac-v14-img-02.png)
+![Beispielbild 02](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐checkbox‐container‐ac-v14-img-02.png)
 
 Html
 

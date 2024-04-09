@@ -1,6 +1,6 @@
 # LUX-Button
 
-![Beispielbild LUX-Button](lux‐button-v14-img.png)
+![Beispielbild LUX-Button](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐button-v14-img.png)
 
 - [LUX-Button](#lux-button)
   - [Overview / API](#overview--api)
@@ -68,7 +68,7 @@ Grundlegende Regeln zum Umgang mit buttons sind:
 
 ### 1. Normale Buttons
 
-![Beispielbild 01](lux‐button-v14-img-01.png)
+![Beispielbild 01](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐button-v14-img-01.png)
 
 Ts
 
@@ -108,7 +108,7 @@ Html
 
 ### 2. Raised Buttons
 
-![Beispielbild 02](lux‐button-v14-img-02.png)
+![Beispielbild 02](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐button-v14-img-02.png)
 
 Ts
 
@@ -150,7 +150,7 @@ Html
 
 ### 3. Buttons mit Icons
 
-![Beispielbild 03](lux‐button-v14-img-03.png)
+![Beispielbild 03](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐button-v14-img-03.png)
 
 Ts
 
@@ -197,7 +197,7 @@ Html
 
 ### 4. Runde Buttons
 
-![Beispielbild 04](lux‐button-v14-img-04.png)
+![Beispielbild 04](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐button-v14-img-04.png)
 
 Ts
 

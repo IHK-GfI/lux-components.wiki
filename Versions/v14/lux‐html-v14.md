@@ -1,6 +1,6 @@
 # LUX-Html
 
-![Beispielbild LUX-Html](lux‐html-v14-img.png)
+![Beispielbild LUX-Html](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐html-v14-img.png)
 
 - [LUX-Html](#lux-html)
   - [Overview / API](#overview--api)
@@ -56,7 +56,7 @@ Diese Klasse ermöglicht die Konfiguration beim Sanitizing.
 
 ## Beispiel
 
-![Beispielbild 01](lux‐html-v14-img-01.png)
+![Beispielbild 01](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐html-v14-img-01.png)
 
 Ts
 

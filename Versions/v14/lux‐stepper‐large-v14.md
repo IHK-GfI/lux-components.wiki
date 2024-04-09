@@ -2,7 +2,7 @@
 
 Desktop:
 
-![Beispielbild LUX-Stepper-Large](lux‐stepper‐large-v14-img.png)
+![Beispielbild LUX-Stepper-Large](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐stepper‐large-v14-img.png)
 
 Mobile:
 
@@ -143,7 +143,7 @@ Es gibt die folgenden Konstanten für die Standardkonfigurationen:
 
 ### 1. Stepper mit einem Step als ausgelagerte Komponente
 
-![Beispielbild 01](lux‐stepper‐large-v14-img-01.png)
+![Beispielbild 01](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v14/lux‐stepper‐large-v14-img-01.png)
 
 Ts: ExampleComponent
 
