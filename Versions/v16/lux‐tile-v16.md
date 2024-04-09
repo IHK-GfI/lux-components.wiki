@@ -1,6 +1,6 @@
 # LUX-Tile
 
-![Beispielbild LUX-Tile](lux‐tile-v16-img.png)
+![Beispielbild LUX-Tile](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v16/lux‐tile-v16-img.png)
 
 - [LUX-Tile](#lux-tile)
   - [Overview / API](#overview--api)
@@ -49,7 +49,7 @@ Grundlegende Regeln zum Umgang mit Tile's sind:
 
 ### 1. Kachel mit Icon
 
-![Beispielbild 01](lux‐tile-v16-img-01.png)
+![Beispielbild 01](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v16/lux‐tile-v16-img-01.png)
 
 Html
 
@@ -61,7 +61,7 @@ Html
 
 ### 2. Kachel mit Bild
 
-![Beispielbild 02](lux‐tile-v16-img-02.png)
+![Beispielbild 02](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v16/lux‐tile-v16-img-02.png)
 
 Html
 
@@ -77,7 +77,7 @@ Html
 
 ### 3. Kachel mit Marker
 
-![Beispielbild 03](lux‐tile-v16-img-03.png)
+![Beispielbild 03](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v16/lux‐tile-v16-img-03.png)
 
 Html
 
@@ -97,7 +97,7 @@ Html
 
 ### 4. Kachel mit Zahl
 
-![Beispielbild 04](lux‐tile-v16-img-04.png)
+![Beispielbild 04](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v16/lux‐tile-v16-img-04.png)
 
 Html
 

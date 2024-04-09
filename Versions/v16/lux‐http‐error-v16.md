@@ -1,6 +1,6 @@
 # LUX-Http-Error
 
-![Beispielbild LUX-Http-Error](lux‐http‐error-v16-img.png)
+![Beispielbild LUX-Http-Error](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v16/lux‐http‐error-v16-img.png)
 
 - [LUX-Http-Error](#lux-http-error)
   - [Overview / API](#overview--api)
@@ -29,7 +29,7 @@ LuxHttpErrorComponent benutzt die [lux-message-box](lux‐message‐box-v16) zur
 
 ### 1. LuxHttpErrorInterceptors
 
-![Beispielbild 01](lux‐http‐error-v16-img-01.png)
+![Beispielbild 01](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v16/lux‐http‐error-v16-img-01.png)
 
 Ts
 
@@ -54,7 +54,7 @@ Html
 
 ### 2. Fehler pushen
 
-![Beispielbild 02](lux‐http‐error-v16-img-02.png)
+![Beispielbild 02](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v16/lux‐http‐error-v16-img-02.png)
 
 Ts
 

@@ -1,6 +1,6 @@
 ﻿# Lux-Tour-Hint
 
-![Beispielbild LUX-Tour-Hint](lux‐tour-hint-v16-img.png)
+![Beispielbild LUX-Tour-Hint](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v16/lux‐tour-hint-v16-img.png)
 
 - [Lux-Tour-Hint](#lux-tour-hint)
   - [Overview / API](#overview--api)
@@ -78,7 +78,7 @@ Eigene Dialog-Component müssen diese Klasse via Dependency-Injection besitzen, 
 
 ### 1. Einfacher Hinweis, der sich auf ein Element bezieht
 
-![Beispielbild 01](lux‐tour-hint-v16-img-01.png)
+![Beispielbild 01](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v16/lux‐tour-hint-v16-img-01.png)
 
 Hier ist es wichtig, dass die 'targetId' in der Konfiguration mit der id des auszuwählenden Elementes übereinstimmt.
 
@@ -111,9 +111,9 @@ Html
 
 ### 2. Einfache Tour über mehrere Elemente
 
-![Beispielbild 02](lux‐tour-hint-v16-img-02.png)
-![Beispielbild 03](lux‐tour-hint-v16-img-03.png)
-![Beispielbild 04](lux‐tour-hint-v16-img-04.png)
+![Beispielbild 02](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v16/lux‐tour-hint-v16-img-02.png)
+![Beispielbild 03](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v16/lux‐tour-hint-v16-img-03.png)
+![Beispielbild 04](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v16/lux‐tour-hint-v16-img-04.png)
 
 Ts
 
@@ -173,7 +173,7 @@ Html
 
 ### 3. Hinweis oder Tour ohne 'Nicht wieder anzeigen'
 
-![Beispielbild 05](lux‐tour-hint-v16-img-05.png)
+![Beispielbild 05](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v16/lux‐tour-hint-v16-img-05.png)
 
 Hierfür kann bei dem Öffnen der Tour-Hint Komponente einfach ein 'false' als 2. Parameter mitgegeben werden:
 

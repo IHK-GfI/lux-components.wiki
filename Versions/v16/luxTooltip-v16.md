@@ -1,6 +1,6 @@
 # luxTooltip
 
-![Beispielbild LUX-Tooltip](luxTooltip-v16-img.png)
+![Beispielbild LUX-Tooltip](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v16/luxTooltip-v16-img.png)
 
 - [luxTooltip](#luxtooltip)
   - [Overview / API](#overview--api)
@@ -30,7 +30,7 @@
 
 ## Beispiel
 
-![Beispielbild 01](luxTooltip-v16-img-01.png)
+![Beispielbild 01](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v16/luxTooltip-v16-img-01.png)
 
 Html
 

@@ -1,6 +1,6 @@
 # LUX-Master-Detail
 
-![Beispielbild LUX-Master-Detail-Ac](lux‐master‐detail‐ac-v16-img.png)
+![Beispielbild LUX-Master-Detail-Ac](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v16/lux‐master‐detail‐ac-v16-img.png)
 
 - [LUX-Master-Detail](#lux-master-detail)
   - [Overview / API](#overview--api)

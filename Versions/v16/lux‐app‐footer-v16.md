@@ -1,6 +1,6 @@
 # LUX-App-Footer
 
-![Beispielbild LUX-App-Footer](lux‐app‐footer-v16-img.png)
+![Beispielbild LUX-App-Footer](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v16/lux‐app‐footer-v16-img.png)
 
 - [LUX-App-Footer](#lux-app-footer)
   - [Overview / API](#overview--api)
@@ -124,7 +124,7 @@ Die Klasse bietet über die statische `generateInfo`-Methode eine Factory-Method
 
 ### 1. Footerbuttons definieren
 
-![Beispielbild 01](lux‐app‐footer-v16-img-01.png)
+![Beispielbild 01](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v16/lux‐app‐footer-v16-img-01.png)
 
 Ts
 
