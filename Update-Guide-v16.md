@@ -30,7 +30,7 @@ Bitte zuerst die vollständige Anleitung lesen und danach mit dem Update beginne
 #### Schnittstellenbrechende Änderungen
 
 - Die Weiterentwicklung des Flex-Layouts (_@angular/flex-layout_) wurde von Google eingestellt. D.h. das Flex-Layout muss aus allen HTML-Templates entfernt werden.
-- Für die ToDos nach der Migration empfehlen wir folgende [Liste der Austauschmöglichkeiten für die entfallenen Direktiven](feplace-fxLayout-v16).
+- Für die ToDos nach der Migration empfehlen wir folgende [Liste der Austauschmöglichkeiten für die entfallenen Direktiven](replace-fxLayout-v16).
 - Hier ist eine Übersicht über alle neuen [Styling-Klassen](newlayoutclasses-v16).
 
 #### Vor dem Update

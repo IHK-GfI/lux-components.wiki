@@ -36,6 +36,9 @@ Details befinden sich auf der [Config](config-v16)-Seite.
 
 Es wird empfohlen, das Layout mit den Components aus dem [Layout-Module](#layout-module) zu erstellen.
 
+- [Styling-Klassen](newlayoutclasses-v16)
+- [Liste der Austauschmöglichkeiten für die entfallenen Direktiven](replace-fxLayout-v16)
+
 ## Modules
 
 ### Action-Module
