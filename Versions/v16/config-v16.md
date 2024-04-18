@@ -118,7 +118,7 @@ In der Konfiguration in der _app.module.ts_ muss der Logo-Ordner eingetragen wer
 ```ts
 const myConfiguration: LuxComponentsConfigParameters = {
   ...
-  tenantLogoLookupServiceUrl: 'https://cdn.abc.de/tenant-logos/',
+  tenantLogoLookupServiceUrl: 'https://[my-domain].de/tenant-logos/',
   ...
 };
 ```
@@ -134,7 +134,7 @@ Damit die Icons mit der App ausgeliefert werden können, müssen folgende Einste
 Abhängigkeit in der _package.json_ hinzufügen:
 
 ```json
-"pependencies": {
+"dependencies": {
   "@ihk-gfi/lux-components-icons-and-fonts": "x.x.x",
 }
 ```
@@ -180,7 +180,7 @@ Damit die Icons über ein CDN geladen werden können, müssen folgende Einstellu
 Abhängigkeit in der _package.json_ hinzufügen, falls noch nicht vorhanden:
 
 ```json
-"pependencies": {
+"dependencies": {
   "@ihk-gfi/lux-components-icons-and-fonts": "x.x.x",
 }
 ```
@@ -230,7 +230,7 @@ Die Konfiguration in der _app.module.ts_ muss wie folgt angepasst werden:
 ```ts
 const myConfiguration: LuxComponentsConfigParameters = {
   ...
-  iconBasePath: 'https://cdn.abc.de/lux-components/icons-and-fonts/v1.8.0/',
+  iconBasePath: 'https://[my-domain].de/lux-components/icons-and-fonts/v1.8.0/',
   ...
 };
 ```
@@ -240,7 +240,7 @@ Derselbe Pfad muss in der _styles.scss_ eingesetzt werden:
 ```scss
 @import '@ihk-gfi/lux-components-theme/src/base/luxfonts';
 
-$basepath: 'https://cdn.abc.de/lux-components/icons-and-fonts/v1.8.0/';
+$basepath: 'https://[my-domain].de/lux-components/icons-and-fonts/v1.8.0/';
 
 @include web-fonts($basepath);
 ```
@@ -248,7 +248,7 @@ $basepath: 'https://cdn.abc.de/lux-components/icons-and-fonts/v1.8.0/';
 D.h. die Icons and Fonts müssen nicht mit der App ausgeliefert werden. Sie werden direkt vom CDN-Server geladen.
 
 Im CDN müssen die Icons in den Unterordner _assets_ angelegt werden.
-Z.B. _`https://cdn.abc.de/lux-components/icons-and-fonts/v1.8.0/assets/icons/Interface-Essentials/Validation/interface-validation-check-circle--checkmark-addition-circle-success-check-validation-add-form.svg`_
+Z.B. _`https://[my-domain].de/lux-components/icons-and-fonts/v1.8.0/assets/icons/Interface-Essentials/Validation/interface-validation-check-circle--checkmark-addition-circle-success-check-validation-add-form.svg`_
 
 ## Beispiele
 
