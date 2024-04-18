@@ -7,6 +7,9 @@
     - [Allgemein](#allgemein)
     - [@Input](#input)
   - [Styleguide](#styleguide)
+  - [Konfiguration](#konfiguration)
+    - [Icons mit der App ausliefern](#icons-mit-der-app-ausliefern)
+    - [Icons über ein CDN laden](#icons-über-ein-cdn-laden)
   - [Beispiele](#beispiele)
     - [1. Simple Icons](#1-simple-icons)
       - [Default-Icon ohne Hintergrund](#default-icon-ohne-hintergrund)
@@ -48,6 +51,16 @@
 Grundlegende Regeln zum Umgang mit Icons sind:
 
 - Die Icons sollen innerhalb einer App einheitlich eingerückt sein.
+
+## Konfiguration
+
+### Icons mit der App ausliefern
+
+Siehe [LUX-Components-Config](config-v16#icons-mit-der-app-ausliefern).
+
+### Icons über ein CDN laden
+
+Siehe [LUX-Components-Config](config-v16#icons-über-ein-cdn-laden).
 
 ## Beispiele
 

@@ -11,6 +11,12 @@
       - [rippleConfiguration](#rippleconfiguration)
       - [labelConfiguration](#labelconfiguration)
       - [viewConfiguration](#viewconfiguration)
+      - [tenantLogoLookupServiceUrl](#tenantlogolookupserviceurl)
+        - [Logos mit der App ausliefern](#logos-mit-der-app-ausliefern)
+        - [Logos über ein CDN laden](#logos-über-ein-cdn-laden)
+      - [iconBasePath](#iconbasepath)
+        - [Icons mit der App ausliefern](#icons-mit-der-app-ausliefern)
+        - [Icons über ein CDN laden](#icons-über-ein-cdn-laden)
   - [Beispiele](#beispiele)
     - [1. Config](#1-config)
 
@@ -50,11 +56,12 @@ Dieser Service sollte dann vom Entwickler genutzt werden, wenn die Konfiguration
 | ----------------------------- | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | generateLuxTagIds?            | boolean | Bestimmt, ob die LuxTagIds (und dazugehörende) Warnungen generiert werden.                                                                                                                  |
 | displayLuxConsoleLogs?        | boolean | Bestimmt, ob die Ausgaben des LuxConsoleService in die Developer-Console des Browsers geschrieben werden.                                                                                   |
-| lookupServiceUrl?             | string  | Bestimmt die URL des Lookup-Services für die LookupComponents.                                                                                                                              |
+| lookupServiceUrl?             | string  | Bestimmt den Basepfad des Lookup-Services für die LookupComponents.                                                                                                                         |
 | labelConfiguration?           | Object  | Bestimmt, ob die Labels für LuxButtons, LuxLinks, LuxMenuItems, LuxStepper, LuxSideNavItem und LuxTabs immer Uppercase dargestellt werden. Siehe [labelConfiguration](#labelconfiguration). |
 | cardExpansionAnimationActive? | boolean | Flag, um die Ausklappanimationen von LuxCards zu aktivieren bzw. zu deaktivieren.                                                                                                           |
 | rippleConfiguration?          | Object  | Bestimmt die globalen Einstellungen für die Animationen der LuxRipple-Direktiven. Siehe [rippleConfiguration](#rippleconfiguration).                                                        |
 | iconBasePath?                 | string  | Bestimmt den Basepfad der LUX-Icons.                                                                                                                                                        |
+| tenantLogoLookupServiceUrl    | string  | Bestimmt den Basepfad der Tenantlogos.                                                                                                                                                      |
 
 #### buttonConfiguration
 
@@ -87,6 +94,161 @@ Dieser Service sollte dann vom Entwickler genutzt werden, wenn die Konfiguration
 | ------------- | ------- | ------------------------------------------------------------------------------------------------------------------------------ |
 | centeredView  | boolean | Bestimmt, ob der Inhalt App-Headers-Ac und des App-Footers begrenzt und zentriert angezeigt wird, default = false.             |
 | centeredWidth | string  | Definiert die Max-Width (default = 1500px) des Inhaltes des App-Header-Ac und des App-Footers, falls centeredView = true gilt. |
+
+#### tenantLogoLookupServiceUrl
+
+##### Logos mit der App ausliefern
+
+In der Konfiguration in der _app.module.ts_ muss der Logo-Ordner eingetragen werden:
+
+```ts
+const myConfiguration: LuxComponentsConfigParameters = {
+  ...
+  tenantLogoLookupServiceUrl: '/assets/tenant-logos/',
+  ...
+};
+```
+
+Die Logos müssen in den _src/assets/tenant-logos_-Ordner kopiert und mit der App ausgeliefert werden.
+
+##### Logos über ein CDN laden
+
+In der Konfiguration in der _app.module.ts_ muss der Logo-Ordner eingetragen werden:
+
+```ts
+const myConfiguration: LuxComponentsConfigParameters = {
+  ...
+  tenantLogoLookupServiceUrl: 'https://cdn.abc.de/tenant-logos/',
+  ...
+};
+```
+
+D.h. die Logos müssen nicht mit der App ausgeliefert werden. Sie werden direkt vom CDN-Server geladen.
+
+#### iconBasePath
+
+##### Icons mit der App ausliefern
+
+Damit die Icons mit der App ausgeliefert werden können, müssen folgende Einstellungen vorgenommen werden.
+
+Abhängigkeit in der _package.json_ hinzufügen:
+
+```json
+"pependencies": {
+  "@ihk-gfi/lux-components-icons-and-fonts": "x.x.x",
+}
+```
+
+Die _assets_-Abschnitte in der _angular.json_ ergänzen:
+
+```json
+"assets": [
+  ...
+  {
+    "glob": "**/*",
+    "input": "./node_modules/@ihk-gfi/lux-components-icons-and-fonts/assets/icons/",
+    "output": "./assets/icons"
+  },
+  {
+    "glob": "**/*",
+    "input": "./node_modules/@ihk-gfi/lux-components-icons-and-fonts/assets/logos/",
+    "output": "./assets/logos"
+  },
+  {
+    "glob": "**/*",
+    "input": "./node_modules/@ihk-gfi/lux-components-icons-and-fonts/assets/fonts/",
+    "output": "./assets/fonts"
+  },
+  ...
+]
+```
+
+Den foldenden Code in der _styles.scss_ ergänzen:
+
+```scss
+@import '@ihk-gfi/lux-components-theme/src/base/luxfonts';
+
+$basepath: '/';
+
+@include web-fonts($basepath);
+```
+
+##### Icons über ein CDN laden
+
+Damit die Icons über ein CDN geladen werden können, müssen folgende Einstellungen vorgenommen werden.
+
+Abhängigkeit in der _package.json_ hinzufügen, falls noch nicht vorhanden:
+
+```json
+"pependencies": {
+  "@ihk-gfi/lux-components-icons-and-fonts": "x.x.x",
+}
+```
+
+Änderungen in den _assets_-Abschnitten in der _angular.json_:
+
+Die folgenden Einträge können gelöscht werden:
+
+```json
+"assets": [
+  ...
+  {
+    "glob": "**/*",
+    "input": "./node_modules/@ihk-gfi/lux-components-icons-and-fonts/assets/icons/",
+    "output": "./assets/icons"
+  },
+  {
+    "glob": "**/*",
+    "input": "./node_modules/@ihk-gfi/lux-components-icons-and-fonts/assets/logos/",
+    "output": "./assets/logos"
+  },
+  {
+    "glob": "**/*",
+    "input": "./node_modules/@ihk-gfi/lux-components-icons-and-fonts/assets/fonts/",
+    "output": "./assets/fonts"
+  },
+  ...
+]
+```
+
+Der folgende Abschnitt muss ergänzt werden:
+
+```json
+"assets": [
+  ...
+  {
+    "glob": "lux-icons.json",
+    "input": "./node_modules/@ihk-gfi/lux-components-icons-and-fonts/assets/icons/",
+    "output": "./assets/icons"
+  },
+  ...
+]
+```
+
+Die Konfiguration in der _app.module.ts_ muss wie folgt angepasst werden:
+
+```ts
+const myConfiguration: LuxComponentsConfigParameters = {
+  ...
+  iconBasePath: 'https://cdn.abc.de/lux-components/icons-and-fonts/v1.8.0/',
+  ...
+};
+```
+
+Derselbe Pfad muss in der _styles.scss_ eingesetzt werden:
+
+```scss
+@import '@ihk-gfi/lux-components-theme/src/base/luxfonts';
+
+$basepath: 'https://cdn.abc.de/lux-components/icons-and-fonts/v1.8.0/';
+
+@include web-fonts($basepath);
+```
+
+D.h. die Icons and Fonts müssen nicht mit der App ausgeliefert werden. Sie werden direkt vom CDN-Server geladen.
+
+Im CDN müssen die Icons in den Unterordner _assets_ angelegt werden.
+Z.B. _`https://cdn.abc.de/lux-components/icons-and-fonts/v1.8.0/assets/icons/Interface-Essentials/Validation/interface-validation-check-circle--checkmark-addition-circle-success-check-validation-add-form.svg`_
 
 ## Beispiele
 

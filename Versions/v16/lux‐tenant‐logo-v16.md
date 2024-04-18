@@ -8,6 +8,9 @@
     - [LuxTenantLogo](#luxtenantlogo)
     - [@Input](#input)
     - [@Output](#output)
+    - [Konfiguration](#konfiguration)
+      - [Logos mit der App ausliefern](#logos-mit-der-app-ausliefern)
+      - [Logos über ein CDN laden](#logos-über-ein-cdn-laden)
   - [Beispiele](#beispiele)
     - [1. Tenant Logo in lux-app-header-ac](#1-tenant-logo-in-lux-app-header-ac)
     - [2. Tenant Logo mit automatischen Varianten](#2-tenant-logo-mit-automatischen-varianten)
@@ -38,6 +41,16 @@ Diese Komponente soll wie eine Lookup Komponente benutzt werden, die eine Lookup
 | Name                 | Typ                   | Beschreibung                                                         |
 | -------------------- | --------------------- | -------------------------------------------------------------------- |
 | luxTenantLogoClicked | EventEmitter \<Event> | Dieser Output-Emitter gibt das Click-Event auf dem lux-image wieder. |
+
+### Konfiguration
+
+#### Logos mit der App ausliefern
+
+Siehe [LUX-Components-Config](config-v16#logos-mit-der-app-ausliefern).
+
+#### Logos über ein CDN laden
+
+Siehe [LUX-Components-Config](config-v16#logos-über-ein-cdn-laden).
 
 ## Beispiele
 
