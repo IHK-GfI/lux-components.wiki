@@ -62,12 +62,14 @@ Die LuxListItemComponent entspricht einem einzelnen Eintrag in der Liste.
 
 #### @Input
 
-| Name              | Typ     | Beschreibung                                                                                                                  |
-| ----------------- | ------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| luxTitle          | string  | Bestimmt den Titel dieses Listeneintrags. Dieser wird prominent in der primary-Farbe angezeigt.                               |
-| luxSubTitle       | string  | Bestimmt den Untertitel dieses Listeneintrags. Dieser wird unterhalb des Titels in leichtem Grau dargestellt.                 |
-| luxSelected       | boolean | Mit diesem Flag kann das Listenelement als selektiert gekennzeichnet und dargestellt werden.                                  |
-| luxTitleLineBreak | boolean | Definiert ob der Titel (wenn er zu lang ist) in eine zweite Zeile umbrechen kann oder über eine Ellipse (...) abgekürzt wird. |
+| Name               | Typ     | Beschreibung                                                                                                                  |
+| ------------------ | ------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| luxTitle           | string  | Bestimmt den Titel dieses Listeneintrags. Dieser wird prominent in der primary-Farbe angezeigt.                               |
+| luxTitleTooltip    | string  | Bestimmt den Titeltooltip dieses Listeneintrags.                                                                              |
+| luxSubTitle        | string  | Bestimmt den Untertitel dieses Listeneintrags. Dieser wird unterhalb des Titels in leichtem Grau dargestellt.                 |
+| luxSubTitleTooltip | string  | Bestimmt den Untertiteltooltipp dieses Listeneintrags.                                                                        |
+| luxSelected        | boolean | Mit diesem Flag kann das Listenelement als selektiert gekennzeichnet und dargestellt werden.                                  |
+| luxTitleLineBreak  | boolean | Definiert ob der Titel (wenn er zu lang ist) in eine zweite Zeile umbrechen kann oder über eine Ellipse (...) abgekürzt wird. |
 
 #### @Output
 

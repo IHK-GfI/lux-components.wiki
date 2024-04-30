@@ -89,10 +89,12 @@ Wird von LuxMasterDetailAcComponent genutzt um die Liste zu generieren. Erwartet
 
 #### @Input
 
-| Name            | Typ    | Beschreibung                                                                                                                                                                                         |
-| --------------- | ------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| luxTitleProp    | string | Name des Attributs der Master-Elemente, welches als Titel angezeigt werden soll. Kann auch auf Attribute von Unterelemente zeigen, beginnend bei dem ersten Unterobjekt (z.B. "base.title").         |
-| luxSubTitleProp | string | Name des Attributs der Master-Elemente, welches als Untertitel angezeigt werden soll. Kann auch auf Attribute von Unterelemente zeigen, beginnend bei dem ersten Unterobjekt (z.B. "base.subtitle"). |
+| Name                   | Typ    | Beschreibung                                                                                                                                                                                                        |
+| ---------------------- | ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| luxTitleProp           | string | Name des Attributs der Master-Elemente, welches als Titel angezeigt werden soll. Kann auch auf Attribute von Unterelemente zeigen, beginnend bei dem ersten Unterobjekt (z.B. "base.title").                        |
+| luxTitleTooltipProp    | string | Name des Attributs der Master-Elemente, welches als Titeltooltip angezeigt werden soll. Kann auch auf Attribute von Unterelemente zeigen, beginnend bei dem ersten Unterobjekt (z.B. "base.titleTooltip").          |
+| luxSubTitleProp        | string | Name des Attributs der Master-Elemente, welches als Untertitel angezeigt werden soll. Kann auch auf Attribute von Unterelemente zeigen, beginnend bei dem ersten Unterobjekt (z.B. "base.subtitle").                |
+| luxSubTitleTooltipProp | string | Name des Attributs der Master-Elemente, welches als Untertiteltooltipp angezeigt werden soll. Kann auch auf Attribute von Unterelemente zeigen, beginnend bei dem ersten Unterobjekt (z.B. "base.subtitleTooltip"). |
 
 #### ng-template-Bezeichner
 
