@@ -250,6 +250,9 @@ D.h. die Icons and Fonts müssen nicht mit der App ausgeliefert werden. Sie werd
 Im CDN müssen die Icons in den Unterordner _assets_ angelegt werden.
 Z.B. _`https://[my-domain].de/lux-components/icons-and-fonts/v1.8.0/assets/icons/Interface-Essentials/Validation/interface-validation-check-circle--checkmark-addition-circle-success-check-validation-add-form.svg`_
 
+**_Wichtig!_** Falls eine CSP (Content Security Policy) den Zugriff auf Icon-Ressourcen einschränkt, muss diese um die CDN-Url (z.B. https://[my-domain].de ) erweitert werden.
+Z.B. in Spring-Boot-Projekten kann die CSP (siehe _http - security - csp - connect-src_) über die Konfigurationsdateien _application.yml_, _application-dev.yml_,... festgelegt werden.
+
 ## Beispiele
 
 ### 1. Config
