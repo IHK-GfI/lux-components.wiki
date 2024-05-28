@@ -324,9 +324,21 @@ Es ist ausreichend, wenn das Custom-Icon einmal registriert wird, d.h. der Konst
 
 Bitte die LUX-Icons verwenden und ausschließlich in Ausnahmefällen individuelle Icons verwenden!
 
+Beispiel ohne CDN:
+
 ```typescript
   constructor(private iconService: LuxIconRegistryService) {
     iconService.getSvgIconList().push({ iconName: 'app-icon-custom', iconPath: '/assets/svg/custom.svg'});
+  }
+```
+
+Beispiel mit CDN oder angepasstem _iconBasePath_:
+
+Der _iconBasePath_ wird bei der Verwendung eines CDNs angepasst (siehe [LUX-Components-Config](config-v16#icons-über-ein-cdn-laden)). Wenn ein Custom-Icon aus der App verwendet werden soll, muss der _iconBasePath_ bei der Registrierung auf _'/'_ gesetzt werden.
+
+```typescript
+  constructor(private iconService: LuxIconRegistryService) {
+    iconService.getSvgIconList().push({ iconName: 'app-icon-custom', iconBasePath: '/',  iconPath: '/assets/svg/custom.svg'});
   }
 ```
 
