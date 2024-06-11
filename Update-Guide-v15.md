@@ -157,7 +157,7 @@ Bitte zuerst die vollständige Anleitung lesen und danach mit dem Update beginne
    1. Vor dem Update muss vom `blue`-Theme auf das `authentic`-Theme gewechselt werden!
    2. Vor dem Update muss von den FA- und Material-Icons auf die LUX-Icons gewechselt werden!
 2. LUX-Components auf die letzte Version `14.x.x` (siehe [Version 14.x.x](update-guide-14)) aktualisieren.
-3. Node.js auf 16.x.x oder 18.x.x (bitte ausschließlich LTS-Versionen verwenden) aktualisieren und ab sofort verwenden.
+3. Node.js auf 14.x.x, 16.x.x oder 18.x.x (siehe [Angular-Doku](https://v15.angular.io/guide/versions#actively-supported-versions) - bitte ausschließlich LTS-Versionen verwenden) aktualisieren und ab sofort verwenden.
 
 #### Update
 
