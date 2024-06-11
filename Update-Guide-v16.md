@@ -89,7 +89,7 @@ Bitte zuerst die vollständige Anleitung lesen und danach mit dem Update beginne
 
 1. **Den Abschnitt [Schnittstellenbrechende Änderungen](#schnittstellenbrechende-änderungen) lesen!**
 1. LUX-Components auf die letzte Version `15.x.x` (siehe [Version 15.x.x](update-guide-15)) aktualisieren.
-1. Node.js 18.x.x oder 20.x.x (bitte ausschließlich LTS-Versionen verwenden) aktualisieren und ab sofort verwenden.
+1. Node.js 16.x.x oder 18.x.x (siehe [Angular-Doku](https://v16.angular.io/guide/versions#actively-supported-versions) - bitte ausschließlich LTS-Versionen verwenden) aktualisieren und ab sofort verwenden.
 
 #### Update
 
