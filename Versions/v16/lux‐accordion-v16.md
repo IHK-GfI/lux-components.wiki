@@ -18,6 +18,7 @@
   - [Beispiele](#beispiele)
     - [1. Accordion](#1-accordion)
     - [2. Panel](#2-panel)
+    - [3. Accordion mit Custom-Panel](#3-accordion-mit-custom-panel)
   - [Zusatzinformationen](#zusatzinformationen)
 
 ## Overview / API
@@ -207,6 +208,71 @@ Html
     ></lux-button>
   </lux-panel-action>
 </lux-panel>
+```
+
+### 3. Accordion mit Custom-Panel
+
+![Beispielbild 03](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v16/lux‐accordion-v16-img-03.png)
+
+Html - custom-panel.component.html
+
+```html
+<lux-panel>
+  <lux-panel-header-title>{{title}}</lux-panel-header-title>
+  <lux-panel-content>
+    <p>
+      Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam
+      erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus
+      est Lorem ipsum dolor sit amet.
+    </p>
+  </lux-panel-content>
+</lux-panel>
+```
+
+Ts - custom-panel.component.ts
+
+```ts
+@Component({
+  selector: 'app-custom-panel',
+  templateUrl: './custom-panel.component.html',
+  changeDetection: ChangeDetectionStrategy.OnPush
+})
+export class CustomPanelComponent extends LuxPanelComponent {
+
+  @ViewChild(LuxPanelComponent, { static: true }) luxPanel!: LuxPanelComponent;
+
+  title = 'Lorem ipsum dolor sit amet';
+
+  protected getMatExpansionPanel() {
+    return this.luxPanel.matExpansionPanel;
+  }
+}
+```
+
+Html
+
+```html
+<lux-accordion luxMode="default" [luxMulti]="true">
+  <app-custom-panel></app-custom-panel>
+  <lux-panel>
+    <lux-panel-header-title>Antrag 4711</lux-panel-header-title>
+    <lux-panel-header-description
+      >Lorem ipsum dolor sit amet, consetetur sadipscing elitr
+    </lux-panel-header-description>
+    <lux-panel-content>
+      <p>
+        Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy
+        eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam
+        voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet
+        clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit
+        amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam
+        nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat,
+        sed diam voluptua.
+      </p>
+    </lux-panel-content>
+  </lux-panel>
+  
+</lux-accordion>
 ```
 
 ## Zusatzinformationen
