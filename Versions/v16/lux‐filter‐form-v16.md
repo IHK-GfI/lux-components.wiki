@@ -56,6 +56,8 @@ Filter (zugeklappt):
 | luxButtonDialogDelete   | LuxThemePalette | Farbe ('primary', 'accent', 'warn', 'default')                                     |
 | luxButtonDialogClose    | LuxThemePalette | Farbe ('primary', 'accent', 'warn', 'default')                                     |
 | luxDisableShortcut      | boolean         | Property, die das Tastaturkürzel für das Auslösen des Filters unterdrückt.         |
+| luxHideChipsBorder      | boolean         | Gibt an, ob ein Rahmen um die Chips dargestelt wird.                               |
+| luxHideMenu             | boolean         | Gibt an, ob das Filtermenü im oberen Bereich angezeigt werden soll.                |
 
 ### @Output
 
