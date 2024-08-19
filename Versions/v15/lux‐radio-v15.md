@@ -28,7 +28,7 @@
 
 | Name                   | Typ                    | Beschreibung                                                                                                                                                                                                                                                                                                               |
 | ---------------------- | ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| luxGroupName           | string                 | Name dieser Radio-Group. Wenn mehrere Radio-Groups auf dieselben Options zugreifen, muss sich der luxGroupName unterscheiden.                                                                                                                                                                                              |
+| luxGroupName           | string                 | Name dieser Radio-Group. Ein luxGroupName muss vergeben werden, wenn mehrere Radiobuttongroups auf einer Seite verwendet werden.                                                                                                                                                                                           |
 | luxOrientationVertical | boolean                | Boolean-Flag der definiert ob die Radio-Buttons horizontal oder vertikal angezeigt werden sollen.                                                                                                                                                                                                                          |
 | luxSelected            | \<V = any>             | Das selektierte Element (luxMultiple = false). Die selektierten Elemente (luxMultiple = true).                                                                                                                                                                                                                             |
 | luxOptions             | \<O = any>[]           | Array, welches die möglichen Optionen für den Select bereitstellt. <br/><br/>Ab der Version 11.2.0 kann man über die Property "disabled" einzelne Optionen deaktivieren (siehe Beispiel 1 "Object-Array mit deaktivierter Option").                                                                                        |
@@ -82,6 +82,7 @@ Html
 
 ```html
 <lux-radio-ac
+  luxGroupName="genderGroup"
   [luxOptions]="options"
   [luxSelected]="selected"
   [luxOrientationVertical]="false"
@@ -107,6 +108,7 @@ Html
 
 ```html
 <lux-radio-ac
+  luxGroupName="genderGroup"
   [luxOptions]="options"
   [luxSelected]="selected"
   [luxOrientationVertical]="false"
@@ -130,6 +132,7 @@ Html
 
 ```html
 <lux-radio-ac
+  luxGroupName="genderGroup"
   [luxOptions]="options"
   [luxSelected]="selected"
   [luxOrientationVertical]="false"
@@ -163,7 +166,7 @@ Html
 
 ```html
 <form [formGroup]="myGroup">
-  <lux-radio-ac [luxOptions]="options" luxControlBinding="radio">
+  <lux-radio-ac luxGroupName="genderGroup" [luxOptions]="options" luxControlBinding="radio">
     <ng-template let-option> {{ option.label }} </ng-template>
   </lux-radio-ac>
 </form>
@@ -192,6 +195,7 @@ Html
 
 ```html
 <lux-radio-ac
+  luxGroupName="genderGroup"
   [luxOptions]="options"
   [(luxSelected)]="selected"
   [luxPickValue]="pickFn"
