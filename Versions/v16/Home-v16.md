@@ -6,6 +6,7 @@
   - [Layout](#layout)
   - [Modules](#modules)
     - [Action-Module](#action-module)
+    - [Breadcrumb-Module](#breadcrumb-module)
     - [Common-Module](#common-module)
     - [Directives-Module](#directives-module)
     - [Error-Module](#error-module)
@@ -47,6 +48,10 @@ Es wird empfohlen, das Layout mit den Components aus dem [Layout-Module](#layout
 - [lux-link](lux‐link-v16)
 - [lux-link-plain](lux‐link‐plain-v16)
 - [lux-menu](lux‐menu-v16)
+
+### Breadcrumb-Module
+
+- [lux-breadcrumb](lux-breadcrumb-v16)
 
 ### Common-Module
 
