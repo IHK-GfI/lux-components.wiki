@@ -3,6 +3,7 @@
 - [Home](#home)
   - [Demos](#demos)
   - [Versionen](#versionen)
+    - [v18](#v18)
     - [v16](#v16)
     - [v15](#v15)
     - [v14](#v14)
@@ -22,6 +23,11 @@ Die Demo kann auch lokal ausgeführt werden:
 - Ausprobieren!
 
 ## Versionen
+
+### v18
+
+- [Dokumentation](Home-v18)
+- [Update Guide](update-guide-v18)
 
 ### v16
 

@@ -1,8 +1,8 @@
 # Lux-Breadcrumb
 
-![Beispielbild Lux-Breadcrumb](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v16/lux-breadcrumb-v16-img-01.png)
+![Beispielbild Lux-Breadcrumb](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v16/lux‐breadcrumb‐v16‐img-01.png)
 
-- [LUX-Breadcrumb](#lux-breadcrumb)
+- [Lux-Breadcrumb](#lux-breadcrumb)
   - [Overview / API](#overview--api)
     - [Allgemein](#allgemein)
   - [Components](#components)
@@ -12,6 +12,8 @@
   - [Interface](#interface)
     - [ILuxBreadcrumbEntry](#iluxbreadcrumbentry)
   - [Beispiele](#beispiele)
+    - [Beispiel mit Angular Router Navigation](#beispiel-mit-angular-router-navigation)
+    - [Beispiel manuelle Navigation mit ngIf](#beispiel-manuelle-navigation-mit-ngif)
 
 ## Overview / API
 
@@ -80,7 +82,7 @@ Html
 
 ### Beispiel manuelle Navigation mit ngIf
 
-![Beispielbild](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v16/lux-breadcrumb-v16-img-02.png)
+![Beispielbild](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v16/lux‐breadcrumb‐v16‐img‐02.png)
 
 Ts
 

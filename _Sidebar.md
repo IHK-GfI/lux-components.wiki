@@ -3,6 +3,9 @@
 - [Home](home)
 
 - Versionen
+  - v18
+    - [Dokumentation](Home-v18)
+    - [Update Guide](update-guide-v18)
   - v16
     - [Dokumentation](Home-v16)
     - [Update Guide](update-guide-v16)

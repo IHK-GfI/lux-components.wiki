@@ -51,7 +51,7 @@ Es wird empfohlen, das Layout mit den Components aus dem [Layout-Module](#layout
 
 ### Breadcrumb-Module
 
-- [lux-breadcrumb](lux-breadcrumb-v16)
+- [lux-breadcrumb](lux‐breadcrumb-v16)
 
 ### Common-Module
 
