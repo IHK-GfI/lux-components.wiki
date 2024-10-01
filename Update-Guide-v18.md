@@ -33,13 +33,14 @@ In diesem Update Guide wird beschrieben, wie man die LUX-Components aktualisiere
   - Die Property _luxInvert_ wurde entfernt. (Barrierefreiheit)
   - Die Property _luxTickInterval_ wurde entfernt. (Barrierefreiheit)
   - Die Property _luxInput_ und das Event _luxChange_ wurden von _MatSliderChange_ auf _number_ umgestellt.
+- **Form-Control-Ids**: Die Ids werden nicht länger von 0 hochgezählt, stattdessen werden eindeutige UUIDs (z.B. _id="lux-form-control-262e9992-17a2-44cf-9fa0-ba239e3df36c"_) generiert. Damit wird verhindert, dass Auto-Fill-Vorschläge des Browsers zu falschen Feldern angezeigt werden. Die Ids können über die Property _luxId_ individuell gesetzt werden.
 
 ### Optische Änderungen
 
 Änderungen in diesem Abschnitt können nachfolgende Änderungen einer Benutzerdokumentation (z.B. Screenshots) beim Kunden bedingen. Hier ist vor der Umstellung der App ggf. eine frühzeitige Information der Kunden zwingend erforderlich!
 
 - **allgemein**: Bei jedem Hauptrelease kann es bei den Components zu Verschiebungen, Größenänderungen, Abstandsänderungen,... kommen.
-- **lux-toggle**: Die Toggle wurden vollständig umgestaltet.
+- **lux-toggle**: Die Toggles wurden vollständig umgestaltet.
 
 ## Versionen
 
@@ -54,8 +55,9 @@ Bitte zuerst die vollständige Anleitung lesen und danach mit dem Update beginne
 #### Vor dem Update
 
 1. **Den Abschnitt [Änderungen](#änderungen) lesen!**
-2. LUX-Components auf die letzte Version `16.x.x` (siehe [Version 16.x.x](update-guide-16)) aktualisieren.
-3. Node.js ^18.19.1 || ^20.11.1 || ^22.0.0 - bitte ausschließlich LTS-Versionen verwenden) aktualisieren und ab sofort verwenden.
+1. LUX-Components auf die letzte Version `16.x.x` (siehe [Version 16.x.x](update-guide-16)) aktualisieren.
+1. Node auf 18, 20 oder 22 aktualisieren (siehe auch [Ergänzung für JAST-Projekte](#ergänzung-für-jast-projekte)).<br>
+   Die Empfehlung ist Node 22.
 
 #### Update
 
@@ -138,10 +140,13 @@ Bitte zuerst die vollständige Anleitung lesen und danach mit dem Update beginne
 - Die Meldung `Could not find Angular Material core theme. Most Material...` in der Browser-Console kann ignoriert werden. Das Theme ist ausgelagert, funktioniert aber tadellos. Nur der Checker erkennt das leider nicht und schreibt diese Warnung in die Browser-Console raus.
 - Sollte die Fehlermeldung `Error: PostCSS received undefined instead of CSS string` auftreten, dann gibt es einen leeren Styles-Eintrag (styles: [''] bzw. styles: [""]) in einer Komponente (im @Component-Block einer TypeScript-Datei). Einfach danach suchen und löschen.
 - Die Meldung `Type '""' is not assignable to type 'LuxThemePalette'.` kann behoben werden, in dem man `''` durch `undefined` ersetzt. Der Leerstring ist kein gültiger Wert von `LuxThemePalette`.
+- JAST-Projekte: Falls der zentrale Build mit der folgenden Fehlermeldung abbricht: `npm error /workspace/source/ui/node_modules/node-gyp-build-optional-packages/node-gyp-build.js`, bitte die Node-Version hochziehen und den Parameter _--no-optional_ entfernen (siehe [Ergänzung für JAST-Projekte](#ergänzung-für-jast-projekte)).
 
 #### Ergänzung für JAST-Projekte
 
-- Falls eine neue Node-Version installiert wurde, muss diese auch in die zentralen Builds eingetragen werden.
+- Falls eine neue Node-Version installiert wurde, muss diese auch in die zentralen Builds eingetragen werden.<br>
+  D.h. in der _pipeline.yaml_ muss z.B. von _node:18-alpine_ auf _node:22-alpine_ umgestellt werden.
+- Bei der Umstellung auf eine neuere Node-Version sollte der Parameter _--no-optional_ aus der _pipeline.yaml_ entfernt werden.
 
 #### Weiterführende Verweise bei Interesse oder Problemen
 
