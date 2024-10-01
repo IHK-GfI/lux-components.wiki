@@ -55,7 +55,7 @@ Bitte zuerst die vollständige Anleitung lesen und danach mit dem Update beginne
 #### Vor dem Update
 
 1. **Den Abschnitt [Änderungen](#änderungen) lesen!**
-1. LUX-Components auf die letzte Version `16.x.x` (siehe [Version 16.x.x](update-guide-16)) aktualisieren.
+1. LUX-Components auf die letzte Version `16.x.x` (siehe [Version 16.x.x](update-guide-v16)) aktualisieren.
 1. Node auf 18, 20 oder 22 aktualisieren (siehe auch [Ergänzung für JAST-Projekte](#ergänzung-für-jast-projekte)).<br>
    Die Empfehlung ist Node 22.
 
