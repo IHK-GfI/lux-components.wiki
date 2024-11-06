@@ -131,6 +131,7 @@ Es wird empfohlen, das Layout mit den Components aus dem [Layout-Module](#layout
 - [lux-stepper-large](lux‐stepper‐large-v18)
 - [lux-tabs](lux‐tabs-v18)
 - [lux-tile](lux‐tile-v18)
+- [lux-tile (green)](lux‐tile-green-v18)
 
 ### Lookup-Module
 
