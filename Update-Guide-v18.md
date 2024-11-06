@@ -7,6 +7,7 @@ In diesem Update Guide wird beschrieben, wie man die LUX-Components aktualisiere
     - [Technische Änderungen](#technische-änderungen)
     - [Optische Änderungen](#optische-änderungen)
   - [Versionen](#versionen)
+    - [Version 18.1.0](#version-1810)
     - [Version 18.0.0](#version-1800)
       - [Allgemein](#allgemein)
       - [Vor dem Update](#vor-dem-update)
@@ -45,6 +46,17 @@ In diesem Update Guide wird beschrieben, wie man die LUX-Components aktualisiere
 ## Versionen
 
 In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren kann. Alle Updates sind inkrementelle Updates. D.h. alle Updates müssen in der korrekten Reihenfolge ausgeführt werden und **_es darf kein Update übersprungen werden_**, da jedes Update, neben der Versionsaktualisierung in der `package.json`, auch potenziell weitere wichtige Änderungen enthalten kann, die sonst fehlen würden.
+
+### Version 18.1.0
+
+In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren kann. Alle Updates sind inkrementelle Updates. D.h. alle Updates müssen in der korrekten Reihenfolge ausgeführt werden und **es darf kein Update übersprungen werden**, da jedes Update, neben der Versionsaktualisierung in der `package.json`, auch potenziell weitere wichtige Änderungen enthalten kann, die sonst fehlen würden.
+
+- LUX-Components-Updater aktualisieren:
+  - `npm update @ihk-gfi/lux-components-update`
+- LUX-Components-Updater ausführen:
+  - `ng generate @ihk-gfi/lux-components-update:update-18.1.0`
+- Wenn Probleme beim Ausführen von `npm install` mit den Abhängigkeiten (z.B. `ng-build-plus`, `@angular-devkit/build-angular`,...) auftreten sollten, bitte einmal den `node_modules`-Ordner und die `package-lock.json`-Datei löschen und noch einmal `npm install` ausführen.
+- Fertig!
 
 ### Version 18.0.0
 
@@ -134,6 +146,14 @@ Bitte zuerst die vollständige Anleitung lesen und danach mit dem Update beginne
 - Fertig!
 
 #### Troubleshooting
+
+- Wenn der Fehler `Can't find stylesheet to import` beim Importieren von SCSS-Dateien aus dem `node_module`-Ordner auftritt, bitte den folgenden Abschnitt in der _angular.json_ unterhalb von `"styles": ["src/styles.scss"],` hinzufügen:
+
+  ```json
+  "stylePreprocessorOptions": {
+     "includePaths": ["node_modules/"]
+   }
+  ```
 
 - Falls beim Lint-Aufruf (`npm run lint`) der Fehler `1:1  error  Definition for rule 'jsdoc/newline-after-description' was not found  jsdoc/newline-after-description` auftritt, dann ändert den Wert `jsdoc/newline-after-description` zu `off` in der _.eslintrc.json_.
 - Falls noch _entryComponents_ im Projekt vorhanden sind, können diese bedenkenlos gelöscht werden.
