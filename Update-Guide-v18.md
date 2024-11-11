@@ -35,6 +35,27 @@ In diesem Update Guide wird beschrieben, wie man die LUX-Components aktualisiere
   - Die Property _luxTickInterval_ wurde entfernt. (Barrierefreiheit)
   - Die Property _luxInput_ und das Event _luxChange_ wurden von _MatSliderChange_ auf _number_ umgestellt.
 - **Form-Control-Ids**: Die Ids werden nicht länger von 0 hochgezählt, stattdessen werden eindeutige UUIDs (z.B. _id="lux-form-control-262e9992-17a2-44cf-9fa0-ba239e3df36c"_) generiert. Damit wird verhindert, dass Auto-Fill-Vorschläge des Browsers zu falschen Feldern angezeigt werden. Die Ids können über die Property _luxId_ individuell gesetzt werden.
+- **Abhängigkeiten**:
+  In der aktuellen Version der _package.json_ werden keine festen Versionsnummern für Angular-Pakete mehr verwendet. Stattdessen werden nun die sogenannten Caret (^) und Tilde (~) Versionen eingesetzt. Diese ermöglichen eine flexiblere Verwaltung der Abhängigkeiten, indem sie automatische Updates innerhalb bestimmter Versionsbereiche erlauben. Die Caret-Version (^) aktualisiert automatisch auf die neueste Minor- und Patch-Version, während die Tilde-Version (~) nur auf die neueste Patch-Version innerhalb der spezifizierten Minor-Version aktualisiert. Dies hilft, die Kompatibilität und Stabilität der Anwendung zu gewährleisten, während gleichzeitig kleinere Updates und Bugfixes automatisch integriert werden.
+
+  Vorteile und Nachteile der Verwendung von Caret (^) und Tilde (~) Versionen
+  
+  Vorteile:
+  
+  - Flexibilität: Automatische Updates innerhalb bestimmter Versionsbereiche ermöglichen es, kleinere Updates und Bugfixes ohne manuelle Anpassungen zu integrieren.
+  - Kompatibilität: Durch die automatische Aktualisierung auf kompatible Versionen wird die Wahrscheinlichkeit von Konflikten und Inkompatibilitäten reduziert.
+  - Sicherheit: Sicherheitsupdates können schneller und einfacher integriert werden, da sie oft als Patch-Versionen veröffentlicht werden.
+
+  Nachteile:
+
+  - Unvorhersehbare Änderungen: Automatische Updates können unerwartete Änderungen oder neue Bugs einführen, die die Anwendung beeinträchtigen könnten.
+  - Testaufwand: Regelmäßige Tests sind notwendig, um sicherzustellen, dass die Anwendung nach einem Update weiterhin korrekt funktioniert.
+  - Abhängigkeiten: Abhängigkeiten von Drittanbieter-Bibliotheken können ebenfalls automatisch aktualisiert werden, was zu unerwarteten Problemen führen kann.
+  
+  Zusammenhang mit der package-lock.json
+  Die package-lock.json Datei spielt eine wichtige Rolle bei der Verwaltung von Abhängigkeiten in einem NPM-Projekt. Sie speichert die exakten Versionen aller installierten Pakete, einschließlich ihrer Abhängigkeiten. Dies gewährleistet, dass die gleiche Version der Abhängigkeiten bei jeder Installation verwendet wird, was zu einer konsistenten und reproduzierbaren Umgebung führt.
+
+  Wenn in der package.json Datei Caret (^) und Tilde (~) Versionen verwendet werden, sorgt die package-lock.json Datei dafür, dass trotz der flexiblen Versionsangaben die tatsächlich installierten Versionen festgehalten werden. Dadurch wird sichergestellt, dass alle Entwickler im Team und auch die Produktionsumgebung exakt die gleichen Paketversionen verwenden, was die Stabilität und Vorhersagbarkeit der Anwendung erhöht.
 
 ### Optische Änderungen
 
