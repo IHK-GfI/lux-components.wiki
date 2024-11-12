@@ -24,14 +24,15 @@
 
 ### @Input
 
-| Name     | Typ                 | Beschreibung                                                                                                                                                                                   |
-| -------- | ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| luxMode  | LuxProgressModeType | Bestimmt in welchem Modus diese Komponente läuft. Mögliche Werte: 'determinate' = Zeigt den luxValue-Wert als Fortschritt an bis dieser 100 erreicht hat 'indeterminate' = Läuft endlos weiter |
-| luxType  | LuxProgressType     | Bestimmt den Typ dieser Komponente. Mögliche Werte: 'Progressbar' 'Spinner'                                                                                                                    |
-| luxValue | number              | Bestimmt den aktuellen Wert und somit den Fortschritt der Progress-Komponente (nur bei Mode = 'determinate' oder 'buffer').                                                                    |
-| luxSize  | LuxProgressSizeType | Bestimmt die Größe des ProgressBars/-Spinners (siehe Werte - luxSize).                                                                                                                         |
-| luxColor | LuxProgressColor    | Bestimmt die Farbe des ProgressBars/-Spinners.                                                                                                                                                 |
-| luxTagId | string              | [LUX-Tag-Id](luxTagId-v18#direkte-konfiguration) für die automatischen Tests.                                                                                                                  |
+| Name         | Typ                 | Beschreibung                                                                                                                                                                                   |
+| ------------ | ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| luxMode      | LuxProgressModeType | Bestimmt in welchem Modus diese Komponente läuft. Mögliche Werte: 'determinate' = Zeigt den luxValue-Wert als Fortschritt an bis dieser 100 erreicht hat 'indeterminate' = Läuft endlos weiter |
+| luxType      | LuxProgressType     | Bestimmt den Typ dieser Komponente. Mögliche Werte: 'Progressbar' 'Spinner'                                                                                                                    |
+| luxValue     | number              | Bestimmt den aktuellen Wert und somit den Fortschritt der Progress-Komponente (nur bei Mode = 'determinate' oder 'buffer').                                                                    |
+| luxSize      | LuxProgressSizeType | Bestimmt die Größe des ProgressBars/-Spinners (siehe Werte - luxSize).                                                                                                                         |
+| luxColor     | LuxProgressColor    | Bestimmt die Farbe des ProgressBars/-Spinners.                                                                                                                                                 |
+| luxTagId     | string              | [LUX-Tag-Id](luxTagId-v18#direkte-konfiguration) für die automatischen Tests.                                                                                                                  |
+| luxAriaLabel | string              | Die Bezeichnung für Screenreader.                                                                                                                                                              |
 
 ### Werte - luxSize
 
