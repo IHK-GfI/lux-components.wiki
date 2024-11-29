@@ -10,12 +10,14 @@
   - [Services](#services)
     - [LuxAppFooterButtonService](#luxappfooterbuttonservice)
     - [LuxAppFooterLinkService](#luxappfooterlinkservice)
+    - [LuxAppFooterFixedService](#luxappfooterfixedservice)
   - [Classes / Interfaces](#classes--interfaces)
     - [LuxAppFooterButtonInfo](#luxappfooterbuttoninfo)
     - [LuxAppFooterLinkInfo](#luxappfooterlinkinfo)
   - [Beispiele](#beispiele)
     - [1. Footerbuttons definieren](#1-footerbuttons-definieren)
     - [2. Zentrierter Inhalt des App-Footers](#2-zentrierter-inhalt-des-app-footers)
+    - [3. Footer nicht fixiert](#3-footer-nicht-fixiert)
 
 ## Overview / API
 
@@ -80,6 +82,15 @@ darzustellen. Der Service nimmt einzelne Objekte bzw. Arrays von `LuxAppFooterLi
 | pushLinkInfos(...links: LuxAppFooterLinkInfo[]): void             | Die Fukntion ermöglicht es, neue Links hinzuzufügen. Es können einzelne Links oder ein ganzes Array übergeben werden. |
 | removeLinkInfoAtIndex(i: number): void                            | Die Funktion entfernt den Link an der übergebenen Position.                                                           |
 | clearLinkInfos(): void                                            | Die Funktion entfernt alle Links.                                                                                     |
+
+### LuxAppFooterFixedService
+
+| Property              | Beschreibung         |                                                                     |
+| --------------------- | -------------------- | ------------------------------------------------------------------- |
+| fixedMode             | boolean              | Lierfert `true` zurück, wenn der Footer fixiert ist, `false` sonst. |
+| fixedModeAsObservable | Observable\<boolean> | Sendet `true`, wenn der Footer fixiert ist, `false` sonst. |
+
+Wichtig! Bitte den Hinweis im Abschnitt [3. Footer nicht fixiert](#3-footer-nicht-fixiert) beachten.
 
 ## Classes / Interfaces
 
@@ -222,3 +233,39 @@ const myConfiguration: LuxComponentsConfigParameters = {
 };
 
 ```
+
+### 3. Footer nicht fixiert
+
+_app.module.ts_:
+
+```typescript
+const luxComponentsConfig: LuxComponentsConfigParameters = {
+  appFooter: {
+    fixedDesktop: false,
+    fixedMobile: false
+  }
+};
+
+```
+
+_app.components.ts_:
+
+```typescript
+constructor(public fixedFooterService: LuxAppFooterFixedService)
+```
+
+_app.components.html_:
+
+```html
+<lux-app-content luxAriaRoleMainLabel="">
+  <lux-app-footer *ngIf="this.luxAppFooter !== 'none' && ((fixedFooterService.fixedModeAsObservable | async) === false)" luxVersion="{{luxVersion}}"></lux-app-footer>
+</lux-app-content>
+<lux-app-footer *ngIf="this.luxAppFooter !== 'none' && ((fixedFooterService.fixedModeAsObservable | async) === true)" luxVersion="{{luxVersion}}"></lux-app-footer>
+```
+
+Wichtig!
+
+Wenn der Footer _nicht_ fixiert ist, kann es auf Seiten mit wenig Inhalt dazu kommen, dass der Footer hoch rutscht (siehe Abbildung unten).
+D.h. alle Seiten sollten so gebaut werden, dass der Footer auf Seiten mit wenig Inhalt trotzdem am unteren Rand angezeigt wird.
+
+![Verrutschter App-Footer](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v18/lux‐app‐footer-v18-img-03.png)

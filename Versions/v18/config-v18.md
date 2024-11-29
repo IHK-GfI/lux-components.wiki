@@ -7,6 +7,7 @@
     - [LuxComponentsConfigService](#luxcomponentsconfigservice)
   - [Classes / Interfaces](#classes--interfaces)
     - [LuxComponentsConfigParameters](#luxcomponentsconfigparameters)
+      - [appFooter](#appfooter)
       - [buttonConfiguration](#buttonconfiguration)
       - [rippleConfiguration](#rippleconfiguration)
       - [labelConfiguration](#labelconfiguration)
@@ -62,6 +63,21 @@ Dieser Service sollte dann vom Entwickler genutzt werden, wenn die Konfiguration
 | rippleConfiguration?          | Object  | Bestimmt die globalen Einstellungen für die Animationen der LuxRipple-Direktiven. Siehe [rippleConfiguration](#rippleconfiguration).                                                        |
 | iconBasePath?                 | string  | Bestimmt den Basepfad der LUX-Icons.                                                                                                                                                        |
 | tenantLogoLookupServiceUrl    | string  | Bestimmt den Basepfad der Tenantlogos.                                                                                                                                                      |
+| appFooter                     | Object  | Einstellungen des Footers.                                                                                                                                                                  |
+
+#### appFooter
+
+| Property      | Typ     | Beschreibung                                                      |
+| ------------- | ------- | ----------------------------------------------------------------- |
+| fixedDesktop? | boolean | Gibt an, ob der Footer in der Desktopansicht fixiert seien soll.  |
+| fixedMobile?  | boolean | Gibt an, ob der Footer in der mobilen Ansicht fixiert seien soll. |
+
+Wichtig!
+
+Wenn der Footer _nicht_ fixiert ist, kann es auf Seiten mit wenig Inhalt dazu kommen, dass der Footer hoch rutscht (siehe Abbildung unten).
+D.h. alle Seiten sollten so gebaut werden, dass der Footer auf Seiten mit wenig Inhalt trotzdem am unteren Rand angezeigt wird.
+
+![Verrutschter App-Footer](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v18/lux‐app‐footer-v18-img-03.png)
 
 #### buttonConfiguration
 
