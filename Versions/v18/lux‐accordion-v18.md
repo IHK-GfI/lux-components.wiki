@@ -19,6 +19,11 @@
     - [1. Accordion](#1-accordion)
     - [2. Panel](#2-panel)
     - [3. Accordion mit Custom-Panel](#3-accordion-mit-custom-panel)
+    - [4. Accordion mit verschiedenen Farben](#4-accordion-mit-verschiedenen-farben)
+      - [4.1 Accordion mit der Farbe accent](#41-accordion-mit-der-farbe-accent)
+      - [4.2 Accordion mit der Farbe warn](#42-accordion-mit-der-farbe-warn)
+      - [4.3 Accordion mit der Farbe neutral](#43-accordion-mit-der-farbe-neutral)
+    - [5. Accordion mit Toggle Icon links](#5-accordion-mit-toggle-icon-links)
   - [Zusatzinformationen](#zusatzinformationen)
 
 ## Overview / API
@@ -40,6 +45,8 @@
 | luxDisabled              | boolean                           | Gibt an, ob das Accordion deaktiviert ist.                                                       |
 | luxCollapsedHeaderHeight | string (z.B. `20px` oder `1em`)   | Gibt an, wie hoch die Panelheader im eingeklappten Zustand sind.                                 |
 | luxExpandedHeaderHeight  | string (z.B. `20px` oder `1em`)   | Gibt an, wie hoch die Panelheader im ausgeklappten Zustand sind.                                 |
+| luxColor  | LuxAccordionColor (`primary` \| `accent` \| `warn` \| `neutral`)   | Gibt an, welche Farbe der Header haben soll.                                 |
+| luxTogglePosition        | LuxTogglePosition (`after` \| `before`) | Gibt an,ob das Toggle Icon rechts oder links angezeigt werden soll. Der Default ist rechts. |
 
 ## Components
 
@@ -62,6 +69,7 @@ Eine `LuxPanelComponent` stellt einen ein- und ausklappbaren Bereich dar. Es gib
 | luxHideToggle            | boolean                         | Gibt an, ob das Toggle-Icon ausgeblendet werden soll.              |
 | luxCollapsedHeaderHeight | string (z.B. `20px` oder `1em`) | Gibt an, wie hoch der Header im eingeklappten Zustand ist.         |
 | luxExpandedHeaderHeight  | string (z.B. `20px` oder `1em`) | Gibt an, wie hoch der Header im ausgeklappten Zustand ist.         |
+| luxTogglePosition        | LuxTogglePosition (`after` \| `before`) | Gibt an,ob das Toggle Icon rechts oder links angezeigt werden soll. Der Default ist rechts. |
 
 #### @Output
 
@@ -274,6 +282,174 @@ Html
   
 </lux-accordion>
 ```
+
+### 4. Accordion mit verschiedenen Farben
+
+#### 4.1 Accordion mit der Farbe accent
+
+![Beispielbild 04](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v18/lux‐accordion-v18-img-04.png)
+
+Html
+
+```html
+<lux-accordion luxColor="accent" [luxMulti]="true">
+  <lux-panel>
+    <lux-panel-header-title>Antrag 4711</lux-panel-header-title>
+    <lux-panel-header-description>
+      Lorem ipsum dolor sit amet, consetetur sadipscing elitr
+    </lux-panel-header-description>
+    <lux-panel-content>
+      <p>
+        Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy
+        eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam
+        voluptua.
+      </p>
+    </lux-panel-content>
+    <lux-panel-action>
+      <lux-button
+        luxLabel="Details"
+        luxColor="primary"
+        [luxRaised]="true"
+      ></lux-button>
+    </lux-panel-action>
+  </lux-panel>
+  <lux-panel>
+    <lux-panel-header-title>Antrag 2030</lux-panel-header-title>
+    <lux-panel-header-description>
+      Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper
+      suscipit
+    </lux-panel-header-description>
+    <lux-panel-content></lux-panel-content>
+    <lux-panel-action>
+      <lux-button
+        luxLabel="Details"
+        luxColor="primary"
+        [luxRaised]="true"
+      ></lux-button>
+    </lux-panel-action>
+  </lux-panel>
+  <lux-panel [luxDisabled]="true">
+    <lux-panel-header-title>Antrag 1234</lux-panel-header-title>
+    <lux-panel-header-description>
+      Duis autem vel eum iriure dolor in
+      hendrerit
+    </lux-panel-header-description>
+    <lux-panel-content>Hier steht der Inhalt.</lux-panel-content>
+  </lux-panel>
+</lux-accordion>
+```
+#### 4.2 Accordion mit der Farbe warn
+
+![Beispielbild 05](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v18/lux‐accordion-v18-img-05.png)
+
+Html
+
+```html
+<lux-accordion luxColor="warn">
+  <lux-panel>
+    <lux-panel-header-title>Antrag 4711</lux-panel-header-title>
+    <lux-panel-header-description>
+      Lorem ipsum dolor sit amet, consetetur sadipscing elitr
+    </lux-panel-header-description>
+  </lux-panel>
+  <lux-panel>
+    <lux-panel-header-title>Antrag 2030</lux-panel-header-title>
+    <lux-panel-header-description>
+      Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper
+      suscipit
+      </lux-panel-header-description>
+  </lux-panel>
+  <lux-panel [luxDisabled]="true">
+    <lux-panel-header-title>Antrag 1234</lux-panel-header-title>
+    <lux-panel-header-description>
+      Duis autem vel eum iriure dolor in
+      hendrerit
+    </lux-panel-header-description>
+    <lux-panel-content>Hier steht der Inhalt.</lux-panel-content>
+  </lux-panel>
+</lux-accordion>
+```
+
+#### 4.3 Accordion mit der Farbe neutral
+
+![Beispielbild 06](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v18/lux‐accordion-v18-img-06.png)
+
+Html
+
+```html
+<lux-accordion luxColor="neutral">
+  <lux-panel>
+    <lux-panel-header-title>Antrag 4711</lux-panel-header-title>
+    <lux-panel-header-description
+      >Lorem ipsum dolor sit amet, consetetur sadipscing elitr
+    </lux-panel-header-description>
+    <lux-panel-content>
+      <p>
+        Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy
+        eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam
+        voluptua.
+      </p>
+    </lux-panel-content>
+  </lux-panel>
+  <lux-panel>
+    <lux-panel-header-title>Antrag 2030</lux-panel-header-title>
+    <lux-panel-header-description>
+      Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper
+      suscipit
+    </lux-panel-header-description>
+  </lux-panel>
+  <lux-panel [luxDisabled]="true">
+    <lux-panel-header-title>Antrag 1234</lux-panel-header-title>
+    <lux-panel-header-description>
+      Duis autem vel eum iriure dolor in
+      hendrerit
+    </lux-panel-header-description>
+    <lux-panel-content>Hier steht der Inhalt.</lux-panel-content>
+  </lux-panel>
+</lux-accordion>
+```
+
+### 5. Accordion mit Toggle Icon links
+
+Die Position des Toggle Icons kann auch im Panel definiert werden. Priorität hat das Property im Panel.
+
+![Beispielbild 07](https://raw.githubusercontent.com/wiki/IHK-GfI/lux-components/Versions/v18/lux‐accordion-v18-img-07.png)
+
+Html
+
+```html
+<lux-accordion luxTogglePosition="before">
+  <lux-panel>
+    <lux-panel-header-title>Antrag 4711</lux-panel-header-title>
+    <lux-panel-header-description>
+      Lorem ipsum dolor sit amet, consetetur sadipscing elitr
+    </lux-panel-header-description>
+    <lux-panel-content>
+      <p>
+        Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy
+        eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam
+        voluptua.
+      </p>
+    </lux-panel-content>
+  </lux-panel>
+  <lux-panel luxTogglePosition="after">
+    <lux-panel-header-title>Antrag 2030</lux-panel-header-title>
+    <lux-panel-header-description>
+      Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper
+      suscipit
+      </lux-panel-header-description>
+  </lux-panel>
+  <lux-panel [luxDisabled]="true">
+    <lux-panel-header-title>Antrag 1234</lux-panel-header-title>
+    <lux-panel-header-description>
+      Duis autem vel eum iriure dolor in
+      hendrerit
+    </lux-panel-header-description>
+    <lux-panel-content>Hier steht der Inhalt.</lux-panel-content>
+  </lux-panel>
+</lux-accordion>
+```
+
 
 ## Zusatzinformationen
 
