@@ -48,6 +48,7 @@ Dieser Stepper ist auch für viele Schritte geeignet.
 | luxFinButtonConfig      | LuxStepperLargeButtonInfo | Konfigurationsobjekt des Abschließen-Buttons.                                                                                                                                                                                                |
 | luxCurrentStepNumber    | number                    | Der Index des aktuellen Schritts (0..n). (Two-Way-Binding möglich)                                                                                                                                                                           |
 | luxStepValidationActive | boolean                   | Über diese Property kann die Validierung der Schritte (de-)aktiviert werden. Wenn die Validierung deaktiviert wird, dann ist er Weiter-Button immer aktiv und nur die Veto-Funktionen können das Navigieren zum nächsten Schritt verhindern. |
+| luxA11YMode | boolean                   | Wenn diese Property aktiviert ist, wird der Weiter nicht ausgegraut wenn dieser disabled ist. Der Button bekommt das aria-disabled Label und ist weiter anwählbar, navigiert bei Fehlern nicht weiter und wirft ein Output Event. Diese Property wurde für die Barrierefreiheit eingeführt. Die Step Validierung muss aktiviert sein damit diese Property funktioniert.|
 
 ### @Output
 
@@ -56,6 +57,7 @@ Dieser Stepper ist auch für viele Schritte geeignet.
 | luxStepperFinished         | EventEmitter \<void>                          | Das Event wird gefeuert, wenn der Stepper erfolgreich abgeschlossen wurde.                    |
 | luxStepChanged             | EventEmitter \<LuxStepperLargeSelectionEvent> | Das Event wird gefeuert, wenn der Schritt gewechselt wird.                                    |
 | luxCurrentStepNumberChange | EventEmitter \<number\>                       | Das Event wird gefeuert, wenn der Schritt gewechselt wird und ermöglicht das Two-Way-Binding. |
+| luxOnNextStepNotComplete | EventEmitter \<number\>                       | Wenn die Property luxA11YMode aktiviert ist, wird das Event gefeuert wenn weiter navigiert werden soll, der Schritt jedoch nicht vollständig ist. |
 
 ## Components
 
