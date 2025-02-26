@@ -80,7 +80,7 @@ In diesem Abschnitt wird beschrieben, wie man die LUX-Components aktualisieren k
 - LUX-Components-Updater ausführen:
   - `ng generate @ihk-gfi/lux-components-update:update-18.4.0`
 - Wenn Probleme beim Ausführen von `npm install` mit den Abhängigkeiten (z.B. `ng-build-plus`, `@angular-devkit/build-angular`,...) auftreten sollten, bitte einmal den `node_modules`-Ordner und die `package-lock.json`-Datei löschen und noch einmal `npm install` ausführen.
-- Hinweis: Im [lux-Stepper-Large](./Versions/v18/lux‐stepper‐large-v18) gibt es die neue Property "luxA11YMode" um die Barrierefreiheit zu verbessern. Dies ist Standardmäßig aktiviert. Wenn das verhalten des Steppers sich nicht ändern soll, kann die Property auf False gesetzt werden.
+- Hinweis: Im [lux-Stepper-Large](lux‐stepper‐large-v18) gibt es die neue Property "luxA11YMode" um die Barrierefreiheit zu verbessern. Dies ist Standardmäßig aktiviert. Wenn das verhalten des Steppers sich nicht ändern soll, kann die Property auf False gesetzt werden.
 - Fertig!
 
 ### Version 18.3.0
