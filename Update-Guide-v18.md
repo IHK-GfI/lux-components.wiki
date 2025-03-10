@@ -146,7 +146,7 @@ Bitte zuerst die vollständige Anleitung lesen und danach mit dem Update beginne
 
    _Der obige Befehl führt am Ende automatisiert ein `npm install` aus. Dabei können Abhängigkeitsfehler in die Console geloggt werden. Diese können aber ignoriert werden. Details siehe [Erklärung](#erklärung).
 
-1. Die Abhängigkeit _ngx-cookie-service_ auf die Version _17.0.0_ setzen.
+1. Die Abhängigkeit _ngx-cookie-service_ in der _package.json_ auf die Version _17.0.0_ setzen, aber **ohne** ein `npm install` auszuführen.
 
 1. Angular auf 17 aktualisieren:
 
@@ -156,7 +156,7 @@ Bitte zuerst die vollständige Anleitung lesen und danach mit dem Update beginne
 
 1. Die Datei _package-lock.json_ löschen.
 
-1. Die Abhängigkeit _ngx-cookie-service_ auf die Version _18.0.0_ setzen.
+1. Die Abhängigkeit _ngx-cookie-service_ in der _package.json_ auf die Version _18.0.0_ setzen, aber **ohne** ein `npm install` auszuführen.
 
 1. Angular auf 18 aktualisieren:
 
